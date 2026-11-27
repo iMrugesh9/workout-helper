@@ -1,5 +1,131 @@
 [
   {
+    "id": "back-attack-workout-583bbe",
+    "title": "Back Attack Workout",
+    "category": "Upper Body",
+    "difficulty": "Intermediate",
+    "estimated_duration": "15 min",
+    "blocks_count": "1 Circuit",
+    "description": "A focused upper body back workout utilizing dumbbells to strengthen and tone the back muscles through bent-over rows and fly variations.",
+    "equipment": [
+      "Dumbbells"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Bent-Over Dumbbell Row",
+        "dose": "3 Sets × 15 Reps",
+        "target_muscles": [
+          "Upper Back",
+          "Lats",
+          "Rhomboids"
+        ],
+        "cues": [
+          "Hinge at the hips with a flat back",
+          "Pull elbows back and squeeze shoulder blades"
+        ],
+        "why": "Builds overall back thickness and strengthens upper back musculature.",
+        "start_sec": 0.0,
+        "end_sec": 7.8,
+        "timestamp_percent": 11,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Bent-Over Row",
+        "dose": "3 Sets × 15 Reps",
+        "target_muscles": [
+          "Lats",
+          "Upper Back"
+        ],
+        "cues": [
+          "Maintain a stable torso position",
+          "Control the weight on the descent"
+        ],
+        "why": "Targets the lats and improves pulling strength.",
+        "start_sec": 7.8,
+        "end_sec": 14.4,
+        "timestamp_percent": 32,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Alternating Bent-Over Dumbbell Row",
+        "dose": "3 Sets × 15 Reps",
+        "target_muscles": [
+          "Lats",
+          "Upper Back",
+          "Core"
+        ],
+        "cues": [
+          "Keep one arm stable while rowing with the other",
+          "Engage your core to prevent twisting"
+        ],
+        "why": "Enhances unilateral back strength and core stability.",
+        "start_sec": 14.4,
+        "end_sec": 21.7,
+        "timestamp_percent": 52,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Single-Arm Bent-Over Row",
+        "dose": "3 Sets × 15 Reps",
+        "target_muscles": [
+          "Lats",
+          "Rear Delts"
+        ],
+        "cues": [
+          "Support your upper body as needed",
+          "Drive the elbow upward past your torso"
+        ],
+        "why": "Focuses on isolated lat engagement and unilateral strength.",
+        "start_sec": 21.7,
+        "end_sec": 28.5,
+        "timestamp_percent": 74,
+        "has_video": true
+      },
+      {
+        "step_number": 5,
+        "title": "Standing Rear Delt Fly",
+        "dose": "3 Sets × 15 Reps",
+        "target_muscles": [
+          "Rear Delts",
+          "Upper Back"
+        ],
+        "cues": [
+          "Slight bend in the elbows",
+          "Squeeze shoulder blades together at the top"
+        ],
+        "why": "Targets the rear delts and upper back posture.",
+        "start_sec": 28.5,
+        "end_sec": 34.47,
+        "timestamp_percent": 91,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Keep your core tight and maintain a neutral spine throughout all bent-over movements",
+      "Choose a weight that allows you to maintain proper form for all 15 reps"
+    ],
+    "primary_tag": "Upper Body",
+    "secondary_tag": "Dumbbells",
+    "other_tags": [
+      "Back Workout",
+      "Strength"
+    ],
+    "tags": [
+      "Upper Body",
+      "Dumbbells",
+      "Back Workout",
+      "Strength"
+    ],
+    "source_url": "https://www.instagram.com/p/Df25o5kk_ld/?utm_source=ig_web_copy_link&evlk=NTc4MTIwNjQ2YQ==",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/907385842_18655184110007669_1470200892841363264_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMjY2MzI0NTE2MDY4MDkxOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=sGFzVi3whaMQ7kNvwFFJ2C7&_nc_oc=AdohZaZ1Mhm6_stZq05qVipra75k0dofMNY9YtkXavYpPyjJQRPABbh7KJ7DUEXQFS3iPb2zlaVIMRWYdhl0ho5y&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=maoD1KFTrc5Ll5XfDRNCig&_nc_ss=7b789&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQXTVssOvxDwOBy9m1gmMPVqm-yFRj61IQm4vY_w--jthw&oe=6B0F946C",
+    "generated_at": "2026-11-27T21:28:18.603114"
+  },
+  {
     "id": "at-home-arms-triceps-bodyweigh-1d5344",
     "title": "At-Home Arms & Triceps Bodyweight Routine",
     "category": "Upper Body",
@@ -80,7 +206,11 @@
     "source_url": "https://www.instagram.com/p/DgOoLICoPPD/",
     "platform": "Instagram",
     "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/934975563_17928991830446173_334200114971309012_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAzOTM0MjYwMjIwNjYzOTA0MzE3OTI4OTkxODI3NDQ2MTcz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=kH1tapjmegYQ7kNvwHhSuat&_nc_oc=AdoyftFgFxBG_I47ibf-RUgDgno-wrGW7gAtFdamI0JoVa5p4_Qgk3wv40Uy3JAU0c6hXZN8xydfQia5_-igzqEQ&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=0QLMZbc2dfNO61gPlN6yuw&_nc_ss=7b789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQXRczTd2u8csI0gJ8LE89MvlWodJytU9tbraVM2h9-idA&oe=6B0F5CA1",
-    "generated_at": "2026-11-27T20:24:24.676762"
+    "generated_at": "2026-11-27T20:24:24.676762",
+    "primary_tag": "",
+    "secondary_tag": "",
+    "other_tags": [],
+    "tags": []
   },
   {
     "id": "30-day-standing-body-core-scul-3994d7",
@@ -178,7 +308,11 @@
     "source_url": "https://www.instagram.com/reels/Df18SUqKUH9/",
     "platform": "Instagram",
     "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.71878-15/913635019_1636339744647011_3261635985104393287_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMjM5NDE4MzMwMzU3ODEwOTMxNDc5NjQ5MDIyMTc4NzU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=RNOPM7ouw9sQ7kNvwHqjb34&_nc_oc=AdrmL0y-w13ARDCMps7_8OCDDBq-Bxq_C0J8iCqk-M0OtYUi_1_RRqqKjwqmcOHqFHLveU-E4The2LxkcMmNOZAS&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=BflXl4gYungRtYclk50dKg&_nc_ss=7b789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQUUniU1x9SuEhEcWmWZi4P_VFAhcmO8WMwgnyc5LDDsbg&oe=6B0F5902",
-    "generated_at": "2026-11-27T20:18:37.415552"
+    "generated_at": "2026-11-27T20:18:37.415552",
+    "primary_tag": "",
+    "secondary_tag": "",
+    "other_tags": [],
+    "tags": []
   },
   {
     "id": "full-upper-body-core-dumbbell--31b919",
@@ -361,7 +495,11 @@
     "source_url": "https://www.instagram.com/reels/DeXMVq0o-Ix/",
     "platform": "Instagram",
     "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t15.5256-10/839872340_1097695512628933_6337781200143979372_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDAwNTcyNDY1OTIxNjgwMjM1Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=4LNMVb9Tnc4Q7kNvwE9BQ8j&_nc_oc=AdoGze0avJjln6wnS6R7Yo-We4-VOUiVRio2mSXyN_fRjDvylXxEfev73GIjSpFhY3r1mewZytaQxCIUmZJltio6&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=xBcJ5nSd5EQTci2uitYSaw&_nc_ss=7b689&oh=00_AQS_aC2GNeQTbCIPg-3fStfk3G4C7J8E_7iG53cj4asXCQ&oe=6AEBB719",
-    "generated_at": "2026-10-31T17:00:44.969080"
+    "generated_at": "2026-10-31T17:00:44.969080",
+    "primary_tag": "",
+    "secondary_tag": "",
+    "other_tags": [],
+    "tags": []
   },
   {
     "id": "5-dumbbell-curl-variations-for-46746e",
@@ -474,7 +612,11 @@
     "source_url": "https://www.instagram.com/p/DerJ5P1GFjj/?img_index=1",
     "platform": "Instagram",
     "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/850521213_18631977241063096_66435335662244606_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAxMTEzMjQ0OTQwOTQ3NDYzMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuNzIwLnNkci52aWRlb191c2VyX3NlbGVjdGVkX3RodW1ibmFpbC5DMyJ9&_nc_ohc=eJlZrQgcTWkQ7kNvwHzou2g&_nc_oc=AdppJ4NRzAXl9u2tvlmFPl9huSaJ-u_xLyoGYT6q-A0dHENEjAOHUoNr1k7bCuBqAvp9-RzCVChqrKDyNr1Ug6Bz&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=03p0qHh6Io3sDuSDSsr4vA&_nc_ss=7b689&oh=00_AQRV0hADleLrbzCM245CR5MY348Puy5NG-_lylkAT7htnQ&oe=6AEB9CAB",
-    "generated_at": "2026-10-31T16:37:30.071731"
+    "generated_at": "2026-10-31T16:37:30.071731",
+    "primary_tag": "",
+    "secondary_tag": "",
+    "other_tags": [],
+    "tags": []
   },
   {
     "id": "goodbye-belly-full-body-dumbbe-384c77",
@@ -594,7 +736,11 @@
     "source_url": "https://www.instagram.com/reels/DeJ8wQ1haVE/",
     "platform": "Instagram",
     "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.71878-15/838628425_2304326003719606_2768953193092843216_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMTk5Njk0MzI5ODc2NjE0ODEwMjI4MTA2MjA4MTk2NzE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=B5FVOXbWRrAQ7kNvwFJ2p6L&_nc_oc=AdrcRuHtgjPKh40G00ONFtKHcDl3EN8_FrGyx8o7_nRCFAjm6neOjhMdipJLAHnF9MFYeDNhtURClpy9h7AbPrzv&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=wBbI1C6RUMGbGd-yyuWpcw&_nc_ss=7b289&oh=00_AQR5hgMliw8-ZV5nHdtNtpyXTkMRbsj9iAX4nYr4goVv7w&oe=6AEA99C7",
-    "generated_at": "2026-10-30T21:52:35.849558"
+    "generated_at": "2026-10-30T21:52:35.849558",
+    "primary_tag": "",
+    "secondary_tag": "",
+    "other_tags": [],
+    "tags": []
   },
   {
     "id": "beginner-chest-workout-at-home-35a15a",
@@ -709,7 +855,11 @@
     "source_url": "https://www.instagram.com/reel/DeTXGdMADHY/?utm_source=ig_web_copy_link&exln=NTc4MTIwNjQ2YQ==",
     "platform": "Instagram",
     "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/843434710_18089748614682375_5878932265330195713_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAwNDY0NjA5MjM4ODk3MDk2ODE4MDg5NzQ4NjExNjgyMzc1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=XriQIbNKwiAQ7kNvwEZN0Ec&_nc_oc=AdqU7c7dLqd0_VrfiKUOYyI3aEcrysaOUUnx0WelF9kCi6XO0JA5fqaKxfwDqP4ZpFW9kTq2gbwgirCdTT3c9i3P&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=5CKGBXAcLSLkdZUGm1ORjA&_nc_ss=7b689&oh=00_AQRwZaiwUOxtpUIJSSldTmTIG5Fe71nqeJ7e2yYXvuBPJg&oe=6AE91E77",
-    "generated_at": "2026-10-29T17:25:45.139533"
+    "generated_at": "2026-10-29T17:25:45.139533",
+    "primary_tag": "",
+    "secondary_tag": "",
+    "other_tags": [],
+    "tags": []
   },
   {
     "id": "home-dumbbell-back-day-16e6be",
@@ -826,7 +976,11 @@
     "source_url": "https://www.instagram.com/reels/De_xkbwTDaD/",
     "platform": "Instagram",
     "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/861576726_18037357559851743_6420585171275908434_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNzE0NzQwMDYxOTMwODY3NTE4MDM3MzU3NTU2ODUxNzQz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=e1uUxPt-QDEQ7kNvwGIrfBV&_nc_oc=AdrnuF0GMfc8oZbXQVMRGtUYgY4XOcXJfw187lAxd05DC0j_gyxLxqmy5Z0Ygs-KT0cHobzgJVhztT8gdqMsWF2r&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=Yn88bhdkTEYnIBeFfaJ71w&_nc_ss=7b689&oh=00_AQQEnAsMz4163lyP5hvGN_oAZPhb-kuLDFjcBbk5xyFKtA&oe=6AE8FF03",
-    "generated_at": "2026-10-29T17:04:03.009113"
+    "generated_at": "2026-10-29T17:04:03.009113",
+    "primary_tag": "",
+    "secondary_tag": "",
+    "other_tags": [],
+    "tags": []
   },
   {
     "id": "upper-body-posture-arm-toning--33cf20",
@@ -1030,7 +1184,11 @@
     "source_url": "https://www.instagram.com/p/DbGuEMmoLko/",
     "platform": "Instagram",
     "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.71878-15/752485020_900617415819531_1985772250886548675_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk0NzA0NDcyMTk4NzIwNTQxNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5oZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=rLSpCM4dtuwQ7kNvwEKbRaK&_nc_oc=AdppZrPJIre5xvHXNne2MFrMDz5NYsG5ZcByTplTiLBljuC8E8OG1F82yxxeBTvM8YLnBTUC_g4fTeEFIbZ5fqkA&_nc_zt=23&se=-1&_nc_ht=instagram.famd4-1.fna&_nc_gid=YROJ0bPhgz_snQVjFRqCdg&_nc_ss=7b689&oh=00_AQSz-_gdqZ91d0AMr3EG95xpl2Kh1iaFu9JMds6CMcI6_Q&oe=6AE8FFFB",
-    "generated_at": "2026-10-29T16:58:50.816494"
+    "generated_at": "2026-10-29T16:58:50.816494",
+    "primary_tag": "",
+    "secondary_tag": "",
+    "other_tags": [],
+    "tags": []
   },
   {
     "id": "full-body-dumbbell-routine-dadc94",
@@ -1181,7 +1339,11 @@
     "source_url": "https://www.instagram.com/p/Daa4tE0tfet/",
     "platform": "Instagram",
     "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/732081797_18047639840631927_3697840684434222348_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=MzkzNDcwNjYxMjYyMTkzMjQ2MTE4MDQ3NjM5ODM3NjMxOTI3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=ryyHWidqlA4Q7kNvwE7Cf0Q&_nc_oc=Adq6fpiXMEtbHsiozKVO7Y7nW3KQ9KVq2AMPCkly5re9Wv9NnKRk5FXq3DpfZ8091suMvRSXMmCAiEIa5FpODt4h&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=BKMRdVWx80QRlKMgfajPWQ&_nc_ss=7b689&oh=00_AQTOafDJvW7JQ4WUeoLtyrqpk54tXbaI-3AXMDSV7NaVcQ&oe=6AE8F3CF",
-    "generated_at": "2026-10-29T16:57:34.433375"
+    "generated_at": "2026-10-29T16:57:34.433375",
+    "primary_tag": "",
+    "secondary_tag": "",
+    "other_tags": [],
+    "tags": []
   },
   {
     "id": "chair-core-abs-fat-loss-workou-6d4b63",
@@ -1296,7 +1458,11 @@
     "source_url": "https://www.instagram.com/reel/Dej5U7Ch1QU/?utm_source=ig_web_copy_link",
     "platform": "Instagram",
     "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/851828954_18011525813977623_3776139225605258927_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAwOTMwMDIxOTcyMzczMTk4ODE4MDExNTI1ODEwOTc3NjIz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=nSMRhAWyGtEQ7kNvwFhfjpP&_nc_oc=AdpYRGE9KFW1ZWOcKiWxH7iyDy0n843JCTr50xhLe7eef0fkeXplrAWQ2E5brtOialfxM8IMl_1EvC3IT_8Mv1BW&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=okSNd8QrS5TDws4c3lIj2g&_nc_ss=7b689&oh=00_AQS2Z_0Vjg8H5ID1PkWQ_i5TKO7oWeCt9t8LlPjy0hzHbA&oe=6AE8F4B9",
-    "generated_at": "2026-10-29T16:55:38.274008"
+    "generated_at": "2026-10-29T16:55:38.274008",
+    "primary_tag": "",
+    "secondary_tag": "",
+    "other_tags": [],
+    "tags": []
   },
   {
     "id": "dumbbell-back-row-variations-g-5b7d8e",
@@ -1393,7 +1559,11 @@
     "source_url": "https://www.instagram.com/reel/DadCW56qMK3/?utm_source=ig_web_copy_link",
     "platform": "Instagram",
     "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.71878-15/733849768_1744956593618270_3220483304539933619_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzkzNTMxMjAxOTUwMDYxNDMyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=ULFX1MODGLkQ7kNvwFztsMJ&_nc_oc=AdrPJiUFJBcYlqx6UcfcIt7NZmY7OStomofN-UkPjhxzXoa-TGg5fpd4dyFRGBzuX6VH9TwrE3j6qWk3UO2dBKvp&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=XHD0IPwMUB1txDbNnBCHyQ&_nc_ss=7b689&oh=00_AQSXDcoDq5aN2FdNO3qD00i1HO9Vs06I6rpQFeGlGRn43g&oe=6AE90D53",
-    "generated_at": "2026-10-29T16:54:03.001675"
+    "generated_at": "2026-10-29T16:54:03.001675",
+    "primary_tag": "",
+    "secondary_tag": "",
+    "other_tags": [],
+    "tags": []
   },
   {
     "id": "full-body-dumbbell-workout-rou-1e90ab",
@@ -1596,7 +1766,11 @@
     "source_url": "https://www.instagram.com/reel/DUIrAHDjF2F/?utm_source=ig_web_copy_link",
     "platform": "Instagram",
     "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/625082007_18399640372177804_4955847805399964118_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=MzgyMTQ5MzQwNzM5OTU2NjcyNTE4Mzk5NjQwMzY2MTc3ODA0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjU0MC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=gJ4sFqf-dBMQ7kNvwGMhSHB&_nc_oc=Adrge-KAGrUmags2XcuQedMT6nSON-4fxd5XqLVLukhuyENQzl5ZqSQi2t-FsH_rG9mp3u-NzdP8ZYr0h2xgaY6s&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=A2BOfDnCCND-Db5iPg2_rw&_nc_ss=7b689&oh=00_AQRJE3v4GKhKVqp-syqAWJEazdCoUFlnRk3K_23W5T-caA&oe=6AE90C62",
-    "generated_at": "2026-10-29T16:53:00.408698"
+    "generated_at": "2026-10-29T16:53:00.408698",
+    "primary_tag": "",
+    "secondary_tag": "",
+    "other_tags": [],
+    "tags": []
   },
   {
     "id": "day25-full-body",
@@ -1761,6 +1935,10 @@
     "source_url": "https://www.instagram.com/reel/DcO60PMhOga/",
     "platform": "Instagram Reels",
     "thumbnail_url": "",
-    "generated_at": "2026-10-23T16:00:00"
+    "generated_at": "2026-10-23T16:00:00",
+    "primary_tag": "",
+    "secondary_tag": "",
+    "other_tags": [],
+    "tags": []
   }
 ]

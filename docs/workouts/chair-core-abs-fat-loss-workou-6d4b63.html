@@ -63,6 +63,9 @@ h1{font-size:clamp(32px,9vw,44px);line-height:1;margin:6px 0 10px;font-weight:70
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{font-size:12px;padding:4px 10px;border-radius:999px;background:var(--surface2);color:var(--ink2);font-weight:500}
 .chip.diff{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.chip.tag-primary{background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent);font-weight:600}
+.chip.tag-secondary{background:var(--surface2);color:var(--ink);border:1px solid var(--line);font-weight:600}
+.chip.tag-other{background:var(--surface2);color:var(--ink2);border:1px dashed var(--line)}
 .progress{height:6px;background:var(--surface2);border-radius:3px;margin:18px 0 6px;overflow:hidden}
 .progress i{display:block;height:100%;width:0;background:var(--done);transition:width .3s}
 .progress-lbl{font-size:13px;color:var(--ink3);display:flex;justify-content:space-between;align-items:center}
@@ -154,6 +157,9 @@ h2{font-size:22px;margin:0 0 4px;font-weight:700;letter-spacing:.01em}
     <div class="chips">
       
       <span class="chip diff">Intermediate</span>
+      
+      
+      
       
       
       <span class="chip">Chair</span>
