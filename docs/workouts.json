@@ -1,5 +1,138 @@
 [
   {
+    "id": "posture-workout-at-home-49fe0e",
+    "title": "Posture Workout at Home",
+    "category": "Upper Body",
+    "difficulty": "Beginner",
+    "estimated_duration": "10–15 min",
+    "blocks_count": "1 Circuit (4 Rounds)",
+    "description": "A bodyweight back and posture correction routine performed lying prone. Designed to target the trapezius, rhomboids, rear deltoids, and lats to enhance thoracic extension and body alignment.",
+    "equipment": [
+      "Yoga Mat",
+      "Bodyweight / None"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Prone Hands-Behind-Head Extension",
+        "dose": "4 × 15 reps",
+        "target_muscles": [
+          "Trapezius",
+          "Rhomboids",
+          "Upper Back"
+        ],
+        "cues": [
+          "Keep hands light behind the head",
+          "Squeeze shoulder blades together as you lift your chest slightly"
+        ],
+        "why": "Strengthens upper back extensor muscles to counteract slouching.",
+        "start_sec": 0.0,
+        "end_sec": 3.5,
+        "timestamp_percent": 9,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Prone Y-Raise",
+        "dose": "4 × 15 reps",
+        "target_muscles": [
+          "Lower Trapezius",
+          "Erector Spinae",
+          "Shoulders"
+        ],
+        "cues": [
+          "Extend arms overhead in a Y-formation with thumbs pointing up",
+          "Lift arms and chest off the floor without arching lower back excessively"
+        ],
+        "why": "Activates the lower traps to improve scapular depression and overhead stability.",
+        "start_sec": 3.5,
+        "end_sec": 7.0,
+        "timestamp_percent": 27,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Prone T-Raise / Reverse Fly",
+        "dose": "4 × 15 reps",
+        "target_muscles": [
+          "Rear Deltoids",
+          "Middle Trapezius",
+          "Rhomboids"
+        ],
+        "cues": [
+          "Extend arms straight out to the sides in a T-shape",
+          "Pinch shoulder blades together as you raise your arms off the ground"
+        ],
+        "why": "Targets posterior shoulder head and mid-back retractors for optimal upright alignment.",
+        "start_sec": 7.0,
+        "end_sec": 11.0,
+        "timestamp_percent": 45,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Prone W-Pull / Lat Cobra",
+        "dose": "4 × 15 reps",
+        "target_muscles": [
+          "Latissimus Dorsi",
+          "Middle Back",
+          "Rhomboids"
+        ],
+        "cues": [
+          "Pull elbows down toward your ribs into a W-shape",
+          "Drive elbows backward while keeping chest elevated"
+        ],
+        "why": "Engages the lats and scapular retractors for upper body pull strength.",
+        "start_sec": 11.0,
+        "end_sec": 15.0,
+        "timestamp_percent": 65,
+        "has_video": true
+      },
+      {
+        "step_number": 5,
+        "title": "Prone Arm Sweep / Reverse Snow Angels",
+        "dose": "4 × 15 reps",
+        "target_muscles": [
+          "Full Back",
+          "Latissimus Dorsi",
+          "Trapezius",
+          "Rear Deltoids"
+        ],
+        "cues": [
+          "Sweep arms in a wide arc from overhead down toward the hips",
+          "Maintain shoulder blade contraction throughout the range of motion"
+        ],
+        "why": "Builds dynamic back endurance and shoulder mobility across full range of motion.",
+        "start_sec": 15.0,
+        "end_sec": 19.5,
+        "timestamp_percent": 85,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Keep your neck aligned with your spine by keeping your gaze facing down toward the floor.",
+      "Rest 15 seconds between exercises and 1 minute between full circuits."
+    ],
+    "primary_tag": "Upper Body",
+    "secondary_tag": "Posture",
+    "other_tags": [
+      "Home Workout",
+      "Bodyweight",
+      "Back Workout"
+    ],
+    "tags": [
+      "Upper Body",
+      "Posture",
+      "Home Workout",
+      "Bodyweight",
+      "Back Workout"
+    ],
+    "source_url": "https://www.instagram.com/reel/Df-DbI0MHnv/?utm_source=ig_web_copy_link&gwpx=NTc4MTIwNjQ2YQ==",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/918307414_18114505613035662_3750226664097359194_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDY3NzM3NTIwMTQ3NTA1NTE4MTE0NTA1NjEwMDM1NjYy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=W7YcbW2CCgEQ7kNvwFuWT7J&_nc_oc=AdrMJEf12RO2svy3A1bTMv19irmtn9WTzkzA9mX8iZG29WAkD-15kErTiib4b-i5Wkac9yavYKQKAQ1Cp952vIFf&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=R7EibjXhkKn5kXFUI4Gjlg&_nc_ss=7b789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQWfkWIbCkTe-txFSCHxGsdoe00eyDQYCWQf_QJaWTuZxA&oe=6B0F7982",
+    "generated_at": "2026-11-27T22:33:55.967231"
+  },
+  {
     "id": "daily-posture-alignment-fixes-74c514",
     "title": "Daily Posture & Alignment Fixes",
     "category": "Mobility",
