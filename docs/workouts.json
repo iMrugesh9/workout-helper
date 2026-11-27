@@ -1,5 +1,103 @@
 [
   {
+    "id": "30-day-standing-body-core-scul-3994d7",
+    "title": "30-Day Standing Body & Core Sculpting Challenge",
+    "category": "Full Body",
+    "difficulty": "Beginner",
+    "estimated_duration": "15–20 min",
+    "blocks_count": "4 Exercises",
+    "description": "A high-repetition bodyweight standing workout designed to tone your legs, trim the waistline, and burn belly fat without any gym equipment.",
+    "equipment": [
+      "Bodyweight / None"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Bodyweight Squats",
+        "dose": "4 × 25 reps (100 total)",
+        "target_muscles": [
+          "Quadriceps",
+          "Glutes",
+          "Hamstrings"
+        ],
+        "cues": [
+          "Keep your chest lifted and push your hips back as you bend your knees.",
+          "Drive up through your heels to return to standing position."
+        ],
+        "why": "Builds lower body strength and shapes glutes and thighs.",
+        "start_sec": 0.0,
+        "end_sec": 5.5,
+        "timestamp_percent": 10,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Standing Opposite Knee Raises",
+        "dose": "4 × 25 reps (100 total)",
+        "target_muscles": [
+          "Obliques",
+          "Rectus Abdominis",
+          "Hip Flexors"
+        ],
+        "cues": [
+          "Place hands behind head and draw opposite elbow toward knee across torso.",
+          "Squeeze abs at the peak of each lift."
+        ],
+        "why": "Target cross-abdominal muscles to burn belly fat and strengthen the core.",
+        "start_sec": 5.5,
+        "end_sec": 11.0,
+        "timestamp_percent": 33,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Standing Same-Side Knee Raises",
+        "dose": "4 × 25 reps (100 total)",
+        "target_muscles": [
+          "Obliques",
+          "Love Handles",
+          "Hip Flexors"
+        ],
+        "cues": [
+          "Lift your knee out to the side toward your elbow on the same side.",
+          "Contract your waist muscle dynamically on every rep."
+        ],
+        "why": "Trim and define side waistlines effectively while standing.",
+        "start_sec": 11.0,
+        "end_sec": 17.5,
+        "timestamp_percent": 57,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Standing Under-Leg High Knee Claps",
+        "dose": "4 × 25 reps (100 total)",
+        "target_muscles": [
+          "Lower Abs",
+          "Hip Flexors",
+          "Calves"
+        ],
+        "cues": [
+          "Drive knee high toward chest and clap hands together underneath thigh.",
+          "Maintain quick, rhythmically controlled foot movement."
+        ],
+        "why": "Elevates heart rate for fat burning while sculpting lower abdominals.",
+        "start_sec": 17.5,
+        "end_sec": 25.0,
+        "timestamp_percent": 85,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Focus on controlled breathing and full range of motion for every rep.",
+      "Stay consistent with 100 daily repetitions across 4 sets of 25 for optimal fat loss."
+    ],
+    "source_url": "https://www.instagram.com/reels/Df18SUqKUH9/",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.71878-15/913635019_1636339744647011_3261635985104393287_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMjM5NDE4MzMwMzU3ODEwOTMxNDc5NjQ5MDIyMTc4NzU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=RNOPM7ouw9sQ7kNvwHqjb34&_nc_oc=AdrmL0y-w13ARDCMps7_8OCDDBq-Bxq_C0J8iCqk-M0OtYUi_1_RRqqKjwqmcOHqFHLveU-E4The2LxkcMmNOZAS&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=BflXl4gYungRtYclk50dKg&_nc_ss=7b789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQUUniU1x9SuEhEcWmWZi4P_VFAhcmO8WMwgnyc5LDDsbg&oe=6B0F5902",
+    "generated_at": "2026-11-27T20:18:37.415552"
+  },
+  {
     "id": "full-upper-body-core-dumbbell--31b919",
     "title": "Full Upper Body & Core Dumbbell Sculpt Circuit",
     "category": "Upper Body",
