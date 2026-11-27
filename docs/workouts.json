@@ -1,5 +1,133 @@
 [
   {
+    "id": "4-move-core-belly-fat-routine-4b9ea8",
+    "title": "4-Move Core & Belly Fat Routine",
+    "category": "Core",
+    "difficulty": "Intermediate",
+    "estimated_duration": "15 min",
+    "blocks_count": "1 Circuit",
+    "description": "A high-efficiency home core workout targeting upper abs, lower belly, and obliques. Perform each move with control and complement with a calorie-deficit diet for effective fat loss.",
+    "equipment": [
+      "Yoga Mat"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Suitcase Crunches",
+        "dose": "4 sets × 25 reps",
+        "target_muscles": [
+          "Upper Abs",
+          "Lower Abs"
+        ],
+        "cues": [
+          "Bring chest and knees together simultaneously",
+          "Contract your core tightly at the peak of the movement"
+        ],
+        "why": "Engages upper and lower abdominals in a single dynamic contraction.",
+        "start_sec": 8.0,
+        "end_sec": 13.5,
+        "timestamp_percent": 29,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Cross Crunches",
+        "dose": "4 sets × 25 reps",
+        "target_muscles": [
+          "Obliques",
+          "Transverse Abdominis"
+        ],
+        "cues": [
+          "Rotate elbow across to the opposite knee",
+          "Keep core engaged and avoid pulling on your neck"
+        ],
+        "why": "Builds side core strength and emphasizes the V-line aesthetics.",
+        "start_sec": 14.0,
+        "end_sec": 17.5,
+        "timestamp_percent": 41,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Seated Frog Knee Tucks",
+        "dose": "4 sets × 25 reps",
+        "target_muscles": [
+          "Lower Abs",
+          "Hip Flexors",
+          "Inner Thighs"
+        ],
+        "cues": [
+          "Lean back slightly with hand support",
+          "Tuck knees inward towards chest and extend legs fully"
+        ],
+        "why": "Targets stubborn lower belly fat while engaging hip flexors and inner thighs.",
+        "start_sec": 17.5,
+        "end_sec": 21.5,
+        "timestamp_percent": 51,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Russian Twists",
+        "dose": "4 sets × 25 reps",
+        "target_muscles": [
+          "Obliques",
+          "Love Handles",
+          "Core"
+        ],
+        "cues": [
+          "Twist torso completely from side to side",
+          "Maintain a steady V-sit position"
+        ],
+        "why": "Great for strengthening love handles and side abs.",
+        "start_sec": 21.5,
+        "end_sec": 25.5,
+        "timestamp_percent": 62,
+        "has_video": true
+      },
+      {
+        "step_number": 5,
+        "title": "V-Sit Hold Finisher",
+        "dose": "4 sets × 30 sec hold",
+        "target_muscles": [
+          "Entire Core",
+          "Stabilizers"
+        ],
+        "cues": [
+          "Extend arms upward while balancing on your glutes",
+          "Hold body still and breathe steadily throughout"
+        ],
+        "why": "Serves as an isometric finisher to maximize core burnout and fatigue.",
+        "start_sec": 25.5,
+        "end_sec": 31.0,
+        "timestamp_percent": 75,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Perform this routine 3 times per week alongside balanced nutrition.",
+      "Fat loss requires a sustained calorie deficit—exercise alone will not spot-reduce belly fat."
+    ],
+    "primary_tag": "Core",
+    "secondary_tag": "Abs",
+    "other_tags": [
+      "Home Workout",
+      "Bodyweight",
+      "Fat Loss"
+    ],
+    "tags": [
+      "Core",
+      "Abs",
+      "Home Workout",
+      "Bodyweight",
+      "Fat Loss"
+    ],
+    "source_url": "https://www.instagram.com/reels/DfUwDo3hvLb/",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/886881916_18014696159977623_4929597157791960516_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAyMzA1MTcyMzQyMDkyMjU4NzE4MDE0Njk2MTU2OTc3NjIz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=j9b-fWJXDDgQ7kNvwEkSc0T&_nc_oc=AdoikVWz266gnyeVpk4I9Hern95s9gDemkkKbJRAq_2xZZMHoI_QLohdta3YjV4uBcUhprXClxXNSQMdW6hGLYLd&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=gF4IrBcnBVw9YV5oC2OU1g&_nc_ss=7b789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQXF-JJmjwTB4paojHltd2vqLB1XylmpiZq3pJcCBsdxRg&oe=6B0F9700",
+    "generated_at": "2026-11-27T22:40:41.923838"
+  },
+  {
     "id": "posture-workout-at-home-49fe0e",
     "title": "Posture Workout at Home",
     "category": "Upper Body",
