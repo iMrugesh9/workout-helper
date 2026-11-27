@@ -1,5 +1,88 @@
 [
   {
+    "id": "at-home-arms-triceps-bodyweigh-1d5344",
+    "title": "At-Home Arms & Triceps Bodyweight Routine",
+    "category": "Upper Body",
+    "difficulty": "Beginner",
+    "estimated_duration": "10–15 min",
+    "blocks_count": "1 Circuit",
+    "description": "An intense bodyweight arm workout focused on building triceps size, bicep peaks, and forearm strength without any gym equipment. Perform these variation push-ups with proper form and control.",
+    "equipment": [
+      "Yoga Mat",
+      "Bodyweight / None"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Kneeling Forearm Triceps Extension Push-ups",
+        "dose": "50 reps",
+        "target_muscles": [
+          "Triceps",
+          "Forearms",
+          "Lats"
+        ],
+        "cues": [
+          "Keep forearms together and hands clasped on the mat",
+          "Lower your chest while extending through the elbows to push back up",
+          "Maintain a neutral spine and stable core throughout"
+        ],
+        "why": "Targets the triceps long head and strengthens forearms using bodyweight leverage.",
+        "start_sec": 0.0,
+        "end_sec": 8.0,
+        "timestamp_percent": 20,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Kneeling Reverse Fist Bicep Push-ups",
+        "dose": "50 reps",
+        "target_muscles": [
+          "Biceps",
+          "Forearms",
+          "Chest"
+        ],
+        "cues": [
+          "Place wrists/fists angled outward on the mat",
+          "Lower your chest smoothly to engage the biceps",
+          "Keep knees grounded and push upward with control"
+        ],
+        "why": "Places targeted tension on the biceps and forearms through altered wrist alignment.",
+        "start_sec": 8.0,
+        "end_sec": 15.0,
+        "timestamp_percent": 55,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Kneeling Diamond Push-ups",
+        "dose": "50 reps",
+        "target_muscles": [
+          "Triceps",
+          "Inner Chest",
+          "Elbow Joints"
+        ],
+        "cues": [
+          "Form a diamond shape with thumbs and index fingers close together",
+          "Lower your chest down to your hands with elbows tucked close to your body",
+          "Press up forcefully using your triceps"
+        ],
+        "why": "Maximizes triceps activation and reinforces elbow stability.",
+        "start_sec": 15.0,
+        "end_sec": 21.0,
+        "timestamp_percent": 85,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "If completing 50 consecutive reps is difficult, break them down into 3-4 smaller sets with brief rest periods.",
+      "Focus on slow eccentric control during descent to maximize muscle tension and hypertrophy."
+    ],
+    "source_url": "https://www.instagram.com/p/DgOoLICoPPD/",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/934975563_17928991830446173_334200114971309012_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAzOTM0MjYwMjIwNjYzOTA0MzE3OTI4OTkxODI3NDQ2MTcz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=kH1tapjmegYQ7kNvwHhSuat&_nc_oc=AdoyftFgFxBG_I47ibf-RUgDgno-wrGW7gAtFdamI0JoVa5p4_Qgk3wv40Uy3JAU0c6hXZN8xydfQia5_-igzqEQ&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=0QLMZbc2dfNO61gPlN6yuw&_nc_ss=7b789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQXRczTd2u8csI0gJ8LE89MvlWodJytU9tbraVM2h9-idA&oe=6B0F5CA1",
+    "generated_at": "2026-11-27T20:24:24.676762"
+  },
+  {
     "id": "30-day-standing-body-core-scul-3994d7",
     "title": "30-Day Standing Body & Core Sculpting Challenge",
     "category": "Full Body",
