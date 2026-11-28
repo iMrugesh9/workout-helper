@@ -1,32 +1,32 @@
 [
   {
-    "id": "posture-spine-sculpting-mobili-3a79f0",
-    "title": "Posture & Spine Sculpting Mobility Routine",
+    "id": "posture-sculpting-spine-mobili-3a79f0",
+    "title": "Posture Sculpting & Spine Mobility Routine",
     "category": "Mobility",
     "difficulty": "Beginner",
     "estimated_duration": "10–15 min",
     "blocks_count": "3 Blocks",
-    "description": "A posture-sculpting and spinal mobility routine aimed at correcting forward head posture, rounded shoulders, and thoracic stiffness. Uses bodyweight movements, a stick, and a towel for accessible daily mobilization.",
+    "description": "A posture sculpting and spinal mobility routine designed to fix forward head neck posture, open rounded shoulders, and strengthen upper back postural muscles.",
     "equipment": [
       "Yoga Mat",
-      "Stick / PVC Pipe",
+      "Wooden Dowel / Broomstick",
       "Towel"
     ],
     "exercises": [
       {
         "step_number": 1,
-        "title": "Quadruped Thoracic Rotation",
-        "dose": "10–12 reps per side",
+        "title": "Quadruped Thoracic Rotation & Open Reach",
+        "dose": "10-12 reps per side",
         "target_muscles": [
           "Thoracic Spine",
-          "Upper Back",
-          "Shoulders"
+          "Rhomboids",
+          "Chest"
         ],
         "cues": [
-          "Keep hips square and stable on knees",
-          "Rotate through upper back, opening elbow up toward the ceiling"
+          "Thread one arm under the torso before rotating upward to the sky",
+          "Keep hips stable and initiate movement from the mid-back"
         ],
-        "why": "Improves thoracic rotational mobility to undo stiffness from prolonged sitting.",
+        "why": "Increases thoracic spine rotation and opens up tight chest muscles.",
         "start_sec": 0.0,
         "end_sec": 6.5,
         "timestamp_percent": 6,
@@ -34,131 +34,151 @@
       },
       {
         "step_number": 2,
-        "title": "Kneeling Thoracic & Neck Flexion-Extension",
-        "dose": "10–15 reps",
+        "title": "Kneeling Chin Tuck & Thoracic Extension",
+        "dose": "10-15 reps",
         "target_muscles": [
-          "Neck Flexors",
+          "Deep Neck Flexors",
           "Upper Back",
           "Cervical Spine"
         ],
         "cues": [
-          "Clasp hands behind head while kneeling",
-          "Arch and round upper spine and neck under full control"
+          "Place hands behind your head while kneeling in child's pose",
+          "Tuck chin in toward your chest while flexing and extending the upper back"
         ],
-        "why": "Mobilizes cervical-thoracic junction to alleviate forward head neck tension.",
+        "why": "Strengthens deep neck flexors to correct forward head posture and upper back stiffness.",
         "start_sec": 6.5,
         "end_sec": 17.0,
-        "timestamp_percent": 20,
+        "timestamp_percent": 21,
         "has_video": true
       },
       {
         "step_number": 3,
-        "title": "Prone Stick Shoulder Dislocates",
-        "dose": "10–15 reps",
+        "title": "Prone Stick Overhead Lift & Rotation",
+        "dose": "10-12 reps",
         "target_muscles": [
+          "Lower Trapezius",
           "Rear Deltoids",
-          "Rhomboids",
-          "Rotator Cuff"
+          "Upper Back"
         ],
         "cues": [
-          "Lie face down keeping core lightly engaged",
-          "Pass stick over lower back and overhead with straight arms"
+          "Lie face down holding a stick with arms extended",
+          "Lift the stick off the ground while keeping forehead down to avoid neck strain"
         ],
-        "why": "Strengthens upper back extensors and increases shoulder range of motion.",
-        "start_sec": 17.3,
-        "end_sec": 30.5,
-        "timestamp_percent": 42,
+        "why": "Strengthens the lower traps and postural muscles responsible for pulling shoulders back.",
+        "start_sec": 17.0,
+        "end_sec": 22.5,
+        "timestamp_percent": 35,
         "has_video": true
       },
       {
         "step_number": 4,
-        "title": "Standing Towel Shoulder Pass-Through",
-        "dose": "15–20 reps (or 50 daily reps)",
+        "title": "Prone Stick Behind-the-Neck Pulldown",
+        "dose": "10-15 reps",
         "target_muscles": [
-          "Chest",
-          "Anterior Deltoids",
-          "Upper Back"
+          "Latissimus Dorsi",
+          "Rhomboids",
+          "Scapular Stabilizers"
         ],
         "cues": [
-          "Hold towel overhead pulled taut with wide grip",
-          "Smoothly sweep towel over head toward low back without bending elbows"
+          "Pull stick down behind head toward upper back",
+          "Squeeze shoulder blades together tightly at the bottom of the rep"
         ],
-        "why": "Stretches tight pectorals and opens up forward-rounded shoulders.",
-        "start_sec": 30.5,
-        "end_sec": 36.0,
-        "timestamp_percent": 60,
+        "why": "Builds scapular stability and upper back endurance for prolonged upright posture.",
+        "start_sec": 22.5,
+        "end_sec": 30.5,
+        "timestamp_percent": 46,
         "has_video": true
       },
       {
         "step_number": 5,
-        "title": "Standing Towel Lateral Side Bend",
-        "dose": "10–15 reps per side",
+        "title": "Standing Towel Shoulder Pass-Throughs",
+        "dose": "50 reps daily",
         "target_muscles": [
-          "Latissimus Dorsi",
-          "Obliques",
-          "Spine"
+          "Anterior Deltoids",
+          "Pectorals",
+          "Rotator Cuff"
         ],
         "cues": [
-          "Hold towel taut overhead with arms straight",
-          "Lean torso sideways to lengthen the lateral spine line"
+          "Hold towel with a wide grip and keep arms straight",
+          "Pass towel slowly overhead and down behind your back"
         ],
-        "why": "Enhances spinal lateral flexibility and side-body length.",
-        "start_sec": 36.0,
-        "end_sec": 40.5,
-        "timestamp_percent": 68,
+        "why": "Stretches tight chest and anterior shoulder muscles to reverse forward-rounded shoulders.",
+        "start_sec": 30.5,
+        "end_sec": 35.5,
+        "timestamp_percent": 60,
         "has_video": true
       },
       {
         "step_number": 6,
-        "title": "Standing Towel Behind-the-Head Pulldown",
-        "dose": "15 reps",
+        "title": "Standing Overhead Towel Side Bends",
+        "dose": "50 reps daily",
         "target_muscles": [
-          "Rhomboids",
-          "Middle Trapezius",
-          "Lats"
+          "Latissimus Dorsi",
+          "Obliques",
+          "Intercostals"
         ],
         "cues": [
-          "Pull towel taut while driving elbows down and back behind head",
-          "Actively squeeze scapulae together at the bottom of the pull"
+          "Reach overhead with towel taut between hands",
+          "Flex laterally from side to side without rotating hips"
         ],
-        "why": "Activates upper back postural muscles to reinforce tall alignment.",
-        "start_sec": 40.5,
-        "end_sec": 45.0,
-        "timestamp_percent": 76,
+        "why": "Mobilizes lateral spine and decompresses tightness along the side torso.",
+        "start_sec": 35.5,
+        "end_sec": 40.0,
+        "timestamp_percent": 68,
         "has_video": true
       },
       {
         "step_number": 7,
-        "title": "Standing Towel Torso Rotation",
-        "dose": "15–20 reps",
+        "title": "Towel Behind-the-Neck Lat Pulldowns",
+        "dose": "50 reps daily",
         "target_muscles": [
-          "Thoracic Spine",
-          "Obliques"
+          "Upper Back",
+          "Rhomboids",
+          "Posterior Deltoids"
         ],
         "cues": [
-          "Rest towel across upper traps holding both ends",
-          "Rotate chest side to side while keeping hips forward"
+          "Pull towel taut overhead and lower behind neck to shoulder level",
+          "Engage upper back muscles on the contraction"
         ],
-        "why": "Increases spinal rotation and unblocks upper back tightness.",
-        "start_sec": 45.0,
+        "why": "Sculpts upper back muscles while improving thoracic extension.",
+        "start_sec": 40.0,
+        "end_sec": 44.5,
+        "timestamp_percent": 76,
+        "has_video": true
+      },
+      {
+        "step_number": 8,
+        "title": "Neck-Supported Towel Torso Rotations",
+        "dose": "50 reps daily",
+        "target_muscles": [
+          "Thoracic Spine",
+          "Spinal Erectors",
+          "Core"
+        ],
+        "cues": [
+          "Rest towel across upper neck/shoulders",
+          "Rotate upper body side to side controlled and smooth"
+        ],
+        "why": "Mobilizes thoracic spine rotation to help you stand taller.",
+        "start_sec": 44.5,
         "end_sec": 50.5,
         "timestamp_percent": 86,
         "has_video": true
       },
       {
-        "step_number": 8,
-        "title": "Standing Towel Low Chest Opener",
-        "dose": "15 reps",
+        "step_number": 9,
+        "title": "Behind-the-Back Towel Shoulder Extension",
+        "dose": "50 reps daily",
         "target_muscles": [
           "Pectorals",
           "Anterior Deltoids",
-          "Rhomboids"
+          "Shoulder Flexors"
         ],
         "cues": [
-          "Hold towel behind lower back with straight arms",
-          "Lift hands gently away from hips to open chest and retract shoulders"
+          "Hold towel behind lower back",
+          "Lift arms backward away from hips while keeping chest up"
         ],
-        "why": "Stretches chest muscles and encourages natural shoulder retraction.",
+        "why": "Opens anterior shoulder capsule and encourages shoulder blade retraction.",
         "start_sec": 50.5,
         "end_sec": 55.3,
         "timestamp_percent": 95,
@@ -166,25 +186,25 @@
       }
     ],
     "tips": [
-      "Move slowly and avoid forcing any neck or shoulder stretch beyond comfort.",
-      "Perform these exercises daily or break them up as movement snacks during desk work."
+      "Move slowly and avoid forcing your neck into uncomfortable positions.",
+      "Perform these simple mobility movements daily or after long hours sitting at a desk."
     ],
     "primary_tag": "Mobility",
     "secondary_tag": "Posture",
     "other_tags": [
       "Upper Body",
-      "Home Workout"
+      "Stretching"
     ],
     "tags": [
       "Mobility",
       "Posture",
       "Upper Body",
-      "Home Workout"
+      "Stretching"
     ],
     "source_url": "https://www.instagram.com/p/Df-oHtSjWE9/?utm_source=ig_web_copy_link",
     "platform": "Instagram",
-    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/916180247_18354179845249324_8724924207756996868_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDgzODU0MTIxMjkyMDE3Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=oSiE0We369gQ7kNvwE3g35t&_nc_oc=AdoYdRh53r_FY5g2iWjGivrKzhl31kJbMalIBWNBXiY-T_UG3VU7q-uuj-D3i_mT1LN1QlTPkDcL41uju0fgYR4r&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=PywCzPEyAGDy04bxecvc0w&_nc_ss=7b789&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQVqrGICyhOXMG6C93ZupUNzkqSWC-OiBs1Y1Xc5VwVpEw&oe=6B1031C7",
-    "generated_at": "2026-11-28T10:03:01.681436"
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/916180247_18354179845249324_8724924207756996868_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDgzODU0MTIxMjkyMDE3Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=oSiE0We369gQ7kNvwE3g35t&_nc_oc=AdoYdRh53r_FY5g2iWjGivrKzhl31kJbMalIBWNBXiY-T_UG3VU7q-uuj-D3i_mT1LN1QlTPkDcL41uju0fgYR4r&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=z0zK4yyOFKAIevum5YfQEA&_nc_ss=7b789&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQVM5tgnvUMuAC6uPGXrRZyjfqJA5C_B-V4qHKPeltodZw&oe=6B1031C7",
+    "generated_at": "2026-11-28T10:11:04.140202"
   },
   {
     "id": "4-move-core-belly-fat-routine-4b9ea8",
