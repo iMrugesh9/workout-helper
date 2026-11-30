@@ -579,63 +579,6 @@
     "generated_at": "2026-11-27T21:54:04.273919"
   },
   {
-    "id": "full-body-dumbbell-cossack-row-7d7a84",
-    "title": "Full Body Dumbbell Cossack Row",
-    "category": "Full Body",
-    "difficulty": "Intermediate",
-    "estimated_duration": "10–15 min",
-    "blocks_count": "1 Exercise",
-    "description": "A dynamic compound movement integrating lower body lateral mobility with unilateral upper back strength. Alternating side lunges while rowing dumbbells builds hip stability, adductor flexibility, and functional back power.",
-    "equipment": [
-      "Dumbbells"
-    ],
-    "exercises": [
-      {
-        "step_number": 1,
-        "title": "Alternating Lateral Lunge with Dumbbell Row",
-        "dose": "4 sets × 20 reps",
-        "target_muscles": [
-          "Quadriceps",
-          "Glutes",
-          "Hamstrings",
-          "Latissimus Dorsi",
-          "Upper Back",
-          "Core"
-        ],
-        "cues": [
-          "Take a wide stance and sink your hips low into a side lunge",
-          "Keep your trailing leg extended while keeping your chest proud and spine neutral",
-          "Row the dumbbell up toward your ribcage with control before switching sides"
-        ],
-        "why": "Develops multi-planar hip mobility, adductor flexibility, and unilateral pulling strength in a single athletic drill.",
-        "start_sec": 0.0,
-        "end_sec": 8.0,
-        "timestamp_percent": 50,
-        "has_video": true
-      }
-    ],
-    "tips": [
-      "Keep your heel planted on the working leg during the lateral lunge for knee stability.",
-      "Engage your core to avoid excessive spinal rounding at the bottom of the movement."
-    ],
-    "primary_tag": "Full Body",
-    "secondary_tag": "Dumbbells",
-    "other_tags": [
-      "Strength",
-      "Mobility"
-    ],
-    "tags": [
-      "Full Body",
-      "Dumbbells",
-      "Strength",
-      "Mobility"
-    ],
-    "source_url": "https://www.instagram.com/p/DgJfD-2E4K2/?utm_source=ig_web_copy_link&avpt=NTc4MTIwNjQ2YQ==",
-    "platform": "Instagram",
-    "thumbnail_url": "",
-    "generated_at": "2026-11-27T21:50:56.640744"
-  },
-  {
     "id": "back-attack-workout-583bbe",
     "title": "Back Attack Workout",
     "category": "Upper Body",
