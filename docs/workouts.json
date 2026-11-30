@@ -1,5 +1,118 @@
 [
   {
+    "id": "dumbbell-full-body-workout-ea399b",
+    "title": "Dumbbell Full Body Workout",
+    "category": "Full Body",
+    "difficulty": "Intermediate",
+    "estimated_duration": "15-20 min",
+    "blocks_count": "1 Circuit",
+    "description": "A dynamic full-body dumbbell workout designed to build strength, improve muscular endurance, and enhance explosive power using controlled movements.",
+    "equipment": [
+      "Dumbbells",
+      "Bodyweight / None"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Dumbbell Lateral Lunge to Row",
+        "dose": "20 reps",
+        "target_muscles": [
+          "Quadriceps",
+          "Glutes",
+          "Back",
+          "Shoulders"
+        ],
+        "cues": [
+          "Step out wide into a lateral lunge",
+          "Row the dumbbell up while maintaining core engagement"
+        ],
+        "why": "Targets lower body stability and unilateral back strength simultaneously.",
+        "start_sec": 0,
+        "end_sec": 4,
+        "timestamp_percent": 10,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Dumbbell Snatch",
+        "dose": "30 reps",
+        "target_muscles": [
+          "Hamstrings",
+          "Glutes",
+          "Shoulders",
+          "Core"
+        ],
+        "cues": [
+          "Drive through your hips and explode upward",
+          "Keep the dumbbell close to your body as you press overhead"
+        ],
+        "why": "Develops explosive power, coordination, and total-body conditioning.",
+        "start_sec": 4,
+        "end_sec": 7,
+        "timestamp_percent": 30,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Dumbbell Clean and Press",
+        "dose": "20 reps",
+        "target_muscles": [
+          "Shoulders",
+          "Quadriceps",
+          "Core"
+        ],
+        "cues": [
+          "Clean the dumbbells to your shoulders with a powerful hip drive",
+          "Press overhead smoothly with control"
+        ],
+        "why": "Builds upper body strength and total body power.",
+        "start_sec": 7,
+        "end_sec": 11,
+        "timestamp_percent": 50,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Dumbbell Push Press",
+        "dose": "30 reps",
+        "target_muscles": [
+          "Shoulders",
+          "Triceps",
+          "Legs"
+        ],
+        "cues": [
+          "Use a slight dip in the knees to generate momentum",
+          "Drive the weights overhead explosively"
+        ],
+        "why": "Enhances shoulder strength and power transfer from the lower body.",
+        "start_sec": 11,
+        "end_sec": 15,
+        "timestamp_percent": 80,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Maintain a neutral spine and engaged core throughout every movement.",
+      "Choose a dumbbell weight that allows you to maintain proper form for high reps."
+    ],
+    "primary_tag": "Full Body",
+    "secondary_tag": "Dumbbells",
+    "other_tags": [
+      "Home Workout",
+      "Strength Training"
+    ],
+    "tags": [
+      "Full Body",
+      "Dumbbells",
+      "Home Workout",
+      "Strength Training"
+    ],
+    "source_url": "https://www.instagram.com/reel/Df9SRtuuRXk",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.71878-15/914612469_2340419186801612_4928273514316193132_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDQ2MTIyMzM2NDQwMDYxMjE2MjQzNTk5Nzg4Mzc4NDk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=vkgPXvI-zDMQ7kNvwFpxFjn&_nc_oc=AdpFszexVKF5w1cP21ieqbCDJmlr2CLFymkn940nKwhEAQ5dLtCZAJCzr_GSQlAAKsi98O2yzXTK3G08nGJMYU3N&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=AB8Jjh0AXzbJ_kEpi0qafw&_nc_ss=7b789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQVRwSyQQUBJ6QSr2sSI5WmLwqJCr_PmKsEfdWeVbcLAYw&oe=6B136B7F",
+    "generated_at": "2026-11-30T23:08:42.295604"
+  },
+  {
     "id": "posture-sculpting-spine-mobili-3a79f0",
     "title": "Posture Sculpting & Spine Mobility Routine",
     "category": "Mobility",
