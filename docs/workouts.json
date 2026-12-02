@@ -1,5 +1,124 @@
 [
   {
+    "id": "day-2-chest-workout-at-home-44f7cf",
+    "title": "Day 2 Chest Workout at Home",
+    "category": "Upper Body",
+    "difficulty": "Intermediate",
+    "estimated_duration": "15 min",
+    "blocks_count": "1 Circuit",
+    "description": "A comprehensive home chest workout targeting all angles using dumbbells, covering upper, middle, and lower chest development with no gym required.",
+    "equipment": [
+      "Dumbbells"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Pullovers",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Upper Chest"
+        ],
+        "cues": [
+          "Take the dumbbell behind your head with both hands",
+          "Stretch the upper chest"
+        ],
+        "why": "Develops the upper chest and brings lift to the body",
+        "start_sec": 0,
+        "end_sec": 7,
+        "timestamp_percent": 11,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Around the World",
+        "dose": "3 × 10 reps",
+        "target_muscles": [
+          "Overall Chest"
+        ],
+        "cues": [
+          "Tighten your chest",
+          "Rotate the dumbbell as you move it upward"
+        ],
+        "why": "Trains every muscle of the chest",
+        "start_sec": 7,
+        "end_sec": 12,
+        "timestamp_percent": 31,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Inside Fly",
+        "dose": "3 × 10 reps",
+        "target_muscles": [
+          "Middle Chest"
+        ],
+        "cues": [
+          "Lift the dumbbell inwards"
+        ],
+        "why": "Enhances the middle part of the chest",
+        "start_sec": 12,
+        "end_sec": 16,
+        "timestamp_percent": 48,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Upper Chest Fly",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Upper Chest"
+        ],
+        "cues": [
+          "Bring the dumbbell from your chest to shoulder level"
+        ],
+        "why": "Brings lift to the body",
+        "start_sec": 16,
+        "end_sec": 21,
+        "timestamp_percent": 68,
+        "has_video": true
+      },
+      {
+        "step_number": 5,
+        "title": "Lower Chest Press",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Lower Chest"
+        ],
+        "cues": [
+          "Bring your elbows back to stretch your chest",
+          "Bring them forward to squeeze"
+        ],
+        "why": "Makes the lower chest defined",
+        "start_sec": 21,
+        "end_sec": 27,
+        "timestamp_percent": 89,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Maintain controlled movements throughout each exercise to maximize muscle engagement.",
+      "Focus on squeezing the chest at the peak of every repetition."
+    ],
+    "primary_tag": "Upper Body",
+    "secondary_tag": "Chest Workout",
+    "other_tags": [
+      "Home Workout",
+      "Dumbbells",
+      "Strength"
+    ],
+    "tags": [
+      "Upper Body",
+      "Chest Workout",
+      "Home Workout",
+      "Dumbbells",
+      "Strength"
+    ],
+    "source_url": "https://www.instagram.com/reel/DffMy3zTaP1",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/893261165_1439377144409490_8674322762360898440_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNTk5Mjg2NDM0MTAwOTM5NzE0MzkzNzcxMzc3NDI4MjQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEyMDYuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=zC3DO2x6JaMQ7kNvwETe51Y&_nc_oc=Adp2mODliaWmndQDaxz5tZNZdawB8D8xYLSaN_Pj6BQu5INGSPbko5bS4aiX2MfS5zkgmYwRmtgmRXsB_-KA6R3k&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=-75HoJU-FgrQo_1g1z1x6w&_nc_ss=7b789&_nc_ct=RQosPBUIFQwlBAAAAA&oh=00_AQVWKCKc_2rfz9C-5OHoLppttBU7Apr6jY4pXor57wZCIw&oe=6B15F781",
+    "generated_at": "2026-12-02T19:39:42.944168"
+  },
+  {
     "id": "upper-back-mobility-posture-ro-162b37",
     "title": "Upper Back Mobility & Posture Routine",
     "category": "Mobility",
