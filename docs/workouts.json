@@ -1,5 +1,139 @@
 [
   {
+    "id": "5-daily-asanas-for-mobility-st-352fdc",
+    "title": "5 Daily Asanas for Mobility & Strength",
+    "category": "Mobility",
+    "difficulty": "Intermediate",
+    "estimated_duration": "10-15 min",
+    "blocks_count": "1 Flow",
+    "description": "A daily yoga mobility and stability routine designed to release stiff hips, strengthen the core, and improve overall functional mobility and balance.",
+    "equipment": [
+      "Yoga Mat",
+      "Bodyweight / None"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Dhanurasana (Bow Pose)",
+        "dose": "2 × 30 secs",
+        "target_muscles": [
+          "Hip Flexors",
+          "Spine",
+          "Chest"
+        ],
+        "cues": [
+          "Lie prone on the mat and bend knees to grip ankles.",
+          "Lift chest and thighs up while pressing feet back into hands."
+        ],
+        "why": "Opens up tight hip flexors and restores flexibility to a stiff spine.",
+        "start_sec": 0.0,
+        "end_sec": 6.5,
+        "timestamp_percent": 8,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Rajakapotasana Variation (Pigeon Pose Variation)",
+        "dose": "2 × 30 secs per side",
+        "target_muscles": [
+          "Glutes",
+          "Hips",
+          "Piriformis"
+        ],
+        "cues": [
+          "Fold front leg underneath hips while extending back leg straight.",
+          "Hinge forward gently over front leg to deepen hip stretch."
+        ],
+        "why": "Relieves tightness in glutes and deep hip rotators.",
+        "start_sec": 7.0,
+        "end_sec": 14.5,
+        "timestamp_percent": 28,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Utkata Konasana with Calf Raise (Goddess Pose)",
+        "dose": "2 × 30 secs",
+        "target_muscles": [
+          "Groin",
+          "Hips",
+          "Calves",
+          "Ankles"
+        ],
+        "cues": [
+          "Lower into a deep wide stance squat with knees out.",
+          "Elevate heels onto toes and hold to engage ankles and calves."
+        ],
+        "why": "Builds inner thigh strength while strengthening ankles and calves.",
+        "start_sec": 15.0,
+        "end_sec": 26.0,
+        "timestamp_percent": 53,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Navasana (Boat Pose)",
+        "dose": "2 × 30 secs",
+        "target_muscles": [
+          "Abs",
+          "Core",
+          "Hip Flexors"
+        ],
+        "cues": [
+          "Balance on tailbone with chest lifted and back straight.",
+          "Extend legs upward and reach arms forward alongside knees."
+        ],
+        "why": "Strengthens and stabilizes core muscles.",
+        "start_sec": 26.5,
+        "end_sec": 32.5,
+        "timestamp_percent": 78,
+        "has_video": true
+      },
+      {
+        "step_number": 5,
+        "title": "Ashta Chandrasana (High Lunge Pose)",
+        "dose": "2 × 30 secs per side",
+        "target_muscles": [
+          "Quadriceps",
+          "Glutes",
+          "Core",
+          "Shoulders"
+        ],
+        "cues": [
+          "Step one leg back into a deep high lunge position.",
+          "Reach arms straight overhead while maintaining balance on rear toes."
+        ],
+        "why": "Enhances full-body stability and lower body functional strength.",
+        "start_sec": 33.0,
+        "end_sec": 38.0,
+        "timestamp_percent": 93,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Focus on smooth breathing during holds to increase muscle relaxation and stretch depth.",
+      "Perform each pose consistently every day for optimal joint mobility gains."
+    ],
+    "primary_tag": "Mobility",
+    "secondary_tag": "Yoga",
+    "other_tags": [
+      "Full Body",
+      "Home Workout",
+      "Flexibility"
+    ],
+    "tags": [
+      "Mobility",
+      "Yoga",
+      "Full Body",
+      "Home Workout",
+      "Flexibility"
+    ],
+    "source_url": "https://www.instagram.com/reel/DfpDyq6yLmb/?utm_source=ig_web_copy_link&evlk=NTc4MTIwNjQ2YQ==",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/905618823_18431818840145410_5572611328204542230_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAyODc2ODAxNzg1NjM3OTI5MTE4NDMxODE4ODM3MTQ1NDEw.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=P3MOGFS2YIcQ7kNvwGFmHvv&_nc_oc=AdrZhKf7UWcXCDPJtR_60TCU_NRNrr1m18R3fmSt-H1g1UGscIMsoTYQHRYTbXonCD1BP_O3MHHgzcq3VaXifAGG&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=NOjQVcyxVA3oz-x0VllwyA&_nc_ss=7b389&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQVaa_nDT6WuSuJJjRWXy-6FzTB1IWD626msbhJlqVe4RA&oe=6B15FB5E",
+    "generated_at": "2026-12-02T21:38:34.031832"
+  },
+  {
     "id": "day-2-chest-workout-at-home-44f7cf",
     "title": "Day 2 Chest Workout at Home",
     "category": "Upper Body",
