@@ -1,5 +1,241 @@
 [
   {
+    "id": "full-body-in-15-min-7ae5fa",
+    "title": "Full-Body in 15 min",
+    "category": "Full Body",
+    "difficulty": "Intermediate",
+    "estimated_duration": "15 min",
+    "blocks_count": "1 Circuit",
+    "description": "A 15-minute full-body dumbbell workout focusing on compound movements, core stability, and functional strength to maximize efficiency.",
+    "equipment": [
+      "Dumbbells"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Squatted Cross Reach",
+        "dose": "3 × 10 reps",
+        "target_muscles": [
+          "Legs",
+          "Glutes",
+          "Shoulders",
+          "Obliques",
+          "Back"
+        ],
+        "cues": [
+          "Hold a deep squat position",
+          "Control the alternating reach across the body"
+        ],
+        "why": "Trains coordination and controlled spinal rotation while keeping lower body engaged.",
+        "start_sec": 3,
+        "end_sec": 6,
+        "timestamp_percent": 30,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Squatted Side Tilt",
+        "dose": "3 × 10 reps",
+        "target_muscles": [
+          "Quads",
+          "Glutes",
+          "Obliques"
+        ],
+        "cues": [
+          "Maintain a stable squat stance",
+          "Control the lateral side bend with your obliques"
+        ],
+        "why": "Builds lateral trunk strength and core control under load.",
+        "start_sec": 6,
+        "end_sec": 10,
+        "timestamp_percent": 50,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Squatted Core Crusher",
+        "dose": "3 × 10 reps",
+        "target_muscles": [
+          "Obliques",
+          "Back",
+          "Shoulders",
+          "Quads"
+        ],
+        "cues": [
+          "Keep lower body steady in a squat",
+          "Control trunk rotation and arm extension"
+        ],
+        "why": "Enhances trunk stability and rotational core strength.",
+        "start_sec": 10,
+        "end_sec": 13,
+        "timestamp_percent": 60,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Clean & Press",
+        "dose": "3 × 8 reps",
+        "target_muscles": [
+          "Legs",
+          "Hips",
+          "Shoulders",
+          "Triceps",
+          "Core"
+        ],
+        "cues": [
+          "Drive powerfully through the hips on the clean",
+          "Press overhead smoothly while stabilizing the core"
+        ],
+        "why": "Connects lower- and upper-body chain for explosive power and total body conditioning.",
+        "start_sec": 13,
+        "end_sec": 17,
+        "timestamp_percent": 70,
+        "has_video": true
+      },
+      {
+        "step_number": 5,
+        "title": "Squat Front Raise",
+        "dose": "3 × 10 reps",
+        "target_muscles": [
+          "Shoulders",
+          "Quads",
+          "Glutes",
+          "Core"
+        ],
+        "cues": [
+          "Raise dumbbells to eye level as you squat",
+          "Keep your core braced and posture upright"
+        ],
+        "why": "Combines anterior shoulder strength with lower body squat control.",
+        "start_sec": 17,
+        "end_sec": 20,
+        "timestamp_percent": 80,
+        "has_video": true
+      },
+      {
+        "step_number": 6,
+        "title": "Lateral Lunge Front Raise",
+        "dose": "3 × 10 reps per side",
+        "target_muscles": [
+          "Quads",
+          "Glutes",
+          "Inner Thighs",
+          "Shoulders"
+        ],
+        "cues": [
+          "Step out into a lateral lunge and control the descent",
+          "Raise the dumbbells in front as you return to center"
+        ],
+        "why": "Trains lateral leg strength, stability, and upper-body coordination.",
+        "start_sec": 20,
+        "end_sec": 23,
+        "timestamp_percent": 85,
+        "has_video": true
+      },
+      {
+        "step_number": 7,
+        "title": "Lateral Lunge Shoulder Press",
+        "dose": "3 × 8 reps per side",
+        "target_muscles": [
+          "Legs",
+          "Glutes",
+          "Shoulders",
+          "Triceps"
+        ],
+        "cues": [
+          "Power out of the lateral lunge",
+          "Press overhead simultaneously as you stabilize"
+        ],
+        "why": "Builds multi-planar strength and total body coordination.",
+        "start_sec": 23,
+        "end_sec": 27,
+        "timestamp_percent": 90,
+        "has_video": true
+      },
+      {
+        "step_number": 8,
+        "title": "Squat Lateral Raise",
+        "dose": "3 × 10 reps",
+        "target_muscles": [
+          "Shoulders",
+          "Quads",
+          "Trunk"
+        ],
+        "cues": [
+          "Hold the squat stance or raise during the movement",
+          "Control the lateral raise without swinging"
+        ],
+        "why": "Combines lateral shoulder work with lower-body endurance.",
+        "start_sec": 27,
+        "end_sec": 30,
+        "timestamp_percent": 93,
+        "has_video": true
+      },
+      {
+        "step_number": 9,
+        "title": "Goblet Squat",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Quads",
+          "Glutes",
+          "Core",
+          "Upper Back"
+        ],
+        "cues": [
+          "Hold the dumbbell vertically at your chest",
+          "Keep chest up and knees tracking over toes"
+        ],
+        "why": "Builds foundational leg strength and deep squat control.",
+        "start_sec": 30,
+        "end_sec": 34,
+        "timestamp_percent": 95,
+        "has_video": true
+      },
+      {
+        "step_number": 10,
+        "title": "Somersault Squat",
+        "dose": "3 × 10 reps",
+        "target_muscles": [
+          "Quads",
+          "Glutes",
+          "Core"
+        ],
+        "cues": [
+          "Keep the dumbbell hugged close to your chest",
+          "Emphasize knee extension as your hips rise"
+        ],
+        "why": "Isolates quad and lower body mechanics under continuous tension.",
+        "start_sec": 34,
+        "end_sec": 38,
+        "timestamp_percent": 98,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Choose a weight you can control throughout every movement, especially during raises.",
+      "Keep your reps smooth and your range of motion controlled.",
+      "Technique first. Then add load."
+    ],
+    "primary_tag": "Full Body",
+    "secondary_tag": "Dumbbells",
+    "other_tags": [
+      "Home Workout",
+      "Strength",
+      "Functional Training"
+    ],
+    "tags": [
+      "Full Body",
+      "Dumbbells",
+      "Home Workout",
+      "Strength",
+      "Functional Training"
+    ],
+    "source_url": "https://www.instagram.com/reel/Dga9Y1xxBn5",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/941323319_1833580167730309_844778223438845116_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjgxMzYwMzM2NjMxMjQ0MTE4MzM1ODAxNjQzOTY5NzY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjk0Mi5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=DgnJERI1LkoQ7kNvwFLzFZA&_nc_oc=Adp-1g_EsQYYt04P6_qptABpMdQooSsFpORGBN3rcHixXQWcwnWe4lshj_LR5UpopOUvI2H0hebh3BVHpz8XyqOP&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=XNxqkO4NcLfSvRfd1AvDxQ&_nc_ss=7b389&_nc_ct=RQosPBUIFQwlBAAAAA&oh=00_AQWV6dgXBo7k4esjHdQjGheu_rbbd553_d_LzSSPrk5ijA&oe=6B166536",
+    "generated_at": "2026-12-03T01:29:53.098524"
+  },
+  {
     "id": "5-daily-asanas-for-mobility-st-352fdc",
     "title": "5 Daily Asanas for Mobility & Strength",
     "category": "Mobility",
