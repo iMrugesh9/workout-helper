@@ -1,5 +1,153 @@
 [
   {
+    "id": "upper-back-mobility-posture-ro-162b37",
+    "title": "Upper Back Mobility & Posture Routine",
+    "category": "Mobility",
+    "difficulty": "Beginner",
+    "estimated_duration": "5 min",
+    "blocks_count": "1 Flow",
+    "description": "A 6-exercise routine designed to improve thoracic spine mobility, build shoulder blade control, and reduce stiffness in the upper back and neck.",
+    "equipment": [
+      "Yoga Mat",
+      "Bodyweight / None"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Reverse Prayer Stretch",
+        "dose": "20 reps",
+        "target_muscles": [
+          "Shoulders",
+          "Chest",
+          "Upper Back"
+        ],
+        "cues": [
+          "Bring hands together behind your back in a prayer position",
+          "Keep chest open and shoulders rolled back"
+        ],
+        "why": "Loosens rounded shoulders and stretches the chest and anterior shoulders.",
+        "start_sec": 0,
+        "end_sec": 2,
+        "timestamp_percent": 10,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Overhead Arm Reach & Hold",
+        "dose": "10 reps",
+        "target_muscles": [
+          "Shoulders",
+          "Upper Back",
+          "Lats"
+        ],
+        "cues": [
+          "Interlock hands behind head or reach overhead",
+          "Keep core braced and extend through the upper spine"
+        ],
+        "why": "Opens up the upper back and increases overhead range of motion.",
+        "start_sec": 2,
+        "end_sec": 5,
+        "timestamp_percent": 30,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Overhead Triceps & Side Bend Stretch",
+        "dose": "20 reps",
+        "target_muscles": [
+          "Lats",
+          "Obliques",
+          "Shoulders"
+        ],
+        "cues": [
+          "Reach one arm overhead and bend gently to the side",
+          "Keep hips stable and breathe deeply into the stretch"
+        ],
+        "why": "Adds mobility to the upper back and lateral torso.",
+        "start_sec": 5,
+        "end_sec": 9,
+        "timestamp_percent": 50,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Arm Circles / Goalpost Rotations",
+        "dose": "20 reps",
+        "target_muscles": [
+          "Shoulders",
+          "Rotator Cuff",
+          "Upper Back"
+        ],
+        "cues": [
+          "Raise arms to goalpost position and rotate through the shoulders",
+          "Maintain control throughout the full range of motion"
+        ],
+        "why": "Enhances shoulder mobility and joint health.",
+        "start_sec": 9,
+        "end_sec": 11,
+        "timestamp_percent": 70,
+        "has_video": true
+      },
+      {
+        "step_number": 5,
+        "title": "Hands-Behind-Head Thoracic Extension",
+        "dose": "20 reps",
+        "target_muscles": [
+          "Upper Back",
+          "Neck"
+        ],
+        "cues": [
+          "Interlock fingers behind head with elbows wide",
+          "Gently extend upper back upward"
+        ],
+        "why": "Frees up stiff shoulders and upper back vertebrae.",
+        "start_sec": 11,
+        "end_sec": 13,
+        "timestamp_percent": 85,
+        "has_video": true
+      },
+      {
+        "step_number": 6,
+        "title": "Standing Thoracic Side Bends",
+        "dose": "20 reps",
+        "target_muscles": [
+          "Spine",
+          "Obliques",
+          "Upper Back"
+        ],
+        "cues": [
+          "Place hands behind head and bend side to side",
+          "Focus on movement originating from the upper back"
+        ],
+        "why": "Strengthens and mobilizes posture muscles.",
+        "start_sec": 13,
+        "end_sec": 19,
+        "timestamp_percent": 95,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Perform these movements daily to counteract the effects of prolonged sitting.",
+      "Focus on quality of movement rather than speed."
+    ],
+    "primary_tag": "Mobility",
+    "secondary_tag": "Posture",
+    "other_tags": [
+      "Upper Body",
+      "Stretching"
+    ],
+    "tags": [
+      "Mobility",
+      "Posture",
+      "Upper Body",
+      "Stretching"
+    ],
+    "source_url": "https://www.instagram.com/reel/Dgba_obgZCi",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/937600854_18650882992051666_252168428554045736_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Mjk0MzgxMjQ0MjYyNDE2MjE4NjUwODgyOTg2MDUxNjY2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=pCeuQpZpwt0Q7kNvwH87RgD&_nc_oc=AdrIuz1C_bxJ0I49qTzZwA74GNfgAkNEi5r8k3v1CV_o19w56O7fWjCKu2gLa9b-_oTZxvx0ocBTrfrxh2r2ntxZ&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=1IIvGCMVyG6M5HcKBI_oug&_nc_ss=7b789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQVzEypOTgjDO8soNdk9TTNn_fX_6eLBgBXxTYYzhsQVsA&oe=6B1601A6",
+    "generated_at": "2026-12-02T19:35:44.568339"
+  },
+  {
     "id": "dumbbell-full-body-workout-ea399b",
     "title": "Dumbbell Full Body Workout",
     "category": "Full Body",
