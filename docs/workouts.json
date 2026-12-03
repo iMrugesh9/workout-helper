@@ -1,5 +1,59 @@
 [
   {
+    "id": "anterior-pelvic-tilt-correctio-7aa171",
+    "title": "Anterior Pelvic Tilt Correction Mobility",
+    "category": "Mobility",
+    "difficulty": "Intermediate",
+    "estimated_duration": "5-10 min",
+    "blocks_count": "1 Block",
+    "description": "A targeted mobility and stretching exercise designed to improve hip flexor flexibility, stretch the quads, and correct anterior pelvic tilt posture.",
+    "equipment": [
+      "Yoga Mat",
+      "Bodyweight / None"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Quad and Hip Flexor Stretch",
+        "dose": "3 × 30-45s hold",
+        "target_muscles": [
+          "Quads",
+          "Hip Flexors",
+          "Core"
+        ],
+        "cues": [
+          "Keep your knees together or slightly apart and lean back onto your hands or elbows",
+          "Tuck your pelvis under to flatten your lower back against the stretch"
+        ],
+        "why": "Lengthens tight hip flexors and quads to alleviate anterior pelvic tilt and improve lower spine alignment.",
+        "start_sec": 0,
+        "end_sec": 6,
+        "timestamp_percent": 50,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Do not force your lower back to arch excessively as you lean back.",
+      "Breathe deeply into the stretch to relax tight quadriceps and hip flexors."
+    ],
+    "primary_tag": "Mobility",
+    "secondary_tag": "Lower Body",
+    "other_tags": [
+      "Posture",
+      "Stretching"
+    ],
+    "tags": [
+      "Mobility",
+      "Lower Body",
+      "Posture",
+      "Stretching"
+    ],
+    "source_url": "https://www.instagram.com/reel/DczGCGROnUo/?utm_source=ig_web_copy_link",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/790945590_18627059770027857_1203048807427866416_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3NzU0OTQyODM0Nzc5NDcyODE4NjI3MDU5NzY3MDI3ODU3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEzMjAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=nUvp4KKaUdEQ7kNvwH_338D&_nc_oc=AdrHvTY2sYbCjDDedO4t2r3lYxGJzvK39WX0TgtSZ0xGFMf0kYa59Ey3I-aIkmYESxQMDjlCznx75ONxbcB4PO27&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=J5z3sUUGt85WB6892DqELA&_nc_ss=7b789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQXYn5S1IqgiPTkfzsn8VGaCwwZREMbEzxJydr_xvbZIXw&oe=6B16ED8B",
+    "generated_at": "2026-12-03T12:03:56.303644"
+  },
+  {
     "id": "posture-correction-hip-flexor--7ae491",
     "title": "Posture Correction & Hip Flexor Stretch Flow",
     "category": "Mobility",
