@@ -1,5 +1,60 @@
 [
   {
+    "id": "world-s-greatest-stretch-routi-63a88d",
+    "title": "World's Greatest Stretch Routine",
+    "category": "Mobility",
+    "difficulty": "Beginner",
+    "estimated_duration": "5 min",
+    "blocks_count": "1 Flow",
+    "description": "A comprehensive mobility flow known as the world's greatest stretch to improve flexibility, reduce muscle stiffness, and prevent injuries.",
+    "equipment": [
+      "Yoga Mat"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "World's Greatest Stretch",
+        "dose": "4-5 reps per side",
+        "target_muscles": [
+          "Hips",
+          "Hamstrings",
+          "Thoracic Spine",
+          "Groin"
+        ],
+        "cues": [
+          "Step right foot forward next to right hand with back leg straight",
+          "Lower elbow toward the ground and reach upward into thoracic rotation",
+          "Keep spine aligned and avoid bending back knee"
+        ],
+        "why": "Enhances hip mobility, spinal rotation, and overall lower body flexibility.",
+        "start_sec": 10,
+        "end_sec": 31,
+        "timestamp_percent": 45,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Perform this stretch consistently to see rapid improvements in mobility.",
+      "Focus on controlled breathing throughout each repetition."
+    ],
+    "primary_tag": "Mobility",
+    "secondary_tag": "Flexibility",
+    "other_tags": [
+      "Stretching",
+      "Warm-up"
+    ],
+    "tags": [
+      "Mobility",
+      "Flexibility",
+      "Stretching",
+      "Warm-up"
+    ],
+    "source_url": "https://www.instagram.com/reel/Dd8zzKOSruk/",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/830669362_18151757254538441_7947861486063987000_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5ODI5ODM4NTI0MDczNDYyODE4MTUxNzU3MjQ4NTM4NDQx.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjExNzkuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=XcSYHtcKsWEQ7kNvwEw7JUR&_nc_oc=AdrlWhV1o8vqaIDdNQuO7OCWlG2K6LkYgk4wdyymejRQKlfq0eDVvv6Il_fud_uOqx1aQ5F6J2Ty60OOTxtYzODq&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=_7bsxYojjHZty5Udkz7bBw&_nc_ss=7b789&_nc_ct=RQosPBUIFQwlBAAAAA&oh=00_AQUHPAOrOP_FggF9MTnk4sgTngd8ghLFoMfGYHLxC8j6cg&oe=6B16C95F",
+    "generated_at": "2026-12-03T11:54:21.835211"
+  },
+  {
     "id": "full-body-in-15-min-7ae5fa",
     "title": "Full-Body in 15 min",
     "category": "Full Body",
