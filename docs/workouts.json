@@ -1,5 +1,118 @@
 [
   {
+    "id": "4-mobility-exercises-if-you-si-680b35",
+    "title": "4 Mobility Exercises If You Sit All Day",
+    "category": "Mobility",
+    "difficulty": "Beginner",
+    "estimated_duration": "4 min",
+    "blocks_count": "1 Flow",
+    "description": "A targeted 4-exercise mobility flow designed to counteract the negative effects of prolonged sitting. Improves hip internal and external rotation, opens up the hip flexors, and strengthens the lower back and core.",
+    "equipment": [
+      "Yoga Mat",
+      "Bodyweight / None"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Butterfly Glute Bridge",
+        "dose": "45s work / 15s rest (or 10-12 reps)",
+        "target_muscles": [
+          "Glutes",
+          "Hip Adductors",
+          "Lower Back"
+        ],
+        "cues": [
+          "Place soles of feet together with knees spread wide.",
+          "Hold onto your ankles and press hips upward toward the ceiling."
+        ],
+        "why": "Opens up the inner thighs and hip adductors while activating glutes to relieve hip tightness.",
+        "start_sec": 0.0,
+        "end_sec": 2.0,
+        "timestamp_percent": 10,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Kneeling Quad & Hip Flexor Extension",
+        "dose": "45s work / 15s rest (or 8-10 reps)",
+        "target_muscles": [
+          "Quads",
+          "Hip Flexors",
+          "Core"
+        ],
+        "cues": [
+          "Kneel on the mat and lean back onto your hands behind your feet.",
+          "Drive your hips up towards the sky to stretch the front of your thighs."
+        ],
+        "why": "Stretches tight quads and hip flexors shortened by prolonged sitting.",
+        "start_sec": 2.0,
+        "end_sec": 4.0,
+        "timestamp_percent": 25,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Supine Leg Crossover",
+        "dose": "45s work / 15s rest (or 8 reps per side)",
+        "target_muscles": [
+          "Thoracic Spine",
+          "Glutes",
+          "Hip Rotators"
+        ],
+        "cues": [
+          "Lie on your back with arms extended out wide.",
+          "Lift one leg bent at 90 degrees and cross it over your body while keeping shoulders flat."
+        ],
+        "why": "Enhances spinal rotation and unlocks mobility in the hips and lower back.",
+        "start_sec": 4.0,
+        "end_sec": 6.0,
+        "timestamp_percent": 45,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Prone Hip Scorpion Reach",
+        "dose": "45s work / 15s rest (or 8 reps per side)",
+        "target_muscles": [
+          "Hip Flexors",
+          "Glutes",
+          "Lower Back"
+        ],
+        "cues": [
+          "Lie face down resting on your elbows or hands.",
+          "Lift one bent leg up and over behind you, tapping the floor on the opposite side."
+        ],
+        "why": "Builds hip extension strength while opening the anterior hip capsule and lower back.",
+        "start_sec": 6.0,
+        "end_sec": 8.0,
+        "timestamp_percent": 60,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Move slowly through each range of motion and avoid forcing any tight positions.",
+      "Breathe deeply into each stretch to encourage muscle relaxation and mobility."
+    ],
+    "primary_tag": "Mobility",
+    "secondary_tag": "Hip Mobility",
+    "other_tags": [
+      "Lower Back Relief",
+      "Bodyweight",
+      "Daily Routine"
+    ],
+    "tags": [
+      "Mobility",
+      "Hip Mobility",
+      "Lower Back Relief",
+      "Bodyweight",
+      "Daily Routine"
+    ],
+    "source_url": "https://www.instagram.com/reel/Df9CJ7bIs5y/?utm_source=ig_web_copy_link",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.71878-15/916220565_1476769737851787_828157674694478742_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDM5MDMxOTU2ODE3ODgwMjE3NTQ3OTEwNzIyNTY4MDQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=5yx2-QdNRxcQ7kNvwEHYHlI&_nc_oc=AdrDpdDtdoTacuN3S1c2sMfjg8eHNkxdvs8Z6E6-MP2odU3PTdCaH_gzoAqgtzE_j3ShOblRQn-dqEEY6UTEQFf2&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=kz0Mv35rmDjM-sQYedprcg&_nc_ss=7b389&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQV6NpGU9f20FwHwn3PXc_kW2JS1wwf_v13dzF7L0x2sYg&oe=6B16FF64",
+    "generated_at": "2026-12-03T13:48:56.419019"
+  },
+  {
     "id": "anterior-pelvic-tilt-correctio-7ae491",
     "title": "Anterior Pelvic Tilt Correction Mobility Stretch",
     "category": "Mobility",
