@@ -1,5 +1,59 @@
 [
   {
+    "id": "anterior-pelvic-tilt-correctio-7ae491",
+    "title": "Anterior Pelvic Tilt Correction Mobility Stretch",
+    "category": "Mobility",
+    "difficulty": "Intermediate",
+    "estimated_duration": "5 min",
+    "blocks_count": "1 Flow",
+    "description": "A targeted mobility stretch focusing on correcting anterior pelvic tilt, improving hip flexor flexibility, and aligning spinal posture.",
+    "equipment": [
+      "Yoga Mat",
+      "Bodyweight / None"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Kneeling Toe Squat Lean Back",
+        "dose": "3 × 30-45s hold",
+        "target_muscles": [
+          "Hip Flexors",
+          "Quads",
+          "Feet / Toes"
+        ],
+        "cues": [
+          "Tuck your pelvis under to flatten your lower back",
+          "Lean back gently while maintaining a posterior pelvic tilt"
+        ],
+        "why": "Improves ankle mobility, stretches the quads and hip flexors, and helps correct anterior pelvic tilt.",
+        "start_sec": 0.0,
+        "end_sec": 6.0,
+        "timestamp_percent": 50,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Focus on tucking your tailbone under to feel the stretch in the front of your hips and thighs.",
+      "Breathe deeply and avoid arching your lower back."
+    ],
+    "primary_tag": "Mobility",
+    "secondary_tag": "Posture",
+    "other_tags": [
+      "Hip Flexors",
+      "Core"
+    ],
+    "tags": [
+      "Mobility",
+      "Posture",
+      "Hip Flexors",
+      "Core"
+    ],
+    "source_url": "https://www.instagram.com/reel/DczGCGROnUo/",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/790945590_18627059770027857_1203048807427866416_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3NzU0OTQyODM0Nzc5NDcyODE4NjI3MDU5NzY3MDI3ODU3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEzMjAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=nUvp4KKaUdEQ7kNvwH_338D&_nc_oc=AdrHvTY2sYbCjDDedO4t2r3lYxGJzvK39WX0TgtSZ0xGFMf0kYa59Ey3I-aIkmYESxQMDjlCznx75ONxbcB4PO27&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=Mj8GDew8zFuZ197GHoFF7w&_nc_ss=7b789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQVaQmKgEeZmLqGS1xwuhWcQKo2QTyKcJpyU3fOr1OuIcQ&oe=6B16ED8B",
+    "generated_at": "2026-12-03T12:04:25.933543"
+  },
+  {
     "id": "anterior-pelvic-tilt-correctio-7aa171",
     "title": "Anterior Pelvic Tilt Correction Mobility",
     "category": "Mobility",
@@ -52,59 +106,6 @@
     "platform": "Instagram",
     "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/790945590_18627059770027857_1203048807427866416_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3NzU0OTQyODM0Nzc5NDcyODE4NjI3MDU5NzY3MDI3ODU3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEzMjAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=nUvp4KKaUdEQ7kNvwH_338D&_nc_oc=AdrHvTY2sYbCjDDedO4t2r3lYxGJzvK39WX0TgtSZ0xGFMf0kYa59Ey3I-aIkmYESxQMDjlCznx75ONxbcB4PO27&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=J5z3sUUGt85WB6892DqELA&_nc_ss=7b789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQXYn5S1IqgiPTkfzsn8VGaCwwZREMbEzxJydr_xvbZIXw&oe=6B16ED8B",
     "generated_at": "2026-12-03T12:03:56.303644"
-  },
-  {
-    "id": "posture-correction-hip-flexor--7ae491",
-    "title": "Posture Correction & Hip Flexor Stretch Flow",
-    "category": "Mobility",
-    "difficulty": "Intermediate",
-    "estimated_duration": "5-10 min",
-    "blocks_count": "1 Flow",
-    "description": "A targeted mobility exercise designed to improve posture, stretch hip flexors, and address anterior pelvic tilt.",
-    "equipment": [
-      "Yoga Mat"
-    ],
-    "exercises": [
-      {
-        "step_number": 1,
-        "title": "Kneeling Hip Flexor Lean-Back",
-        "dose": "3 × 30-45s hold",
-        "target_muscles": [
-          "Hip Flexors",
-          "Quads",
-          "Core"
-        ],
-        "cues": [
-          "Keep your glutes squeezed to protect your lower back",
-          "Lean back gradually while keeping hips extended"
-        ],
-        "why": "Stretches tight hip flexors and helps correct anterior pelvic tilt for improved posture.",
-        "start_sec": 0,
-        "end_sec": 6,
-        "timestamp_percent": 50,
-        "has_video": true
-      }
-    ],
-    "tips": [
-      "Maintain a posterior pelvic tilt during the stretch",
-      "Breathe deeply and avoid arching your lower back"
-    ],
-    "primary_tag": "Mobility",
-    "secondary_tag": "Posture",
-    "other_tags": [
-      "Hip Flexors",
-      "Stretching"
-    ],
-    "tags": [
-      "Mobility",
-      "Posture",
-      "Hip Flexors",
-      "Stretching"
-    ],
-    "source_url": "https://www.instagram.com/reel/DczGCGROnUo/",
-    "platform": "Instagram",
-    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/790945590_18627059770027857_1203048807427866416_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3NzU0OTQyODM0Nzc5NDcyODE4NjI3MDU5NzY3MDI3ODU3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEzMjAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=nUvp4KKaUdEQ7kNvwH_338D&_nc_oc=AdrHvTY2sYbCjDDedO4t2r3lYxGJzvK39WX0TgtSZ0xGFMf0kYa59Ey3I-aIkmYESxQMDjlCznx75ONxbcB4PO27&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=fe2Cehy-tgBFK4_Sg29m8A&_nc_ss=7b789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQUbiPGS2X53LFm5xaf6tpTcblxs7KKPWYtORL2h_B4UAw&oe=6B16ED8B",
-    "generated_at": "2026-12-03T12:03:40.570051"
   },
   {
     "id": "world-s-greatest-stretch-routi-63a88d",
