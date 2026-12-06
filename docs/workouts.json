@@ -1,5 +1,120 @@
 [
   {
+    "id": "4-minutes-to-unlock-your-lower-382b01",
+    "title": "4 Minutes to Unlock Your Lower Back",
+    "category": "Mobility",
+    "difficulty": "Beginner",
+    "estimated_duration": "4 min",
+    "blocks_count": "1 Flow",
+    "description": "A quick 4-minute routine designed to release tension, mobilize stiff hips, and decompress the lower back. It targets hip rotators and adductors to reduce stress on the lumbar spine.",
+    "equipment": [
+      "Yoga Mat",
+      "Foam Roller"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Foam Roller Adductor Release",
+        "dose": "60 seconds per side",
+        "target_muscles": [
+          "Adductors",
+          "Inner Thighs",
+          "Hip Flexors"
+        ],
+        "cues": [
+          "Lie face down resting on your elbows with one leg extended out to the side over the foam roller",
+          "Slowly roll from just above the knee up toward the groin to release inner thigh tension"
+        ],
+        "why": "Releasing tight adductors helps restore pelvis alignment and relieves pulling on the lower back.",
+        "start_sec": 0.0,
+        "end_sec": 2.5,
+        "timestamp_percent": 10,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Prone Scorpion Kicks",
+        "dose": "8–10 reps per side",
+        "target_muscles": [
+          "Lower Back",
+          "Glutes",
+          "Hip Flexors",
+          "Spine"
+        ],
+        "cues": [
+          "Lie prone on your stomach with forearms grounded",
+          "Bend one knee and rotate the hip to reach your foot across toward the opposite side while keeping chest grounded"
+        ],
+        "why": "Enhances rotational mobility through the lumbar-pelvic complex and stretches the anterior hip.",
+        "start_sec": 2.5,
+        "end_sec": 6.0,
+        "timestamp_percent": 30,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Prone Windshield Wipers",
+        "dose": "10–12 reps",
+        "target_muscles": [
+          "Hip Rotators",
+          "Lower Back",
+          "Gluteus Medius"
+        ],
+        "cues": [
+          "Lie flat on your belly with knees bent at 90 degrees and feet pointed to the ceiling",
+          "Gently sway both lower legs side to side in a controlled windshield wiper motion"
+        ],
+        "why": "Restores internal and external hip rotation to reduce compensatory stress on lumbar joints.",
+        "start_sec": 6.0,
+        "end_sec": 9.5,
+        "timestamp_percent": 60,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Quadruped Hip Rocks",
+        "dose": "10–12 reps",
+        "target_muscles": [
+          "Hips",
+          "Lower Back",
+          "Pelvic Floor",
+          "Core"
+        ],
+        "cues": [
+          "Set up on hands and knees with hands directly under shoulders and knees slightly wider than hips",
+          "Maintain a neutral spine as you slowly rock your hips back toward your heels and return forward"
+        ],
+        "why": "Gently mobilizes the hip joints and decompresses the lumbar spine throughout flexion.",
+        "start_sec": 9.5,
+        "end_sec": 13.0,
+        "timestamp_percent": 85,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Always move within a pain-free, comfortable range of motion.",
+      "Breathe deeply into your abdomen to promote parasympathetic down-regulation and muscle relaxation."
+    ],
+    "primary_tag": "Mobility",
+    "secondary_tag": "Lower Back",
+    "other_tags": [
+      "Hip Mobility",
+      "Recovery",
+      "Stretching"
+    ],
+    "tags": [
+      "Mobility",
+      "Lower Back",
+      "Hip Mobility",
+      "Recovery",
+      "Stretching"
+    ],
+    "source_url": "https://www.instagram.com/reel/DgAnjdxoP64",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.71878-15/902954863_1448939243513925_417222174496020193_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNTM5OTIyNzA5MDczMDY4MDE2OTQwNjA4NDU3MDYxODY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=J3CEGJ5sHZEQ7kNvwHLIOIB&_nc_oc=AdoEwKdnCGn6DAXMq2qSPAB8HCOPsidR-dhjn_A-cDIDA-deGlndO7METJqFMD5jXt2eYt8G8Jz484CKc-COu4ZU&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=XgzyGPsU3BRVcr5PiwIgwA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&oh=00_AQX_n4bUG3gNHyU_xYAq39sgQZsUzKzZh4uD70tqBl3pDg&oe=6B1AFE15",
+    "generated_at": "2026-12-06T15:32:57.663799"
+  },
+  {
     "id": "4-mobility-exercises-if-you-si-680b35",
     "title": "4 Mobility Exercises If You Sit All Day",
     "category": "Mobility",
