@@ -1,5 +1,140 @@
 [
   {
+    "id": "day-4-home-dumbbell-back-worko-3fa63f",
+    "title": "Day 4: Home Dumbbell Back Workout",
+    "category": "Upper Body",
+    "difficulty": "Intermediate",
+    "estimated_duration": "15–20 min",
+    "blocks_count": "1 Circuit",
+    "description": "A 5-exercise dumbbell back routine targeting all parts of the back including upper back, lats, rhomboids, and lower back for a wide, defined V-taper frame at home.",
+    "equipment": [
+      "Dumbbells",
+      "Stool or Bench"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Single Hand Rows",
+        "dose": "3 × 10 reps",
+        "target_muscles": [
+          "Upper Back",
+          "Trapezius",
+          "Lats"
+        ],
+        "cues": [
+          "Support yourself with one arm on a sturdy surface",
+          "Pull the dumbbell towards your chest while keeping your core tight",
+          "Squeeze the upper back at the top of the contraction"
+        ],
+        "why": "Widens and defines the upper back and trapezius muscles.",
+        "start_sec": 0.0,
+        "end_sec": 4.5,
+        "timestamp_percent": 10,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Dumbbell Pullovers",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Lower Lats",
+          "Core",
+          "Chest"
+        ],
+        "cues": [
+          "Lie back across a stool or bench with upper back supported",
+          "Lower the dumbbell overhead with a slight bend in the elbows",
+          "Drive through the lats to pull the dumbbell back up above your chest"
+        ],
+        "why": "Fills out lower lats to emphasize a classic V-taper physique.",
+        "start_sec": 4.5,
+        "end_sec": 9.5,
+        "timestamp_percent": 30,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Behind Raises",
+        "dose": "3 × 10 reps",
+        "target_muscles": [
+          "Overall Back",
+          "Rear Delts",
+          "Trapezius"
+        ],
+        "cues": [
+          "Stand tall holding light dumbbells at your sides",
+          "Raise arms overhead in a wide circular arc, squeezing the back throughout"
+        ],
+        "why": "Sculpts the entire back frame for improved muscle definition and posture.",
+        "start_sec": 9.5,
+        "end_sec": 13.5,
+        "timestamp_percent": 50,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Reverse Flys",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Rhomboids",
+          "Rear Delts",
+          "Upper Back"
+        ],
+        "cues": [
+          "Hinge forward at roughly 90 degrees with a flat spine",
+          "Raise dumbbells out to the sides while keeping arms slightly bent",
+          "Squeeze the shoulder blades together at the top"
+        ],
+        "why": "Develops the middle back and strengthens rear shoulder stabilizers.",
+        "start_sec": 13.5,
+        "end_sec": 17.5,
+        "timestamp_percent": 70,
+        "has_video": true
+      },
+      {
+        "step_number": 5,
+        "title": "Neutral Rowing",
+        "dose": "3 × 15 reps",
+        "target_muscles": [
+          "Lower Lats",
+          "Middle Lats",
+          "Erector Spinae"
+        ],
+        "cues": [
+          "Hinge forward at the hips with a neutral spine",
+          "Grasp a heavy dumbbell with both hands and row toward your belly button"
+        ],
+        "why": "Targets the lower to middle lats to build thickness and shape.",
+        "start_sec": 17.5,
+        "end_sec": 22.5,
+        "timestamp_percent": 90,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Maintain a flat neutral spine during all bent-over row variations to protect the lower back.",
+      "Focus on pulling with your back muscles and elbows rather than pulling purely with your biceps."
+    ],
+    "primary_tag": "Upper Body",
+    "secondary_tag": "Dumbbells",
+    "other_tags": [
+      "Back Workout",
+      "Home Workout",
+      "Strength"
+    ],
+    "tags": [
+      "Upper Body",
+      "Dumbbells",
+      "Back Workout",
+      "Home Workout",
+      "Strength"
+    ],
+    "source_url": "https://www.instagram.com/reel/DfkWRP8TexV",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/892495454_1136199635466956_1237106281218093192_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNzQ0MTkwOTE0ODI4MTk0MTExMzYxOTk2MzIxMzM2MjM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMDYuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&_nc_ohc=RXTyqTZYj94Q7kNvwGOLisI&_nc_oc=Adpn23-Ccci_CblT2YicKjfyU6-04nldPy3hNtsE6Dv2j0KGSLwFAL2ewmqCLLST4IFNN_gAygAL-FaKloDNYOdn&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=KMoPfeXCtuInx2_y8M_wuw&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQW2_rQhLkrgaceqZ5B4mn8E-ivgSdpz53M8MIHgqtk-gw&oe=6B1B3A4D",
+    "generated_at": "2026-12-06T19:59:48.498484"
+  },
+  {
     "id": "4-minutes-to-unlock-your-lower-382b01",
     "title": "4 Minutes to Unlock Your Lower Back",
     "category": "Mobility",
