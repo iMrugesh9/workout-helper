@@ -1,5 +1,116 @@
 [
   {
+    "id": "targeted-dumbbell-back-sculpt--3c6dea",
+    "title": "Targeted Dumbbell Back Sculpt Routine",
+    "category": "Upper Body",
+    "difficulty": "Intermediate",
+    "estimated_duration": "15–20 min",
+    "blocks_count": "1 Circuit",
+    "description": "A targeted dumbbell back routine designed to hit all regions of the lats and upper back. Features four specialized exercise variations to maximize back width, thickness, and muscular balance.",
+    "equipment": [
+      "Dumbbells",
+      "Stool / Bench"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Dumbbell Horizontal Row",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Upper Back",
+          "Rhomboids",
+          "Rear Deltoids",
+          "Trapezius"
+        ],
+        "cues": [
+          "Hinge forward at hips keeping flat back",
+          "Row dumbbells upward with wide elbows out to sides"
+        ],
+        "why": "Builds upper back thickness and targets the rear deltoids and rhomboids.",
+        "start_sec": 0.0,
+        "end_sec": 1.5,
+        "timestamp_percent": 6,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Single-Arm Bent Side Row",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Latissimus Dorsi",
+          "Upper Back"
+        ],
+        "cues": [
+          "Keep non-working side stable and hinge forward",
+          "Drive working elbow back toward hip with smooth tempo"
+        ],
+        "why": "Allows unilateral focus to correct imbalances and maximize lat squeeze.",
+        "start_sec": 1.5,
+        "end_sec": 3.0,
+        "timestamp_percent": 19,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Dumbbell Reverse Grip Row",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Lower Lats",
+          "Middle Back",
+          "Biceps"
+        ],
+        "cues": [
+          "Hold dumbbells with palms facing forward (supinated grip)",
+          "Pull weights back toward waist while hugging elbows to body"
+        ],
+        "why": "Emphasizes lower lat insertion points and improves grip-strength back engagement.",
+        "start_sec": 3.0,
+        "end_sec": 4.2,
+        "timestamp_percent": 31,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Dumbbell Pullover",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Latissimus Dorsi",
+          "Serratus Anterior",
+          "Chest"
+        ],
+        "cues": [
+          "Rest upper back across a stool or bench",
+          "Lower dumbbell overhead in controlled arc with slight elbow bend"
+        ],
+        "why": "Provides full lat elongation in a stretched position for complete hypertrophy.",
+        "start_sec": 4.2,
+        "end_sec": 5.5,
+        "timestamp_percent": 42,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Focus on driving backward with your elbows rather than pulling with your hands.",
+      "Maintain a neutral spine and core tension during all bent-over row variations to protect the lower back."
+    ],
+    "primary_tag": "Upper Body",
+    "secondary_tag": "Dumbbells",
+    "other_tags": [
+      "Back Workout",
+      "Home Workout"
+    ],
+    "tags": [
+      "Upper Body",
+      "Dumbbells",
+      "Back Workout",
+      "Home Workout"
+    ],
+    "source_url": "https://www.instagram.com/reel/DgjlircBD_L/?utm_source=ig_web_copy_link",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.71878-15/945037452_2111152646200198_5278779476604277236_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTI0MjAwMTEzMjg5NjIwMzE2NzQ1OTY5Mzc2NjMzNDE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=3tBqgq5SpjIQ7kNvwGdSlWo&_nc_oc=AdpPeoADavZ1T0TuzoS-YkV6jT8E5r9po_qhJrFl-Vjk7NhPhvHRTzpqKAMBxsNutZIt-tUnNCln7poIIma1MUHH&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=e9V_Pav-jeLnsehAmLzZQw&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQgVCiUEAAAA&oh=00_AQWpw2heJZP4QQLzwCHiDW2G6tPyPEGddCOSg6YSh5ZGtw&oe=6B1E598B",
+    "generated_at": "2026-12-09T03:28:23.676571"
+  },
+  {
     "id": "at-home-upper-body-dumbbell-wo-5c8ea5",
     "title": "At-Home Upper Body Dumbbell Workout",
     "category": "Upper Body",
