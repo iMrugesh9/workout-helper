@@ -1,5 +1,129 @@
 [
   {
+    "id": "at-home-upper-body-dumbbell-wo-5c8ea5",
+    "title": "At-Home Upper Body Dumbbell Workout",
+    "category": "Upper Body",
+    "difficulty": "Intermediate",
+    "estimated_duration": "15–20 min",
+    "blocks_count": "1 Circuit",
+    "description": "A targeted upper body dumbbell routine designed to build the back, rear deltoids, upper traps, and biceps without heavy machinery. Perform 3 sets of 12 reps for each movement.",
+    "equipment": [
+      "Dumbbells"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Dumbbell Side Rowing",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Lats",
+          "Rhomboids",
+          "Middle Traps"
+        ],
+        "cues": [
+          "Hinge forward at the hips with a flat back",
+          "Pull the dumbbell toward your hip while keeping the elbow close to the body"
+        ],
+        "why": "Strengthens the lats and upper back muscles to improve posture and pulling power.",
+        "start_sec": 0.0,
+        "end_sec": 3.5,
+        "timestamp_percent": 10,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Rear Delt Fly",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Rear Deltoids",
+          "Upper Back"
+        ],
+        "cues": [
+          "Maintain a bent-over stance with core engaged",
+          "Raise arms out to the sides with a slight bend in the elbows, squeezing shoulder blades together"
+        ],
+        "why": "Isolates the posterior deltoids to enhance shoulder symmetry and upper back endurance.",
+        "start_sec": 3.5,
+        "end_sec": 6.5,
+        "timestamp_percent": 28,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Elbow Side Raises",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Lateral Deltoids",
+          "Upper Traps"
+        ],
+        "cues": [
+          "Kneel upright with elbows bent at 90 degrees",
+          "Drive elbows out and upward to shoulder height while maintaining control"
+        ],
+        "why": "Targets the side deltoids to help build shoulder width and strength.",
+        "start_sec": 6.5,
+        "end_sec": 10.5,
+        "timestamp_percent": 47,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Back Shrugs",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Trapezius",
+          "Upper Back"
+        ],
+        "cues": [
+          "Hold dumbbells behind the body while kneeling",
+          "Elevate shoulders straight up toward the ears, hold briefly, and lower under control"
+        ],
+        "why": "Emphasizes upper trapezius development and improves shoulder girdle stability.",
+        "start_sec": 10.5,
+        "end_sec": 14.5,
+        "timestamp_percent": 69,
+        "has_video": true
+      },
+      {
+        "step_number": 5,
+        "title": "Preacher Curl",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Biceps Brachii"
+        ],
+        "cues": [
+          "Anchor your triceps against an inclined pad or support",
+          "Curl the dumbbell fully upward without moving the upper arm"
+        ],
+        "why": "Eliminates momentum to maximize biceps isolation and peak contraction.",
+        "start_sec": 14.5,
+        "end_sec": 18.0,
+        "timestamp_percent": 90,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Keep your core tight throughout all bent-over movements to support the spine.",
+      "Select a dumbbell weight that allows you to complete 12 reps with proper form and full range of motion."
+    ],
+    "primary_tag": "Upper Body",
+    "secondary_tag": "Dumbbells",
+    "other_tags": [
+      "Home Workout",
+      "Strength Training"
+    ],
+    "tags": [
+      "Upper Body",
+      "Dumbbells",
+      "Home Workout",
+      "Strength Training"
+    ],
+    "source_url": "https://www.instagram.com/reel/Dgrci-tBD2x/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ==",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.71878-15/946721552_1121359327403136_3819150870912414786_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzQ1NDIzOTIxNDI4ODMwNTk0NjM4NDgzNTEwODM3Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=seE9EUqceIYQ7kNvwHuCQ42&_nc_oc=AdoUKno9ORNLXGU9hHFthvbayXJTQLIWg66T4kxQpWs97-aWsWB82q7SHXDt4FE5Po91FP1q82sRDdJqIEFVOuzH&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=ITxqCahn9KYBcG9tzwhMsQ&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&oh=00_AQWuZ_zGog_g11DOxGp4opcMLrL9YxKudB5stffCayn6XA&oe=6B1E5654",
+    "generated_at": "2026-12-09T02:32:18.047489"
+  },
+  {
     "id": "rear-delt-upper-back-dumbbell--641ff6",
     "title": "Rear Delt & Upper Back Dumbbell Workout",
     "category": "Upper Body",
