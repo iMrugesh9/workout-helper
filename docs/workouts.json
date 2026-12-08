@@ -1,28 +1,30 @@
 [
   {
-    "id": "ultimate-upper-body-workout-at-769c84",
-    "title": "Ultimate Upper Body Workout at Home",
+    "id": "the-ultimate-upper-body-workou-769c84",
+    "title": "The Ultimate Upper Body Workout at Home",
     "category": "Upper Body",
     "difficulty": "Intermediate",
     "estimated_duration": "15–20 min",
     "blocks_count": "1 Circuit (3 Sets)",
-    "description": "A focused dumbbell upper body routine designed to build strength and hypertrophy in the biceps, triceps, shoulders, and upper back. Perform 3 sets of 12 reps per exercise with steady control.",
+    "description": "A targeted upper body dumbbell routine focusing on arms, shoulders, and upper back hyper-trophy. Performed with simple equipment for quick and effective home strength building.",
     "equipment": [
-      "Dumbbells"
+      "Dumbbells",
+      "Yoga Mat"
     ],
     "exercises": [
       {
         "step_number": 1,
         "title": "Dumbbell Biceps Curl",
-        "dose": "3 × 12 reps",
+        "dose": "3 sets × 12 reps",
         "target_muscles": [
-          "Biceps"
+          "Biceps Brachii",
+          "Brachialis"
         ],
         "cues": [
-          "Keep elbows pinned to your sides",
-          "Squeeze biceps at the peak of the curl"
+          "Keep elbows pinned to your sides throughout the movement.",
+          "Squeeze biceps firmly at the top before lowering under control."
         ],
-        "why": "Isolates the biceps brachii to increase arm size and upper arm strength.",
+        "why": "Builds peak biceps size and arm strength.",
         "start_sec": 0.0,
         "end_sec": 3.5,
         "timestamp_percent": 10,
@@ -31,16 +33,17 @@
       {
         "step_number": 2,
         "title": "Dumbbell Wrist Twist",
-        "dose": "3 × 12 reps",
+        "dose": "3 sets × 12 reps",
         "target_muscles": [
           "Forearms",
+          "Brachioradialis",
           "Biceps"
         ],
         "cues": [
-          "Maintain fixed upper arms",
-          "Rotate wrists smoothly to engage forearms"
+          "Maintain a neutral grip and rotate wrists inward and outward smoothy.",
+          "Control the rotation to engage forearm muscles fully."
         ],
-        "why": "Strengthens the forearms and grip stability.",
+        "why": "Strengthens forearm rotators and improves grip stability.",
         "start_sec": 3.5,
         "end_sec": 6.5,
         "timestamp_percent": 30,
@@ -49,15 +52,15 @@
       {
         "step_number": 3,
         "title": "Dumbbell Triceps Kickback",
-        "dose": "3 × 12 reps",
+        "dose": "3 sets × 12 reps",
         "target_muscles": [
-          "Triceps"
+          "Triceps Brachii"
         ],
         "cues": [
-          "Keep upper arm parallel to torso",
-          "Fully extend elbow backward with a short hold at the top"
+          "Hinge forward at the hips while keeping upper arm parallel to torso.",
+          "Extend arm fully backward until triceps are fully contracted."
         ],
-        "why": "Directly targets the triceps for complete arm muscle development.",
+        "why": "Isolates and strengthens all three heads of the triceps.",
         "start_sec": 6.5,
         "end_sec": 10.5,
         "timestamp_percent": 50,
@@ -65,17 +68,18 @@
       },
       {
         "step_number": 4,
-        "title": "Rear Delt Fly",
-        "dose": "3 × 12 reps",
+        "title": "Bent-Over Dumbbell Rear Delt Fly",
+        "dose": "3 sets × 12 reps",
         "target_muscles": [
           "Rear Deltoids",
+          "Rhomboids",
           "Upper Back"
         ],
         "cues": [
-          "Hinge forward with a straight spine",
-          "Lift dumbbells outward lead with elbows"
+          "Hinge forward with a flat spine.",
+          "Raise arms out to the sides with a slight bend in elbows, squeezing shoulder blades."
         ],
-        "why": "Develops the posterior deltoids and improves shoulder posture.",
+        "why": "Targets the posterior deltoids to improve shoulder posture and upper back width.",
         "start_sec": 10.5,
         "end_sec": 14.0,
         "timestamp_percent": 70,
@@ -84,44 +88,44 @@
       {
         "step_number": 5,
         "title": "Dumbbell Back Shrugs",
-        "dose": "3 × 12 reps",
+        "dose": "3 sets × 12 reps",
         "target_muscles": [
           "Trapezius",
           "Upper Back"
         ],
         "cues": [
-          "Raise shoulders straight up toward ears",
-          "Avoid rolling shoulders backward at top"
+          "Elevate shoulders straight up toward ears without swinging arms.",
+          "Pause at peak contraction before lowering slowly."
         ],
-        "why": "Builds upper trapezius strength and shoulder girdle thickness.",
+        "why": "Develops thick upper traps and enhances neck stability.",
         "start_sec": 14.0,
-        "end_sec": 17.0,
+        "end_sec": 17.5,
         "timestamp_percent": 90,
         "has_video": true
       }
     ],
     "tips": [
-      "Perform each rep with controlled tempo, avoiding momentum.",
-      "Exhale on the exertion phase of every repetition."
+      "Focus on slow eccentric lowering phases to maximize muscle tension.",
+      "Choose a dumbbell weight that allows full range of motion without swinging body momentum."
     ],
     "primary_tag": "Upper Body",
     "secondary_tag": "Dumbbells",
     "other_tags": [
       "Home Workout",
-      "Arm Workout",
-      "Strength Training"
+      "Strength",
+      "Hypertrophy"
     ],
     "tags": [
       "Upper Body",
       "Dumbbells",
       "Home Workout",
-      "Arm Workout",
-      "Strength Training"
+      "Strength",
+      "Hypertrophy"
     ],
     "source_url": "https://www.instagram.com/reel/Dgq6qHbSS4v/?utm_source=ig_web_copy_link",
     "platform": "Instagram",
-    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.71878-15/945581619_981454258121170_3734502813854702793_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzMwNTE5NjAzNTQ1MjQ2MzQxNTM2MzEwMTgyNzIzMjE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=OF6j3jM8FtQQ7kNvwEH5OsH&_nc_oc=AdqsvN-raNSwHJptlCmQ9z1KBHBv0St40MSx-xHteLrbT4IOkfZUMkhX_bmkbP__Dxcf8lc83i8DB-B52yvgPFv3&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=EvDenFSVy6w1Ix3mHKJW8A&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&oh=00_AQUrOVdMRY4XFNtch2vnAw4u9Wl2j-u70hFkKs1PFTyZlw&oe=6B1E61B6",
-    "generated_at": "2026-12-09T03:32:56.918408"
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.71878-15/945581619_981454258121170_3734502813854702793_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzMwNTE5NjAzNTQ1MjQ2MzQxNTM2MzEwMTgyNzIzMjE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=OF6j3jM8FtQQ7kNvwEH5OsH&_nc_oc=AdqsvN-raNSwHJptlCmQ9z1KBHBv0St40MSx-xHteLrbT4IOkfZUMkhX_bmkbP__Dxcf8lc83i8DB-B52yvgPFv3&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=JSKhNJTUZNvac01bszf3zA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&oh=00_AQXgBPxt52AQAB7f-rGA77VzUpW1TBC3WxiRiYKJ8_9foQ&oe=6B1E61B6",
+    "generated_at": "2026-12-09T03:33:50.613927"
   },
   {
     "id": "targeted-dumbbell-back-sculpt--3c6dea",
