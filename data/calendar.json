@@ -95,12 +95,14 @@
     "recurrence_interval": 3,
     "recurrence_cron": "",
     "recurrence_until": "",
-    "excluded_dates": [],
+    "excluded_dates": [
+      "2026-12-15"
+    ],
     "completed_dates": [
       "2026-12-12"
     ],
     "completed_at": null,
     "created_at": "2026-12-09T17:31:20.257769",
-    "updated_at": "2026-12-09T17:31:25.768955"
+    "updated_at": "2026-12-09T17:31:30.744331"
   }
 ]
