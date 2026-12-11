@@ -1,5 +1,111 @@
 [
   {
+    "id": "horseshoe-triceps-dumbbell-wor-74282f",
+    "title": "Horseshoe Triceps Dumbbell Workout",
+    "category": "Upper Body",
+    "difficulty": "Intermediate",
+    "estimated_duration": "15–20 min",
+    "blocks_count": "1 Circuit",
+    "description": "A targeted dumbbell workout routine designed to hit all three heads of the triceps to build horseshoe muscle definition and upper arm strength.",
+    "equipment": [
+      "Dumbbells",
+      "Chair"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Lying Dumbbell Extension",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Triceps (Long Head)",
+          "Triceps (Lateral Head)"
+        ],
+        "cues": [
+          "Keep elbows stationary while lowering the weight behind the head",
+          "Fully extend arms at the top without locking out harshly"
+        ],
+        "why": "Stretches the long head of the triceps under load for maximum muscle growth.",
+        "start_sec": 0.0,
+        "end_sec": 3.5,
+        "timestamp_percent": 12,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Cross-Hand Triceps Extension",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Triceps (Lateral Head)",
+          "Triceps (Medial Head)"
+        ],
+        "cues": [
+          "Control the dumbbell down across the body toward the opposite shoulder",
+          "Press back up using the triceps isolated focus"
+        ],
+        "why": "Isolates individual triceps heads through a unique angle of motion.",
+        "start_sec": 3.5,
+        "end_sec": 6.5,
+        "timestamp_percent": 35,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Close-Grip Dumbbell Press",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Triceps",
+          "Chest"
+        ],
+        "cues": [
+          "Keep elbows tucked close to the torso during the press",
+          "Squeeze the triceps tightly at the peak of the movement"
+        ],
+        "why": "Allows heavier loading to overload the triceps while engaging the chest.",
+        "start_sec": 6.5,
+        "end_sec": 10.5,
+        "timestamp_percent": 60,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Seated Overhead Triceps Extension",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Triceps (Long Head)"
+        ],
+        "cues": [
+          "Maintain upright seated posture with core engaged",
+          "Lower the weight smoothly behind your neck and extend fully upwards"
+        ],
+        "why": "Emphasizes peak contraction and full extension of the triceps long head.",
+        "start_sec": 10.5,
+        "end_sec": 14.0,
+        "timestamp_percent": 88,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Focus on controlled eccentric lowering to maximize time under tension.",
+      "Keep your elbows flared as little as possible to isolate the triceps effectively."
+    ],
+    "primary_tag": "Upper Body",
+    "secondary_tag": "Triceps Workout",
+    "other_tags": [
+      "Dumbbells",
+      "Home Workout"
+    ],
+    "tags": [
+      "Upper Body",
+      "Triceps Workout",
+      "Dumbbells",
+      "Home Workout"
+    ],
+    "source_url": "https://www.instagram.com/reel/DgemLGFBhVm/?utm_source=ig_web_copy_link&gwpx=NTc4MTIwNjQ2YQ==",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t15.5256-10/904557242_941634598915745_355805331638922427_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MzgzNzQwMzYzMzY4NTg2MjE3MjA4MDM5MDk2MDkwMjU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=UGVJebPr2LYQ7kNvwFH9wYV&_nc_oc=Adr0JdF0cNvdtoObiMbIsYmtliADD0EnqMTo_d-VXK3D9oeXLV8BLbfDRaYVpOq2yw8vECHaVw5nHRuzSzN_cYgl&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=7zrkuripgYQcX6ru8uo3wg&_nc_ss=7b389&_nc_ct=FQQlABUKLDwVCBUKJQQAAAA&oh=00_AQWGbeMcGOyCX79KvWjLQhc00njzjfEe805iZ-ajH5w0gg&oe=6B21E263",
+    "generated_at": "2026-12-11T19:09:09.974998"
+  },
+  {
     "id": "6-moves-to-make-your-upper-bac-2d9c45",
     "title": "6 Moves to Make Your Upper Back Feel 10 Years Younger",
     "category": "Mobility",
