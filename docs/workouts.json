@@ -1,5 +1,137 @@
 [
   {
+    "id": "at-home-dumbbell-chest-sculpt--7316ee",
+    "title": "At-Home Dumbbell Chest Sculpt Workout",
+    "category": "Upper Body",
+    "difficulty": "Intermediate",
+    "estimated_duration": "15–20 min",
+    "blocks_count": "1 Circuit",
+    "description": "A targeted upper body dumbbell workout designed to isolate all areas of the chest including inner, lower, mid, upper, and outer pectorals. Ideal for building chest definition, strength, and muscle balance at home.",
+    "equipment": [
+      "Dumbbells",
+      "Yoga Mat"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Dumbbell Hex Press",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Inner Chest",
+          "Pectoralis Major",
+          "Triceps"
+        ],
+        "cues": [
+          "Press the dumbbells firmly together throughout the entire motion.",
+          "Extend arms forward at chest height while squeezing your inner chest."
+        ],
+        "why": "Targets the inner pectoral fibers to enhance chest line definition.",
+        "start_sec": 0.0,
+        "end_sec": 2.5,
+        "timestamp_percent": 6,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Supinated Dumbbell Chest Raise",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Lower Chest",
+          "Pectoralis Major",
+          "Anterior Deltoids"
+        ],
+        "cues": [
+          "Hold dumbbells with palms facing upward (underhand grip).",
+          "Raise the weights upwards and slightly inward toward your chest line."
+        ],
+        "why": "Isolates the lower pectoral region and improves chest shape.",
+        "start_sec": 3.0,
+        "end_sec": 5.5,
+        "timestamp_percent": 21,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Neutral-Grip Dumbbell Front Fly",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Mid Chest",
+          "Pectoralis Major",
+          "Shoulders"
+        ],
+        "cues": [
+          "Maintain a slight bend in your elbows and face palms toward each other.",
+          "Lift the dumbbells to shoulder height while contracting the middle chest."
+        ],
+        "why": "Builds overall pectoral thickness and shoulder stability.",
+        "start_sec": 6.0,
+        "end_sec": 9.5,
+        "timestamp_percent": 42,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Dumbbell Upper Chest Press",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Upper Chest",
+          "Clavicular Head",
+          "Triceps"
+        ],
+        "cues": [
+          "Keep dumbbells pressed together as you push straight overhead.",
+          "Control the movement on the way down to maintain muscle tension."
+        ],
+        "why": "Targets the upper clavicular head of the chest for full chest development.",
+        "start_sec": 10.0,
+        "end_sec": 15.5,
+        "timestamp_percent": 65,
+        "has_video": true
+      },
+      {
+        "step_number": 5,
+        "title": "Kneeling Dumbbell Chest Fly",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Outer Chest",
+          "Pectoralis Major",
+          "Core"
+        ],
+        "cues": [
+          "Open arms wide while maintaining a soft bend in the elbows.",
+          "Bring the dumbbells together in front of your chest with control."
+        ],
+        "why": "Stretches and engages the outer chest fibers while building core stability.",
+        "start_sec": 16.0,
+        "end_sec": 18.5,
+        "timestamp_percent": 90,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Focus on a strong mind-muscle connection by squeezing the chest at peak contraction of every rep.",
+      "Maintain an upright torso and engage your core throughout all kneeling exercises."
+    ],
+    "primary_tag": "Chest",
+    "secondary_tag": "Upper Body",
+    "other_tags": [
+      "Dumbbells",
+      "Home Workout",
+      "Strength Training"
+    ],
+    "tags": [
+      "Chest",
+      "Upper Body",
+      "Dumbbells",
+      "Home Workout",
+      "Strength Training"
+    ],
+    "source_url": "https://www.instagram.com/reel/Dgz492To0p9/?utm_source=ig_web_copy_link&fqnt=NTc4MTIwNjQ2YQ==",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/950205085_18387261700240290_5729199213224755092_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTgzMTAzMDc0MDQzNzYyOTE4Mzg3MjYxNzAzMjQwMjkw.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyODQuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&_nc_ohc=rxeWo3DJqBUQ7kNvwEwd4UP&_nc_oc=Adovn9JmjadF-CDLvThFq7qK_Uo47BSLsM49nBEXfx8SacAKu8fuMF3MDJkFXadldswEhMd3XddQdPNQM73RbZV3&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=ssndvKsGChXXIio0juKSfQ&_nc_ss=7b789&_nc_ct=FQQlABUKLDwVCBUOJQQAAAA&oh=00_AQU4bbvLY_Aqjcxdut1spIJwjfJijW-07b7vQXbamDeZkg&oe=6B22279E",
+    "generated_at": "2026-12-12T02:26:48.282594"
+  },
+  {
     "id": "5-move-calisthenics-challenge-6dc6d3",
     "title": "5-Move Calisthenics Challenge",
     "category": "Full Body",
