@@ -1,5 +1,139 @@
 [
   {
+    "id": "5-move-calisthenics-challenge-6dc6d3",
+    "title": "5-Move Calisthenics Challenge",
+    "category": "Full Body",
+    "difficulty": "Intermediate",
+    "estimated_duration": "15–20 min",
+    "blocks_count": "1 Circuit (3 Rounds)",
+    "description": "A high-intensity bodyweight calisthenics circuit designed to build overall strength, endurance, and core stability. Complete all 5 exercises back-to-back for 3 total rounds.",
+    "equipment": [
+      "Yoga Mat",
+      "Bodyweight / None"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Push-ups",
+        "dose": "3 × 20 reps",
+        "target_muscles": [
+          "Chest",
+          "Triceps",
+          "Shoulders",
+          "Core"
+        ],
+        "cues": [
+          "Keep your body in a straight line from head to heels",
+          "Lower your chest close to the mat and push back up explosively"
+        ],
+        "why": "Develops upper body pressing strength in the chest, shoulders, and arms.",
+        "start_sec": 0.0,
+        "end_sec": 4.5,
+        "timestamp_percent": 10,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Air Squats",
+        "dose": "3 × 30 reps",
+        "target_muscles": [
+          "Quadriceps",
+          "Glutes",
+          "Hamstrings"
+        ],
+        "cues": [
+          "Keep feet shoulder-width apart and chest high",
+          "Lower hips back and down below parallel before driving up through heels"
+        ],
+        "why": "Builds lower body strength and endurance in the legs and glutes.",
+        "start_sec": 4.8,
+        "end_sec": 6.5,
+        "timestamp_percent": 28,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Lying Leg Raises",
+        "dose": "3 × 25 reps",
+        "target_muscles": [
+          "Lower Abs",
+          "Hip Flexors",
+          "Core"
+        ],
+        "cues": [
+          "Keep lower back flat against the floor throughout the movement",
+          "Raise legs smoothly to 90 degrees and lower slowly without resting on the ground"
+        ],
+        "why": "Strengthens the lower abdominal muscles and hip flexors.",
+        "start_sec": 6.8,
+        "end_sec": 8.8,
+        "timestamp_percent": 39,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Mountain Climbers",
+        "dose": "3 × 40 reps",
+        "target_muscles": [
+          "Core",
+          "Shoulders",
+          "Quadriceps",
+          "Cardio"
+        ],
+        "cues": [
+          "Hold a solid high plank with hands under shoulders",
+          "Drive knees toward chest in a rapid, alternating rhythm"
+        ],
+        "why": "Elevates heart rate while testing core and shoulder stability.",
+        "start_sec": 8.9,
+        "end_sec": 10.8,
+        "timestamp_percent": 49,
+        "has_video": true
+      },
+      {
+        "step_number": 5,
+        "title": "Forearm Plank Hold",
+        "dose": "3 × 1 min hold",
+        "target_muscles": [
+          "Core",
+          "Shoulders",
+          "Glutes"
+        ],
+        "cues": [
+          "Align elbows directly under shoulders and squeeze glutes",
+          "Maintain a flat back and avoid letting your lower back arch"
+        ],
+        "why": "Builds total-body isometric core control and endurance.",
+        "start_sec": 10.9,
+        "end_sec": 12.8,
+        "timestamp_percent": 59,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Perform exercises seamlessly with minimal transition time between moves for maximum intensity.",
+      "Rest 60 to 90 seconds between full rounds to recover before starting the next set."
+    ],
+    "primary_tag": "Calisthenics",
+    "secondary_tag": "Full Body",
+    "other_tags": [
+      "Bodyweight",
+      "Core",
+      "Home Workout"
+    ],
+    "tags": [
+      "Calisthenics",
+      "Full Body",
+      "Bodyweight",
+      "Core",
+      "Home Workout"
+    ],
+    "source_url": "https://youtube.com/shorts/XjSYQ46nUIY?si=fmxOjfDv8FzTCeq4",
+    "platform": "YouTube",
+    "thumbnail_url": "https://i.ytimg.com/vi/XjSYQ46nUIY/maxresdefault.jpg",
+    "generated_at": "2026-12-11T20:40:50.494303"
+  },
+  {
     "id": "horseshoe-triceps-dumbbell-wor-74282f",
     "title": "Horseshoe Triceps Dumbbell Workout",
     "category": "Upper Body",
