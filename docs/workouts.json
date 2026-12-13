@@ -1,5 +1,97 @@
 [
   {
+    "id": "3-essential-mobility-exercises-557be4",
+    "title": "3 Essential Mobility Exercises",
+    "category": "Mobility",
+    "difficulty": "Beginner",
+    "estimated_duration": "5–10 min",
+    "blocks_count": "1 Flow",
+    "description": "A focused 3-exercise mobility sequence targeting key joints from the hips to the thoracic spine. Perfect as a daily routine to counteract prolonged sitting and restore full-body joint integrity.",
+    "equipment": [
+      "Yoga Mat"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "World's Greatest Stretch",
+        "dose": "3 sets × 8–10 reps per side",
+        "target_muscles": [
+          "Thoracic Spine",
+          "Hip Flexors",
+          "Hamstrings",
+          "Groin"
+        ],
+        "cues": [
+          "Step forward into a deep runner's lunge with hands inside your front foot",
+          "Drop the inside elbow towards the floor, then rotate your chest open reaching to the ceiling"
+        ],
+        "why": "Mobilizes the entire body in one fluid sequence and exposes any mobility weak points.",
+        "start_sec": 3.5,
+        "end_sec": 16.5,
+        "timestamp_percent": 18,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Half-Kneeling Hip Rocker",
+        "dose": "3 sets × 8–10 reps per side",
+        "target_muscles": [
+          "Hip Flexors",
+          "Ankles",
+          "Hamstrings"
+        ],
+        "cues": [
+          "Drive the front knee forward past the toes to challenge ankle dorsiflexion",
+          "Shift your hips back to straighten the front leg and dynamically stretch the hamstring"
+        ],
+        "why": "Promotes dynamic flexion and extension across the ankle, knee, and hip joints simultaneously.",
+        "start_sec": 17.0,
+        "end_sec": 25.5,
+        "timestamp_percent": 45,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Adductor Rockers",
+        "dose": "3 sets × 8–10 reps per side",
+        "target_muscles": [
+          "Adductors",
+          "Hip Joint",
+          "Pelvis"
+        ],
+        "cues": [
+          "Set up on hands and knees with one leg extended directly out to the side",
+          "Keep your spine neutral as you gently rock your hips backward toward your heel"
+        ],
+        "why": "Restores hip joint integrity and frees up femur rotation that is restricted from sitting all day.",
+        "start_sec": 26.0,
+        "end_sec": 39.5,
+        "timestamp_percent": 68,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Move smoothly through your full available range of motion without forcing into sharp pain.",
+      "Perform 3 sets of 8 to 10 repetitions per side daily to unlock tight hips and maintain joint longevity."
+    ],
+    "primary_tag": "Mobility",
+    "secondary_tag": "Hip Mobility",
+    "other_tags": [
+      "Stretching",
+      "Full Body"
+    ],
+    "tags": [
+      "Mobility",
+      "Hip Mobility",
+      "Stretching",
+      "Full Body"
+    ],
+    "source_url": "https://www.instagram.com/reel/DeSo6YxSWPm/?utm_source=ig_web_copy_link&fqnt=NTc4MTIwNjQ2YQ==",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/841651352_18109090595207832_843171962159845111_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDAwNDQ0Mjk1Mjg3MjU4NDE2NjE4MTA5MDkwNTkyMjA3ODMy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=dr1vwYLonngQ7kNvwHg_lZ4&_nc_oc=AdooTBUK6WqknaONNenJKqaoRSP2XcMnjfDZ3a-W6R7hZMM4RRPbaMPcEpk-8m1HoMbSuRv-9f_-KYXGbBLEggG3&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=EHLgwdvHgsZuiOs1xHRk3g&_nc_ss=7b389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWMUZQZzWqSFtRS_otQERECPGv-iSdp-SUGCi4r_Y1nFQ&oe=6B2439B7",
+    "generated_at": "2026-12-13T14:37:16.767300"
+  },
+  {
     "id": "at-home-dumbbell-chest-sculpt--7316ee",
     "title": "At-Home Dumbbell Chest Sculpt Workout",
     "category": "Upper Body",
