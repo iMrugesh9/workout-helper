@@ -1,5 +1,133 @@
 [
   {
+    "id": "dumbbell-chest-builder-routine-370a62",
+    "title": "Dumbbell Chest Builder Routine",
+    "category": "Upper Body",
+    "difficulty": "Intermediate",
+    "estimated_duration": "15–20 min",
+    "blocks_count": "1 Circuit",
+    "description": "A targeted dumbbell chest workout performed on the floor to build and sculpt all areas of the pectorals. Focuses on full range of motion, controlled eccentric lowering, and squeeze at peak contraction.",
+    "equipment": [
+      "Dumbbells",
+      "Yoga Mat"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Dumbbell Floor Flyes",
+        "dose": "3 × 15 reps",
+        "target_muscles": [
+          "Chest",
+          "Anterior Deltoids"
+        ],
+        "cues": [
+          "Keep a slight bend in your elbows throughout the movement",
+          "Lower dumbbells until your upper arms touch the mat slightly, then squeeze chest to return"
+        ],
+        "why": "Isolates the chest muscles through horizontal adduction while protecting the shoulder joints using the floor as a depth stop.",
+        "start_sec": 0.0,
+        "end_sec": 9.7,
+        "timestamp_percent": 12,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Pronated Dumbbell Floor Flyes",
+        "dose": "3 × 15 reps",
+        "target_muscles": [
+          "Middle Chest",
+          "Lower Chest"
+        ],
+        "cues": [
+          "Maintain a wide path with palms facing forward",
+          "Contract your pectorals hard as you bring the dumbbells together over your chest"
+        ],
+        "why": "Targets the mid and lower chest fibers with a pronated wrist angle to vary muscle engagement.",
+        "start_sec": 9.7,
+        "end_sec": 19.1,
+        "timestamp_percent": 35,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Alternating Dumbbell Floor Press",
+        "dose": "3 × 15 reps",
+        "target_muscles": [
+          "Chest",
+          "Triceps",
+          "Core"
+        ],
+        "cues": [
+          "Press one dumbbell up vertically while keeping the other extended or loaded",
+          "Engage your core to prevent rotational twisting on the mat"
+        ],
+        "why": "Builds unilateral chest strength, core stability, and corrects muscular imbalances between sides.",
+        "start_sec": 19.1,
+        "end_sec": 26.6,
+        "timestamp_percent": 55,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Supinated Dumbbell Floor Press",
+        "dose": "3 × 15 reps",
+        "target_muscles": [
+          "Upper Chest",
+          "Triceps"
+        ],
+        "cues": [
+          "Hold dumbbells with an underhand grip (palms facing toward your head)",
+          "Press straight up while keeping elbows tucked close to your torso"
+        ],
+        "why": "Emphasizes the clavicular head (upper chest) through a supinated grip press motion.",
+        "start_sec": 26.6,
+        "end_sec": 34.6,
+        "timestamp_percent": 75,
+        "has_video": true
+      },
+      {
+        "step_number": 5,
+        "title": "Dumbbell Hex Press (Squeeze Press)",
+        "dose": "3 × 15 reps",
+        "target_muscles": [
+          "Inner Chest",
+          "Triceps"
+        ],
+        "cues": [
+          "Press the dumbbells firmly against each other throughout the entire range of motion",
+          "Lower slowly to your sternum and press explosively upwards"
+        ],
+        "why": "Creates maximum tension on the inner pectoral fibers through continuous isometric contraction.",
+        "start_sec": 34.6,
+        "end_sec": 41.6,
+        "timestamp_percent": 90,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Focus on pressing your lower back flat into the mat to stabilize your torso during floor presses.",
+      "Choose a dumbbell weight that allows you to complete 15 reps with proper form and a controlled negative."
+    ],
+    "primary_tag": "Upper Body",
+    "secondary_tag": "Dumbbells",
+    "other_tags": [
+      "Chest Workout",
+      "Home Workout",
+      "Strength"
+    ],
+    "tags": [
+      "Upper Body",
+      "Dumbbells",
+      "Chest Workout",
+      "Home Workout",
+      "Strength"
+    ],
+    "source_url": "https://www.instagram.com/p/DglHDsBE509/?utm_source=ig_web_copy_link&avpt=NTc4MTIwNjQ2YQ==",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/944355394_18660233884007669_1398171282331599770_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTY2OTc5NTg5MDE0NzMzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSiJ9&_nc_ohc=Tn1QDPh4x50Q7kNvwEvDkF0&_nc_oc=AdpyAvWdCYX3GM2GUrHZIumr_dGNppHSVFi0LvH3865FTcvEfpWgQkP0QaoZ-0i4UrEHPmCASvJ3TvMeP3MENJTC&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=Ig_ukTv-BvfE3xRHeTiy7A&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUKJQQAAAA&oh=00_AQVsWTRY_mRAu2lQ2kR35nAJXPu5lYMRBmbRrB07W0zuRA&oe=6B29EF4E",
+    "generated_at": "2026-12-17T23:20:33.703941"
+  },
+  {
     "id": "back-6-exercise-workout-542054",
     "title": "Back 6 Exercise Workout",
     "category": "Upper Body",
