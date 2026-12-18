@@ -1,5 +1,133 @@
 [
   {
+    "id": "killer-dumbbell-shoulder-worko-137c2e",
+    "title": "Killer Dumbbell Shoulder Workout",
+    "category": "Upper Body",
+    "difficulty": "Intermediate",
+    "estimated_duration": "15–20 min",
+    "blocks_count": "5 Exercises",
+    "description": "A high-intensity dumbbell shoulder workout designed to isolate all three deltoid heads. Performed from a kneeling position to eliminate momentum and maximize shoulder engagement.",
+    "equipment": [
+      "Dumbbells",
+      "Yoga Mat"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Around The World",
+        "dose": "3 sets × 15 reps (45s rest)",
+        "target_muscles": [
+          "Shoulders",
+          "Trapezius",
+          "Rotator Cuff"
+        ],
+        "cues": [
+          "Sweeping arc motion overhead with controlled control",
+          "Keep core tight and avoid leaning back"
+        ],
+        "why": "Builds mobility and complete deltoid engagement through a full circular range of motion.",
+        "start_sec": 0.0,
+        "end_sec": 14.7,
+        "timestamp_percent": 10,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Lateral Raises",
+        "dose": "3 sets × 15 reps (45s rest)",
+        "target_muscles": [
+          "Lateral Deltoids"
+        ],
+        "cues": [
+          "Lead with your elbows and maintain a slight bend in the arms",
+          "Raise weights until parallel to shoulder height"
+        ],
+        "why": "Targets the side deltoids to create cap shoulder width and roundness.",
+        "start_sec": 14.7,
+        "end_sec": 27.6,
+        "timestamp_percent": 33,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Upright Row",
+        "dose": "3 sets × 15 reps (45s rest)",
+        "target_muscles": [
+          "Lateral Deltoids",
+          "Trapezius"
+        ],
+        "cues": [
+          "Pull weights up close to your body leading with the elbows",
+          "Pause briefly at chest height before lowering under control"
+        ],
+        "why": "Strengthens upper traps and lateral deltoids for upper body posture and width.",
+        "start_sec": 27.6,
+        "end_sec": 39.3,
+        "timestamp_percent": 52,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Iso Front Raises",
+        "dose": "3 sets × 20 reps (45s rest)",
+        "target_muscles": [
+          "Anterior Deltoids",
+          "Core"
+        ],
+        "cues": [
+          "Hold one arm static at shoulder height while raising the opposite arm",
+          "Alternate sides smoothly without rocking the torso"
+        ],
+        "why": "Combines isometric tension with dynamic raises to overload the front deltoids.",
+        "start_sec": 39.3,
+        "end_sec": 53.0,
+        "timestamp_percent": 72,
+        "has_video": true
+      },
+      {
+        "step_number": 5,
+        "title": "Overhead Press",
+        "dose": "3 sets × 15 reps (45s rest)",
+        "target_muscles": [
+          "Anterior Deltoids",
+          "Triceps",
+          "Upper Chest"
+        ],
+        "cues": [
+          "Press dumbbells upward directly over your shoulders",
+          "Lower under control until elbows reach 90 degrees"
+        ],
+        "why": "Compounds shoulder strength and vertical pressing power.",
+        "start_sec": 53.0,
+        "end_sec": 63.95,
+        "timestamp_percent": 90,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Kneeling on a mat forces strict form by eliminating leg drive and momentum.",
+      "Select a moderate weight to ensure smooth tempo and full range of motion without straining."
+    ],
+    "primary_tag": "Upper Body",
+    "secondary_tag": "Shoulders",
+    "other_tags": [
+      "Dumbbells",
+      "Home Workout",
+      "Strength"
+    ],
+    "tags": [
+      "Upper Body",
+      "Shoulders",
+      "Dumbbells",
+      "Home Workout",
+      "Strength"
+    ],
+    "source_url": "https://www.instagram.com/p/DgmqH-zk7CC/?utm_source=ig_web_copy_link&lqvp=NTc4MTIwNjQ2YQ==",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/945943182_18366732517221025_5653414928453716325_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjEwNTk4MjAyMzE5NzkyMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb191c2VyX3NlbGVjdGVkX3RodW1ibmFpbC5DMy4hQWFDUXQ3a0hYb1cifQ%3D%3D&_nc_ohc=cosb3a9ztL0Q7kNvwG-yhrC&_nc_oc=AdoDHitPmjwTmb1LzAlwqkcDvg1FGATOSsdcgnFsiQa03Km6IGiUcrsKq5dbfirihEDnqd_4BJmYtiQ1XQ_EFIOp&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=5urOoPgdj8JemGeShQaPyA&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUOJQQAAAA&oh=00_AQXQAq3UgI6a3s-y-mJeie8rin5An97Zow5oiYfIuo-cJw&oe=6B2AD3B8",
+    "generated_at": "2026-12-18T14:57:11.342975"
+  },
+  {
     "id": "dumbbell-chest-builder-routine-370a62",
     "title": "Dumbbell Chest Builder Routine",
     "category": "Upper Body",
