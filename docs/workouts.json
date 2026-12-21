@@ -191,9 +191,7 @@
         "title": "Alternating Dumbbell Floor Press",
         "dose": "3 × 15 reps",
         "target_muscles": [
-          "Chest",
-          "Triceps",
-          "Core"
+          "Chest"
         ],
         "cues": [
           "Press one dumbbell up vertically while keeping the other extended or loaded",
@@ -203,6 +201,9 @@
         "start_sec": 19.1,
         "end_sec": 26.6,
         "timestamp_percent": 55,
+        "muscle_groups": [
+          "chest"
+        ],
         "has_video": true,
         "has_image": true
       },
