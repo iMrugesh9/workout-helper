@@ -77,8 +77,10 @@ h2{font-size:22px;margin:0 0 4px;font-weight:700;letter-spacing:.01em}
 .ex{
   background:var(--surface);border:1px solid var(--line);border-radius:14px;
   padding:14px 12px;display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:10px;
-  align-items:start;transition:background .2s,border-color .2s;
+  align-items:start;transition:background .2s,border-color .2s,box-shadow .2s;
+  scroll-margin-top:20px;
 }
+.ex:target{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft);}
 .ex.done{background:var(--done-soft);border-color:transparent}
 .ex .num{font-size:22px;font-weight:700;color:var(--ink3);line-height:1.1;padding-top:2px;font-variant-numeric:tabular-nums}
 .ex.done .num{color:var(--done)}
@@ -190,7 +192,7 @@ h2{font-size:22px;margin:0 0 4px;font-weight:700;letter-spacing:.01em}
     <div class="sec-note">Check off each exercise as you complete sets. Rest timer at the bottom.</div>
     <div class="list">
       
-      <article class="ex" data-id="ex-1">
+      <article class="ex" id="ex-1" data-id="ex-1">
         <div class="num">01</div>
         <div>
           <h3>Dhanurasana (Bow Pose)</h3>
@@ -219,7 +221,7 @@ h2{font-size:22px;margin:0 0 4px;font-weight:700;letter-spacing:.01em}
         </button>
       </article>
       
-      <article class="ex" data-id="ex-2">
+      <article class="ex" id="ex-2" data-id="ex-2">
         <div class="num">02</div>
         <div>
           <h3>Rajakapotasana Variation (Pigeon Pose Variation)</h3>
@@ -248,7 +250,7 @@ h2{font-size:22px;margin:0 0 4px;font-weight:700;letter-spacing:.01em}
         </button>
       </article>
       
-      <article class="ex" data-id="ex-3">
+      <article class="ex" id="ex-3" data-id="ex-3">
         <div class="num">03</div>
         <div>
           <h3>Utkata Konasana with Calf Raise (Goddess Pose)</h3>
@@ -277,7 +279,7 @@ h2{font-size:22px;margin:0 0 4px;font-weight:700;letter-spacing:.01em}
         </button>
       </article>
       
-      <article class="ex" data-id="ex-4">
+      <article class="ex" id="ex-4" data-id="ex-4">
         <div class="num">04</div>
         <div>
           <h3>Navasana (Boat Pose)</h3>
@@ -306,7 +308,7 @@ h2{font-size:22px;margin:0 0 4px;font-weight:700;letter-spacing:.01em}
         </button>
       </article>
       
-      <article class="ex" data-id="ex-5">
+      <article class="ex" id="ex-5" data-id="ex-5">
         <div class="num">05</div>
         <div>
           <h3>Ashta Chandrasana (High Lunge Pose)</h3>
