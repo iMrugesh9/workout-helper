@@ -1,5 +1,62 @@
 [
   {
+    "id": "advance-full-body-workout-chal-235ca0",
+    "title": "Advance Full Body Workout Challenge",
+    "category": "Upper Body",
+    "difficulty": "Advanced",
+    "estimated_duration": "10 min",
+    "blocks_count": "1 Exercise Challenge",
+    "description": "An intense bodyweight challenge designed to build tricep and core strength using sphinx push-ups. Follow the progressive overload schedule starting at 20 reps on Day 1 and progressing up to 90 reps by Day 9.",
+    "equipment": [
+      "Yoga Mat",
+      "Towel"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Sphinx Push-ups",
+        "dose": "20–90 reps (follow daily schedule)",
+        "target_muscles": [
+          "Triceps",
+          "Core",
+          "Shoulders",
+          "Chest"
+        ],
+        "cues": [
+          "Set up in a high plank with hands close together out in front",
+          "Keep the core brace tight and glutes engaged to prevent hip sagging",
+          "Lower your forearms slowly to the mat and drive through the palms to lock out the triceps"
+        ],
+        "why": "Provides intense mechanical tension on the triceps while heavily recruiting the anterior core for anti-extension stability.",
+        "start_sec": 1.0,
+        "end_sec": 11.4,
+        "timestamp_percent": 50,
+        "has_video": true,
+        "has_image": true
+      }
+    ],
+    "tips": [
+      "Break the higher rep target days into manageable sets with adequate rest rather than attempting one unbroken set.",
+      "If full plank becomes too challenging, drop to the knees while maintaining strict elbow extension form."
+    ],
+    "primary_tag": "Upper Body",
+    "secondary_tag": "Bodyweight",
+    "other_tags": [
+      "Triceps",
+      "Home Workout"
+    ],
+    "tags": [
+      "Upper Body",
+      "Bodyweight",
+      "Triceps",
+      "Home Workout"
+    ],
+    "source_url": "https://www.instagram.com/reel/DhPqdlJvu16/?utm_source=ig_web_copy_link",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.71878-15/958331014_2482582142276185_3879162128684329881_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzY0ODUzOTk5NDM1MzAxODE0NzQ2MTQzNzE0OTI3MTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=urFl_LCch0EQ7kNvwGFjBt5&_nc_oc=AdpOvXfszDQq_N1fQTpJVjGGOYy_tTRu8ntPFfFqiP65siThruntpN6CRbnL_MxtstJ6_uwXhgy5LO58l8wZ6tny&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=YAK0Xaeisn1sqrmkrRqMEw&_nc_ss=7b789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWJ_Zh9VaxWoO7xRWrTUdsqjYv7pbSLIWd83QfMr2PiNw&oe=6B3136C0",
+    "generated_at": "2026-12-23T12:43:10.832110"
+  },
+  {
     "id": "killer-dumbbell-shoulder-worko-137c2e",
     "title": "Killer Dumbbell Shoulder Workout",
     "category": "Upper Body",
