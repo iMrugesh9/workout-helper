@@ -1,12 +1,12 @@
 [
   {
-    "id": "advance-full-body-workout-chal-235ca0",
-    "title": "Advance Full Body Workout Challenge",
+    "id": "advance-full-body-home-workout-235ca0",
+    "title": "Advance Full Body Home Workout Challenge",
     "category": "Upper Body",
-    "difficulty": "Advanced",
+    "difficulty": "Intermediate",
     "estimated_duration": "10 min",
-    "blocks_count": "1 Exercise Challenge",
-    "description": "An intense bodyweight challenge designed to build tricep and core strength using sphinx push-ups. Follow the progressive overload schedule starting at 20 reps on Day 1 and progressing up to 90 reps by Day 9.",
+    "blocks_count": "1 Challenge Routine",
+    "description": "A bodyweight challenge progression combining close-grip diamond push-ups with dynamic hip pushbacks. Designed to progressively increase endurance, triceps strength, and shoulder stability over a 10-day cycle.",
     "equipment": [
       "Yoga Mat",
       "Towel"
@@ -14,47 +14,49 @@
     "exercises": [
       {
         "step_number": 1,
-        "title": "Sphinx Push-ups",
-        "dose": "20–90 reps (follow daily schedule)",
+        "title": "Diamond Push-Up to Pushback Flow",
+        "dose": "20–90 reps (progressive daily challenge)",
         "target_muscles": [
           "Triceps",
-          "Core",
+          "Chest",
           "Shoulders",
-          "Chest"
+          "Core"
         ],
         "cues": [
-          "Set up in a high plank with hands close together out in front",
-          "Keep the core brace tight and glutes engaged to prevent hip sagging",
-          "Lower your forearms slowly to the mat and drive through the palms to lock out the triceps"
+          "Place hands together in a diamond shape on a towel or mat directly beneath your chest",
+          "Lower your chest toward your hands while keeping your elbows tucked close to your ribs",
+          "Press up powerfully and push your hips back toward your heels into an extended stretch before the next rep"
         ],
-        "why": "Provides intense mechanical tension on the triceps while heavily recruiting the anterior core for anti-extension stability.",
-        "start_sec": 1.0,
-        "end_sec": 11.4,
-        "timestamp_percent": 50,
+        "why": "Focuses mechanical tension heavily on the triceps and chest while integrating active shoulder and lat extension between repetitions.",
+        "start_sec": 0.0,
+        "end_sec": 11.5,
+        "timestamp_percent": 45,
         "has_video": true,
         "has_image": true
       }
     ],
     "tips": [
-      "Break the higher rep target days into manageable sets with adequate rest rather than attempting one unbroken set.",
-      "If full plank becomes too challenging, drop to the knees while maintaining strict elbow extension form."
+      "Keep your abdominal muscles braced firmly throughout the forward press to protect your lumbar spine.",
+      "Break the daily target volume into manageable, high-quality sets across your workout session to maintain clean form."
     ],
-    "primary_tag": "Upper Body",
-    "secondary_tag": "Bodyweight",
+    "primary_tag": "Full Body",
+    "secondary_tag": "Upper Body",
     "other_tags": [
-      "Triceps",
-      "Home Workout"
+      "Home Workout",
+      "Bodyweight",
+      "Triceps"
     ],
     "tags": [
+      "Full Body",
       "Upper Body",
+      "Home Workout",
       "Bodyweight",
-      "Triceps",
-      "Home Workout"
+      "Triceps"
     ],
     "source_url": "https://www.instagram.com/reel/DhPqdlJvu16/?utm_source=ig_web_copy_link",
     "platform": "Instagram",
-    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.71878-15/958331014_2482582142276185_3879162128684329881_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzY0ODUzOTk5NDM1MzAxODE0NzQ2MTQzNzE0OTI3MTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=urFl_LCch0EQ7kNvwGFjBt5&_nc_oc=AdpOvXfszDQq_N1fQTpJVjGGOYy_tTRu8ntPFfFqiP65siThruntpN6CRbnL_MxtstJ6_uwXhgy5LO58l8wZ6tny&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=YAK0Xaeisn1sqrmkrRqMEw&_nc_ss=7b789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWJ_Zh9VaxWoO7xRWrTUdsqjYv7pbSLIWd83QfMr2PiNw&oe=6B3136C0",
-    "generated_at": "2026-12-23T12:43:10.832110"
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.71878-15/958331014_2482582142276185_3879162128684329881_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzY0ODUzOTk5NDM1MzAxODE0NzQ2MTQzNzE0OTI3MTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMyLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=urFl_LCch0EQ7kNvwGFjBt5&_nc_oc=AdpOvXfszDQq_N1fQTpJVjGGOYy_tTRu8ntPFfFqiP65siThruntpN6CRbnL_MxtstJ6_uwXhgy5LO58l8wZ6tny&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=J4t0uY5WjJ9UvyATnmryiA&_nc_ss=7b789&_nc_ct=FQQlBhUILDwVCBUKJQQAAAA&oh=00_AQUHowoTYr3okt6nd86jRravTY8LgGKN5HTH9Wy5Q9kqUw&oe=6B3136C0",
+    "generated_at": "2026-12-23T12:43:55.778898"
   },
   {
     "id": "killer-dumbbell-shoulder-worko-137c2e",
