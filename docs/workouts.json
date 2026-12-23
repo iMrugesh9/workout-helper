@@ -1,12 +1,12 @@
 [
   {
     "id": "advance-full-body-home-workout-235ca0",
-    "title": "Advance Full Body Home Workout Challenge",
-    "category": "Upper Body",
-    "difficulty": "Intermediate",
+    "title": "Advance Full Body Home Workout",
+    "category": "Full Body",
+    "difficulty": "Advanced",
     "estimated_duration": "10 min",
-    "blocks_count": "1 Challenge Routine",
-    "description": "A bodyweight challenge progression combining close-grip diamond push-ups with dynamic hip pushbacks. Designed to progressively increase endurance, triceps strength, and shoulder stability over a 10-day cycle.",
+    "blocks_count": "1 Circuit",
+    "description": "An advanced full-body bodyweight sliding push exercise focusing on core strength, shoulders, chest, and lower body activation using a floor towel.",
     "equipment": [
       "Yoga Mat",
       "Towel"
@@ -14,49 +14,47 @@
     "exercises": [
       {
         "step_number": 1,
-        "title": "Diamond Push-Up to Pushback Flow",
-        "dose": "20–90 reps (progressive daily challenge)",
+        "title": "Kneeling Sliding Push-Outs",
+        "dose": "20 reps",
         "target_muscles": [
-          "Triceps",
-          "Chest",
+          "Core",
           "Shoulders",
-          "Core"
+          "Chest",
+          "Triceps",
+          "Glutes"
         ],
         "cues": [
-          "Place hands together in a diamond shape on a towel or mat directly beneath your chest",
-          "Lower your chest toward your hands while keeping your elbows tucked close to your ribs",
-          "Press up powerfully and push your hips back toward your heels into an extended stretch before the next rep"
+          "Keep your core engaged throughout the movement.",
+          "Slide forward slowly and maintain body control."
         ],
-        "why": "Focuses mechanical tension heavily on the triceps and chest while integrating active shoulder and lat extension between repetitions.",
-        "start_sec": 0.0,
-        "end_sec": 11.5,
-        "timestamp_percent": 45,
+        "why": "Builds exceptional core strength, shoulder stability, and upper body endurance.",
+        "start_sec": 2,
+        "end_sec": 11,
+        "timestamp_percent": 50,
         "has_video": true,
         "has_image": true
       }
     ],
     "tips": [
-      "Keep your abdominal muscles braced firmly throughout the forward press to protect your lumbar spine.",
-      "Break the daily target volume into manageable, high-quality sets across your workout session to maintain clean form."
+      "Increase reps by 10 each day as indicated in the plan.",
+      "Take rest days on scheduled intervals to allow full muscle recovery."
     ],
     "primary_tag": "Full Body",
-    "secondary_tag": "Upper Body",
+    "secondary_tag": "Home Workout",
     "other_tags": [
-      "Home Workout",
       "Bodyweight",
-      "Triceps"
+      "Core"
     ],
     "tags": [
       "Full Body",
-      "Upper Body",
       "Home Workout",
       "Bodyweight",
-      "Triceps"
+      "Core"
     ],
     "source_url": "https://www.instagram.com/reel/DhPqdlJvu16/?utm_source=ig_web_copy_link",
     "platform": "Instagram",
-    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.71878-15/958331014_2482582142276185_3879162128684329881_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzY0ODUzOTk5NDM1MzAxODE0NzQ2MTQzNzE0OTI3MTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMyLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=urFl_LCch0EQ7kNvwGFjBt5&_nc_oc=AdpOvXfszDQq_N1fQTpJVjGGOYy_tTRu8ntPFfFqiP65siThruntpN6CRbnL_MxtstJ6_uwXhgy5LO58l8wZ6tny&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=J4t0uY5WjJ9UvyATnmryiA&_nc_ss=7b789&_nc_ct=FQQlBhUILDwVCBUKJQQAAAA&oh=00_AQUHowoTYr3okt6nd86jRravTY8LgGKN5HTH9Wy5Q9kqUw&oe=6B3136C0",
-    "generated_at": "2026-12-23T12:43:55.778898"
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.71878-15/958331014_2482582142276185_3879162128684329881_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzY0ODUzOTk5NDM1MzAxODE0NzQ2MTQzNzE0OTI3MTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=urFl_LCch0EQ7kNvwGFjBt5&_nc_oc=AdpOvXfszDQq_N1fQTpJVjGGOYy_tTRu8ntPFfFqiP65siThruntpN6CRbnL_MxtstJ6_uwXhgy5LO58l8wZ6tny&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=zelHQhGZLY6ZYcopp0ES5w&_nc_ss=7b789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQW7MkdxOJ6wMgRudM-fStNlJz4IqGbkvfxpLuO36pzaFQ&oe=6B316F00",
+    "generated_at": "2026-12-23T15:42:35.493032"
   },
   {
     "id": "killer-dumbbell-shoulder-worko-137c2e",
