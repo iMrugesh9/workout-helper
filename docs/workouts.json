@@ -1,5 +1,262 @@
 [
   {
+    "id": "full-body-warm-up-routine-5bb3df",
+    "title": "Full Body Warm-Up Routine",
+    "category": "Mobility",
+    "difficulty": "Beginner",
+    "estimated_duration": "5–10 min",
+    "blocks_count": "1 Dynamic Warm-up Circuit",
+    "description": "A comprehensive dynamic warm-up routine designed to increase heart rate, mobilises major joints, and stretch key muscle groups before a workout. Ideal for preparing the entire body for strength or cardio training.",
+    "equipment": [
+      "Yoga Mat",
+      "Bodyweight / None"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Neck Rotations",
+        "dose": "10 rotations per direction",
+        "target_muscles": [
+          "Neck",
+          "Trapezius"
+        ],
+        "cues": [
+          "Slowly roll your neck in gentle circles",
+          "Keep shoulders relaxed and down"
+        ],
+        "why": "Relieves cervical tension and improves neck range of motion.",
+        "start_sec": 0.0,
+        "end_sec": 2.5,
+        "timestamp_percent": 3,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Arm Circles",
+        "dose": "10-15 reps forward & backward",
+        "target_muscles": [
+          "Shoulders",
+          "Rotator Cuff"
+        ],
+        "cues": [
+          "Extend arms straight out to the sides",
+          "Make controlled circular motions starting small and expanding"
+        ],
+        "why": "Warms up shoulder joints and rotator cuff muscles.",
+        "start_sec": 2.5,
+        "end_sec": 4.5,
+        "timestamp_percent": 10,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "High Knees",
+        "dose": "20-30 seconds",
+        "target_muscles": [
+          "Hip Flexors",
+          "Quads",
+          "Calves"
+        ],
+        "cues": [
+          "Drive knees upward toward chest alternately",
+          "Stay light on the balls of your feet with active core"
+        ],
+        "why": "Increases heart rate and elevates core body temperature while firing up hip flexors.",
+        "start_sec": 4.5,
+        "end_sec": 7.5,
+        "timestamp_percent": 17,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Jumping Jacks",
+        "dose": "20-30 seconds",
+        "target_muscles": [
+          "Calves",
+          "Shoulders",
+          "Full Body"
+        ],
+        "cues": [
+          "Jump feet wide while raising arms overhead",
+          "Land softly and maintain a steady rhythmic rhythm"
+        ],
+        "why": "Boosts cardiovascular blood flow and primes full-body coordination.",
+        "start_sec": 7.5,
+        "end_sec": 9.5,
+        "timestamp_percent": 24,
+        "has_video": true
+      },
+      {
+        "step_number": 5,
+        "title": "Vertical Arm Swings",
+        "dose": "10-12 reps per arm",
+        "target_muscles": [
+          "Lats",
+          "Shoulders",
+          "Chest"
+        ],
+        "cues": [
+          "Swing one arm up overhead while the other swings down behind hips",
+          "Maintain upright torso posture"
+        ],
+        "why": "Opens shoulders vertically and dynamic stretch for lats and chest.",
+        "start_sec": 9.5,
+        "end_sec": 11.5,
+        "timestamp_percent": 29,
+        "has_video": true
+      },
+      {
+        "step_number": 6,
+        "title": "Cross-Body Shoulder Stretch",
+        "dose": "15-20 seconds per side",
+        "target_muscles": [
+          "Rear Deltoids",
+          "Upper Back"
+        ],
+        "cues": [
+          "Pull one arm across chest using opposite forearm",
+          "Keep pulled shoulder pressed down away from ear"
+        ],
+        "why": "Stretches posterior deltoid and upper back muscles.",
+        "start_sec": 11.5,
+        "end_sec": 13.5,
+        "timestamp_percent": 35,
+        "has_video": true
+      },
+      {
+        "step_number": 7,
+        "title": "Horizontal Arm Swings",
+        "dose": "10-15 reps",
+        "target_muscles": [
+          "Chest",
+          "Upper Back"
+        ],
+        "cues": [
+          "Swing arms wide to open chest, then cross them over chest",
+          "Alternate which arm crosses top on each rep"
+        ],
+        "why": "Dynamically mobilizes pectorals and upper back thoracic spine.",
+        "start_sec": 13.5,
+        "end_sec": 16.5,
+        "timestamp_percent": 42,
+        "has_video": true
+      },
+      {
+        "step_number": 8,
+        "title": "Side Neck Stretch",
+        "dose": "15 seconds per side",
+        "target_muscles": [
+          "Upper Trapezius",
+          "Levator Scapulae"
+        ],
+        "cues": [
+          "Gently tilt head toward shoulder using hand for light pressure",
+          "Keep opposite arm reaching downward to deepen stretch"
+        ],
+        "why": "Releases tightness in neck and upper shoulder muscles.",
+        "start_sec": 16.5,
+        "end_sec": 18.5,
+        "timestamp_percent": 49,
+        "has_video": true
+      },
+      {
+        "step_number": 9,
+        "title": "Windmills",
+        "dose": "10 reps per side",
+        "target_muscles": [
+          "Hamstrings",
+          "Lower Back",
+          "Obliques"
+        ],
+        "cues": [
+          "Stand wide, reach hand down to opposite foot",
+          "Extend opposite arm up to ceiling and rotate torso"
+        ],
+        "why": "Enhances hamstring flexibility and rotational mobility in spine.",
+        "start_sec": 18.5,
+        "end_sec": 20.5,
+        "timestamp_percent": 54,
+        "has_video": true
+      },
+      {
+        "step_number": 10,
+        "title": "Leg Swings",
+        "dose": "10-12 swings per leg",
+        "target_muscles": [
+          "Hamstrings",
+          "Hip Flexors",
+          "Glutes"
+        ],
+        "cues": [
+          "Swing leg forward and back smoothly",
+          "Keep torso stable without excessively arching lower back"
+        ],
+        "why": "Dynamically stretches hamstrings and activates hip flexors.",
+        "start_sec": 20.5,
+        "end_sec": 22.5,
+        "timestamp_percent": 60,
+        "has_video": true
+      },
+      {
+        "step_number": 11,
+        "title": "Cat-Cow Stretch",
+        "dose": "8-10 slow reps",
+        "target_muscles": [
+          "Spine",
+          "Abs",
+          "Lower Back"
+        ],
+        "cues": [
+          "On all fours, arch back upward (cat) then dip spine down while lifting chest (cow)",
+          "Move smoothly with your breath"
+        ],
+        "why": "Improves spinal flexion and extension mobility.",
+        "start_sec": 22.5,
+        "end_sec": 25.5,
+        "timestamp_percent": 67,
+        "has_video": true
+      },
+      {
+        "step_number": 12,
+        "title": "Cobra Stretch",
+        "dose": "20-30 seconds hold",
+        "target_muscles": [
+          "Abdominals",
+          "Lower Back"
+        ],
+        "cues": [
+          "Press hips to floor while pushing chest up with arms",
+          "Draw shoulders down away from ears"
+        ],
+        "why": "Stretches abdominal wall and mobilizes lumbar spine into extension.",
+        "start_sec": 25.5,
+        "end_sec": 29.5,
+        "timestamp_percent": 76,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Perform each move dynamically before heavy lifting rather than holding static stretches for too long.",
+      "Breathe control during transitions to maximize joint mobility and muscular temperature."
+    ],
+    "primary_tag": "Mobility",
+    "secondary_tag": "Warm-up",
+    "other_tags": [
+      "Full Body",
+      "Stretching"
+    ],
+    "tags": [
+      "Mobility",
+      "Warm-up",
+      "Full Body",
+      "Stretching"
+    ],
+    "source_url": "https://youtube.com/shorts/-LOmoe8QtV4?si=7jaOvHCEyMhHuBuZ",
+    "platform": "YouTube",
+    "thumbnail_url": "https://i.ytimg.com/vi/-LOmoe8QtV4/maxres2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBhKFgwDw==&rs=AOn4CLCGyhbSs99iIzXUINgZIEBi-3DGrw",
+    "generated_at": "2026-12-27T08:02:11.717423"
+  },
+  {
     "id": "advance-full-body-home-workout-235ca0",
     "title": "Advance Full Body Home Workout",
     "category": "Full Body",
