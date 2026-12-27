@@ -1,12 +1,12 @@
 [
   {
-    "id": "full-body-warm-up-routine-5bb3df",
-    "title": "Full Body Warm-Up Routine",
+    "id": "full-body-dynamic-gym-warm-up--5bb3df",
+    "title": "Full Body Dynamic Gym Warm-Up Routine",
     "category": "Mobility",
     "difficulty": "Beginner",
-    "estimated_duration": "5–10 min",
-    "blocks_count": "1 Dynamic Warm-up Circuit",
-    "description": "A comprehensive dynamic warm-up routine designed to increase heart rate, mobilises major joints, and stretch key muscle groups before a workout. Ideal for preparing the entire body for strength or cardio training.",
+    "estimated_duration": "5–8 min",
+    "blocks_count": "1 Flow",
+    "description": "A comprehensive full-body dynamic warm-up and mobility routine designed to prepare joints, elevate heart rate, and prime muscles before any gym workout.",
     "equipment": [
       "Yoga Mat",
       "Bodyweight / None"
@@ -15,16 +15,16 @@
       {
         "step_number": 1,
         "title": "Neck Rotations",
-        "dose": "10 rotations per direction",
+        "dose": "5–10 reps each direction",
         "target_muscles": [
           "Neck",
-          "Trapezius"
+          "Upper Trapezius"
         ],
         "cues": [
-          "Slowly roll your neck in gentle circles",
-          "Keep shoulders relaxed and down"
+          "Keep shoulders relaxed down and away from ears",
+          "Make slow, controlled circles without forcing the range"
         ],
-        "why": "Relieves cervical tension and improves neck range of motion.",
+        "why": "Mobilizes the cervical spine and relieves neck tension before lifting.",
         "start_sec": 0.0,
         "end_sec": 2.5,
         "timestamp_percent": 3,
@@ -33,228 +33,233 @@
       {
         "step_number": 2,
         "title": "Arm Circles",
-        "dose": "10-15 reps forward & backward",
+        "dose": "10–15 reps forward & backward",
         "target_muscles": [
           "Shoulders",
-          "Rotator Cuff"
+          "Rotator Cuff",
+          "Upper Back"
         ],
         "cues": [
-          "Extend arms straight out to the sides",
-          "Make controlled circular motions starting small and expanding"
+          "Extend arms fully to the sides at shoulder height",
+          "Perform smooth circular rotations gradually increasing circle size"
         ],
-        "why": "Warms up shoulder joints and rotator cuff muscles.",
+        "why": "Warms up the shoulder capsule and activates rotator cuff musculature.",
         "start_sec": 2.5,
-        "end_sec": 4.5,
+        "end_sec": 4.8,
         "timestamp_percent": 10,
         "has_video": true
       },
       {
         "step_number": 3,
         "title": "High Knees",
-        "dose": "20-30 seconds",
+        "dose": "20–30 seconds",
         "target_muscles": [
           "Hip Flexors",
-          "Quads",
-          "Calves"
+          "Quadriceps",
+          "Calves",
+          "Core"
         ],
         "cues": [
-          "Drive knees upward toward chest alternately",
-          "Stay light on the balls of your feet with active core"
+          "Drive knees upward toward chest height",
+          "Land softly on the balls of your feet and maintain a brisk cadence"
         ],
-        "why": "Increases heart rate and elevates core body temperature while firing up hip flexors.",
-        "start_sec": 4.5,
-        "end_sec": 7.5,
-        "timestamp_percent": 17,
+        "why": "Elevates core body temperature and activates hip flexors and lower body joints.",
+        "start_sec": 4.8,
+        "end_sec": 7.2,
+        "timestamp_percent": 16,
         "has_video": true
       },
       {
         "step_number": 4,
         "title": "Jumping Jacks",
-        "dose": "20-30 seconds",
+        "dose": "20–30 seconds",
         "target_muscles": [
           "Calves",
           "Shoulders",
-          "Full Body"
+          "Cardiovascular System"
         ],
         "cues": [
-          "Jump feet wide while raising arms overhead",
-          "Land softly and maintain a steady rhythmic rhythm"
+          "Jump feet wide while bringing hands overhead",
+          "Stay light on your feet with soft knee landings"
         ],
-        "why": "Boosts cardiovascular blood flow and primes full-body coordination.",
-        "start_sec": 7.5,
-        "end_sec": 9.5,
-        "timestamp_percent": 24,
+        "why": "Increases systemic circulation and primes full-body coordination.",
+        "start_sec": 7.2,
+        "end_sec": 9.8,
+        "timestamp_percent": 23,
         "has_video": true
       },
       {
         "step_number": 5,
         "title": "Vertical Arm Swings",
-        "dose": "10-12 reps per arm",
+        "dose": "10–15 reps alternating",
         "target_muscles": [
-          "Lats",
           "Shoulders",
+          "Lats",
           "Chest"
         ],
         "cues": [
-          "Swing one arm up overhead while the other swings down behind hips",
-          "Maintain upright torso posture"
+          "Swing one arm up overhead while the other swings down behind the hip",
+          "Keep the core engaged without hyperextending your lumbar spine"
         ],
-        "why": "Opens shoulders vertically and dynamic stretch for lats and chest.",
-        "start_sec": 9.5,
-        "end_sec": 11.5,
+        "why": "Dynamically stretches the latissimus dorsi, shoulders, and chest.",
+        "start_sec": 9.8,
+        "end_sec": 11.8,
         "timestamp_percent": 29,
         "has_video": true
       },
       {
         "step_number": 6,
         "title": "Cross-Body Shoulder Stretch",
-        "dose": "15-20 seconds per side",
+        "dose": "15–20 seconds per arm",
         "target_muscles": [
-          "Rear Deltoids",
+          "Posterior Deltoids",
           "Upper Back"
         ],
         "cues": [
-          "Pull one arm across chest using opposite forearm",
-          "Keep pulled shoulder pressed down away from ear"
+          "Bring one arm across your chest and gently press with the opposite forearm",
+          "Keep your shoulder pressed down away from your ear"
         ],
-        "why": "Stretches posterior deltoid and upper back muscles.",
-        "start_sec": 11.5,
-        "end_sec": 13.5,
+        "why": "Stretches the rear deltoids and shoulder capsule.",
+        "start_sec": 11.8,
+        "end_sec": 13.8,
         "timestamp_percent": 35,
         "has_video": true
       },
       {
         "step_number": 7,
-        "title": "Horizontal Arm Swings",
-        "dose": "10-15 reps",
+        "title": "Horizontal Arm Swings / Chest Openers",
+        "dose": "10–15 reps",
         "target_muscles": [
-          "Chest",
-          "Upper Back"
+          "Pectorals",
+          "Upper Back",
+          "Anterior Deltoids"
         ],
         "cues": [
-          "Swing arms wide to open chest, then cross them over chest",
-          "Alternate which arm crosses top on each rep"
+          "Swing arms wide open to stretch chest, then cross them in front",
+          "Alternate which arm crosses on top with each swing"
         ],
-        "why": "Dynamically mobilizes pectorals and upper back thoracic spine.",
-        "start_sec": 13.5,
-        "end_sec": 16.5,
-        "timestamp_percent": 42,
+        "why": "Improves thoracic mobility and dynamic flexibility across the chest and upper back.",
+        "start_sec": 13.8,
+        "end_sec": 16.8,
+        "timestamp_percent": 41,
         "has_video": true
       },
       {
         "step_number": 8,
-        "title": "Side Neck Stretch",
-        "dose": "15 seconds per side",
+        "title": "Lateral Neck Stretch",
+        "dose": "15–20 seconds per side",
         "target_muscles": [
           "Upper Trapezius",
+          "Sternocleidomastoid",
           "Levator Scapulae"
         ],
         "cues": [
-          "Gently tilt head toward shoulder using hand for light pressure",
-          "Keep opposite arm reaching downward to deepen stretch"
+          "Gently tilt head to one shoulder, placing fingertips lightly on head for mild traction",
+          "Do not aggressively pull down; maintain gentle pressure"
         ],
-        "why": "Releases tightness in neck and upper shoulder muscles.",
-        "start_sec": 16.5,
-        "end_sec": 18.5,
-        "timestamp_percent": 49,
+        "why": "Alleviates neck and trap tightness commonly aggravated during heavy lifting.",
+        "start_sec": 16.8,
+        "end_sec": 18.8,
+        "timestamp_percent": 48,
         "has_video": true
       },
       {
         "step_number": 9,
-        "title": "Windmills",
-        "dose": "10 reps per side",
+        "title": "Standing Windmills",
+        "dose": "8–10 reps per side",
         "target_muscles": [
           "Hamstrings",
           "Lower Back",
           "Obliques"
         ],
         "cues": [
-          "Stand wide, reach hand down to opposite foot",
-          "Extend opposite arm up to ceiling and rotate torso"
+          "Stand with a wide stance and hinge at the hips",
+          "Reach opposite hand toward opposite foot while rotating the chest"
         ],
-        "why": "Enhances hamstring flexibility and rotational mobility in spine.",
-        "start_sec": 18.5,
-        "end_sec": 20.5,
+        "why": "Mobilizes the thoracic spine while dynamically stretching the hamstrings and adductors.",
+        "start_sec": 18.8,
+        "end_sec": 20.8,
         "timestamp_percent": 54,
         "has_video": true
       },
       {
         "step_number": 10,
-        "title": "Leg Swings",
-        "dose": "10-12 swings per leg",
+        "title": "Dynamic Leg Swings",
+        "dose": "10–12 reps per leg",
         "target_muscles": [
           "Hamstrings",
           "Hip Flexors",
           "Glutes"
         ],
         "cues": [
-          "Swing leg forward and back smoothly",
-          "Keep torso stable without excessively arching lower back"
+          "Swing leg forward and backward through a comfortable range of motion",
+          "Keep torso upright and brace your core for balance"
         ],
-        "why": "Dynamically stretches hamstrings and activates hip flexors.",
-        "start_sec": 20.5,
-        "end_sec": 22.5,
+        "why": "Dynamically warms up the hips and lengthens hamstrings before leg training.",
+        "start_sec": 20.8,
+        "end_sec": 22.8,
         "timestamp_percent": 60,
         "has_video": true
       },
       {
         "step_number": 11,
-        "title": "Cat-Cow Stretch",
-        "dose": "8-10 slow reps",
+        "title": "Cat Cow Stretch",
+        "dose": "8–10 reps",
         "target_muscles": [
           "Spine",
-          "Abs",
-          "Lower Back"
+          "Erector Spinae",
+          "Abdominals"
         ],
         "cues": [
-          "On all fours, arch back upward (cat) then dip spine down while lifting chest (cow)",
-          "Move smoothly with your breath"
+          "Begin on all fours with hands under shoulders and knees under hips",
+          "Inhale and drop belly while lifting chest (Cow), then exhale and arch spine toward ceiling (Cat)"
         ],
-        "why": "Improves spinal flexion and extension mobility.",
-        "start_sec": 22.5,
-        "end_sec": 25.5,
+        "why": "Promotes segmental spinal articulation and relieves back stiffness.",
+        "start_sec": 22.8,
+        "end_sec": 25.8,
         "timestamp_percent": 67,
         "has_video": true
       },
       {
         "step_number": 12,
         "title": "Cobra Stretch",
-        "dose": "20-30 seconds hold",
+        "dose": "2–3 holds of 15–20 seconds",
         "target_muscles": [
           "Abdominals",
-          "Lower Back"
+          "Hip Flexors",
+          "Chest"
         ],
         "cues": [
-          "Press hips to floor while pushing chest up with arms",
-          "Draw shoulders down away from ears"
+          "Press palms into the mat to extend arms and gently lift the chest",
+          "Keep shoulders relaxed away from ears and engage glutes slightly"
         ],
-        "why": "Stretches abdominal wall and mobilizes lumbar spine into extension.",
-        "start_sec": 25.5,
-        "end_sec": 29.5,
-        "timestamp_percent": 76,
+        "why": "Decompresses the anterior chain and enhances lumbar and thoracic extension.",
+        "start_sec": 25.8,
+        "end_sec": 30.0,
+        "timestamp_percent": 78,
         "has_video": true
       }
     ],
     "tips": [
-      "Perform each move dynamically before heavy lifting rather than holding static stretches for too long.",
-      "Breathe control during transitions to maximize joint mobility and muscular temperature."
+      "Move through each exercise with controlled tempo rather than rushing to maximize joint lubrication.",
+      "Perform this routine before strength training sessions to reduce injury risk and optimize lifting performance."
     ],
     "primary_tag": "Mobility",
-    "secondary_tag": "Warm-up",
+    "secondary_tag": "Full Body",
     "other_tags": [
-      "Full Body",
-      "Stretching"
+      "Warmup",
+      "Gym Workout"
     ],
     "tags": [
       "Mobility",
-      "Warm-up",
       "Full Body",
-      "Stretching"
+      "Warmup",
+      "Gym Workout"
     ],
     "source_url": "https://youtube.com/shorts/-LOmoe8QtV4?si=7jaOvHCEyMhHuBuZ",
     "platform": "YouTube",
     "thumbnail_url": "https://i.ytimg.com/vi/-LOmoe8QtV4/maxres2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBhKFgwDw==&rs=AOn4CLCGyhbSs99iIzXUINgZIEBi-3DGrw",
-    "generated_at": "2026-12-27T08:02:11.717423"
+    "generated_at": "2026-12-27T08:03:10.578680"
   },
   {
     "id": "advance-full-body-home-workout-235ca0",
