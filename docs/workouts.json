@@ -1,5 +1,149 @@
 [
   {
+    "id": "one-kettlebell-upper-body-work-5d7ac6",
+    "title": "One Kettlebell Upper Body Workout",
+    "category": "Upper Body",
+    "difficulty": "Intermediate",
+    "estimated_duration": "20 min",
+    "blocks_count": "1 Circuit",
+    "description": "A comprehensive upper body kettlebell routine featuring 6 exercises per round targeting biceps, triceps, shoulders, and back for strength and endurance.",
+    "equipment": [
+      "Kettlebell"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Bicep Curls",
+        "dose": "10 reps",
+        "target_muscles": [
+          "Biceps",
+          "Forearms"
+        ],
+        "cues": [
+          "Hold the kettlebell by the horns",
+          "Keep elbows tucked close to your ribs and curl upward"
+        ],
+        "why": "Builds bicep strength and grip endurance using a single kettlebell.",
+        "start_sec": 4.0,
+        "end_sec": 9.0,
+        "timestamp_percent": 18,
+        "has_video": true
+      },
+      {
+        "step_number": 2,
+        "title": "Tricep Extensions",
+        "dose": "10 reps",
+        "target_muscles": [
+          "Triceps"
+        ],
+        "cues": [
+          "Hold the kettlebell overhead",
+          "Lower the bell behind your head and press back up"
+        ],
+        "why": "Isolates and strengthens the triceps overhead.",
+        "start_sec": 9.0,
+        "end_sec": 14.0,
+        "timestamp_percent": 30,
+        "has_video": true
+      },
+      {
+        "step_number": 3,
+        "title": "Pullovers",
+        "dose": "10 reps",
+        "target_muscles": [
+          "Lats",
+          "Chest",
+          "Serratus"
+        ],
+        "cues": [
+          "Hold the kettlebell overhead and lower behind your head",
+          "Engage your lats to pull the weight back over your chest"
+        ],
+        "why": "Targets the latissimus dorsi and upper body core stability.",
+        "start_sec": 14.0,
+        "end_sec": 18.0,
+        "timestamp_percent": 41,
+        "has_video": true
+      },
+      {
+        "step_number": 4,
+        "title": "Upright Rows",
+        "dose": "10 reps",
+        "target_muscles": [
+          "Shoulders",
+          "Traps"
+        ],
+        "cues": [
+          "Pull the kettlebell up toward your chin",
+          "Lead with your elbows and keep the weight close to your body"
+        ],
+        "why": "Strengthens the shoulders and upper traps effectively.",
+        "start_sec": 18.0,
+        "end_sec": 23.0,
+        "timestamp_percent": 53,
+        "has_video": true
+      },
+      {
+        "step_number": 5,
+        "title": "Overhead Press",
+        "dose": "10 reps",
+        "target_muscles": [
+          "Shoulders",
+          "Triceps",
+          "Core"
+        ],
+        "cues": [
+          "Hold the kettlebell by the horns at chest height",
+          "Press straight overhead, locking out your arms"
+        ],
+        "why": "Develops shoulder stability and pressing power.",
+        "start_sec": 23.0,
+        "end_sec": 29.0,
+        "timestamp_percent": 65,
+        "has_video": true
+      },
+      {
+        "step_number": 6,
+        "title": "Halos",
+        "dose": "10 reps (5 per side)",
+        "target_muscles": [
+          "Shoulders",
+          "Core",
+          "Mobility"
+        ],
+        "cues": [
+          "Circle the kettlebell around your head smoothly",
+          "Keep your core tight and torso stable throughout the rotation"
+        ],
+        "why": "Improves shoulder mobility and core engagement.",
+        "start_sec": 29.0,
+        "end_sec": 39.0,
+        "timestamp_percent": 80,
+        "has_video": true
+      }
+    ],
+    "tips": [
+      "Choose a challenging kettlebell weight that allows you to complete all 10 reps with proper form.",
+      "Rest 2 to 3 minutes between rounds to maintain performance across AMRAP sets."
+    ],
+    "primary_tag": "Upper Body",
+    "secondary_tag": "Kettlebell",
+    "other_tags": [
+      "Home Workout",
+      "Strength"
+    ],
+    "tags": [
+      "Upper Body",
+      "Kettlebell",
+      "Home Workout",
+      "Strength"
+    ],
+    "source_url": "https://www.youtube.com/shorts/-1zkoDcRkoA",
+    "platform": "YouTube",
+    "thumbnail_url": "https://i.ytimg.com/vi/-1zkoDcRkoA/maxresdefault.jpg",
+    "generated_at": "2026-12-28T20:11:11.355754"
+  },
+  {
     "id": "full-body-dynamic-gym-warm-up--5bb3df",
     "title": "Full Body Dynamic Gym Warm-Up Routine",
     "category": "Mobility",
