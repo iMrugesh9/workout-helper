@@ -1,5 +1,139 @@
 [
   {
+    "id": "daily-shoulder-release-mobilit-74abe1",
+    "title": "Daily Shoulder Release & Mobility Flow",
+    "category": "Mobility",
+    "difficulty": "Beginner",
+    "estimated_duration": "5–10 min",
+    "blocks_count": "1 Flow",
+    "description": "A quick mobility routine designed to release tightness in the shoulders, chest, and thoracic spine. Perform these gentle movements daily to relieve neck and shoulder tension and improve posture.",
+    "equipment": [
+      "Yoga Mat"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Alternating Shoulder Drops",
+        "dose": "20 alternating reps",
+        "target_muscles": [
+          "Shoulders",
+          "Thoracic Spine",
+          "Upper Back"
+        ],
+        "cues": [
+          "Keep hips stacked directly over knees in a quadruped position",
+          "Thread one arm under your torso and gently drop the shoulder to the mat"
+        ],
+        "why": "Mobilizes the thoracic spine and releases tightness across the shoulder blades.",
+        "start_sec": 0.0,
+        "end_sec": 2.0,
+        "timestamp_percent": 10,
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 2,
+        "title": "Quadruped Thoracic Rotation",
+        "dose": "10 reps per side",
+        "target_muscles": [
+          "Thoracic Spine",
+          "Rhomboids",
+          "Chest"
+        ],
+        "cues": [
+          "Place one hand behind your head with elbow flared out",
+          "Rotate elbow inward toward the floor, then rotate up toward the ceiling"
+        ],
+        "why": "Improves upper back rotational range of motion and expands thoracic mobility.",
+        "start_sec": 2.0,
+        "end_sec": 4.5,
+        "timestamp_percent": 30,
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 3,
+        "title": "Forward Fold Shoulder Stretch",
+        "dose": "Hold for 30 seconds",
+        "target_muscles": [
+          "Chest",
+          "Anterior Deltoids",
+          "Hamstrings"
+        ],
+        "cues": [
+          "Interlace fingers behind your lower back",
+          "Hinge forward at the hips and let clasped hands drop forward over your head"
+        ],
+        "why": "Opens up the chest and front shoulders while decompressing the spine.",
+        "start_sec": 4.5,
+        "end_sec": 6.5,
+        "timestamp_percent": 50,
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 4,
+        "title": "Puppy Pose Hold",
+        "dose": "Hold for 40 seconds",
+        "target_muscles": [
+          "Lats",
+          "Shoulders",
+          "Thoracic Spine"
+        ],
+        "cues": [
+          "Keep hips lifted above knees and extend arms out in front",
+          "Melt chest toward the mat while pressing palms into elbows"
+        ],
+        "why": "Deeply stretches the shoulder joints, lats, and upper back region.",
+        "start_sec": 6.5,
+        "end_sec": 8.5,
+        "timestamp_percent": 70,
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 5,
+        "title": "Reclined Hero Overhead Stretch",
+        "dose": "Hold for 30 seconds",
+        "target_muscles": [
+          "Chest",
+          "Shoulders",
+          "Quadriceps"
+        ],
+        "cues": [
+          "Lower back onto the mat into a reclined kneeling pose",
+          "Reach arms straight back overhead to lengthen the anterior body"
+        ],
+        "why": "Stretches the chest, shoulder flexors, and hip flexors for full upper-body relief.",
+        "start_sec": 8.5,
+        "end_sec": 11.5,
+        "timestamp_percent": 90,
+        "has_video": true,
+        "has_image": true
+      }
+    ],
+    "tips": [
+      "Breathe deeply and sink into each position without forcing your joint range of motion.",
+      "Perform this routine at your desk or after work to counteract slouching and screen posture."
+    ],
+    "primary_tag": "Mobility",
+    "secondary_tag": "Shoulder Stretch",
+    "other_tags": [
+      "Yoga",
+      "Upper Body"
+    ],
+    "tags": [
+      "Mobility",
+      "Shoulder Stretch",
+      "Yoga",
+      "Upper Body"
+    ],
+    "source_url": "https://www.instagram.com/reel/Dhg7aoEyCK4/?utm_source=ig_web_copy_link",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/960752644_18131357188967979_8822852116565730729_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjUwODE3ODM2ODYzNTU3NjE4MTMxMzU3MTg1OTY3OTc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=RfAO8GEpxAAQ7kNvwG6ggyJ&_nc_oc=Adp3bj0PVxqtvdw-ey2w2oAGOhuEJwy_hN6eDKYFUHmLqgFeWDXB5cjxJb1IpZonFJvCCWkMFc0xvAEUdmnsdoRr&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=AMSt8hXEB89mmrChVgvuaw&_nc_ss=7b389&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQbIxklDAY8kuLFCeGnj-JQt-d81SoWQyFaNUpwsptPVtA&oe=6B3997F3",
+    "generated_at": "2026-12-29T19:23:20.828909"
+  },
+  {
     "id": "one-kettlebell-upper-body-work-5d7ac6",
     "title": "One Kettlebell Upper Body Workout",
     "category": "Upper Body",
