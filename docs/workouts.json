@@ -238,8 +238,7 @@
         "dose": "10–15 reps alternating",
         "target_muscles": [
           "Shoulders",
-          "Lats",
-          "Chest"
+          "Lats"
         ],
         "cues": [
           "Swing one arm up overhead while the other swings down behind the hip",
@@ -249,6 +248,10 @@
         "start_sec": 9.8,
         "end_sec": 11.8,
         "timestamp_percent": 29,
+        "muscle_groups": [
+          "shoulders",
+          "lats"
+        ],
         "has_video": true
       },
       {
