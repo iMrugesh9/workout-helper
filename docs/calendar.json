@@ -80,5 +80,25 @@
     "completed_at": null,
     "created_at": "2026-12-04T21:27:38.896208",
     "updated_at": "2026-12-04T21:27:38.896208"
+  },
+  {
+    "id": "cal-a53029efe4",
+    "date": "2026-12-30",
+    "time": "07:30",
+    "workout_id": "",
+    "routine_title": "Back Custom",
+    "duration": "88 min",
+    "category": "Custom",
+    "status": "planned",
+    "notes": "1. Around The World (3 sets × 15 reps (45s rest)) · 2. Wide Row (12–15 reps) · 3. Alternating Supinated Row (10–12 reps) · 4. Kroc Row (10–12 reps / side) · 5. Gorilla Row (12–15 reps) · 6. Back Fly (10–12 reps) · 7. Bent Over Row (10–12 reps) · 8. Dumbbell Side Rowing (3 × 12 reps) · 9. Rear Delt Fly (3 × 12 reps) · 10. Elbow Side Raises (3 × 12 reps) · 11. Back Shrugs (3 × 12 reps) · 12. Two-Arm Overhead Dumbbell Extension (3 × 12 reps) · 13. Dumbbell High Low Swing (3 × 12",
+    "recurrence": "weekly",
+    "recurrence_interval": null,
+    "recurrence_cron": "",
+    "recurrence_until": "",
+    "excluded_dates": [],
+    "completed_dates": [],
+    "completed_at": null,
+    "created_at": "2026-12-30T15:55:41.234912",
+    "updated_at": "2026-12-30T15:55:41.234912"
   }
 ]
