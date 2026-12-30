@@ -1,5 +1,525 @@
 [
   {
+    "id": "back-custom-8a2e4d",
+    "title": "Back Custom",
+    "category": "Full Body",
+    "difficulty": "Intermediate",
+    "estimated_duration": "88 min",
+    "blocks_count": "22 Exercises",
+    "description": "Custom 22-exercise routine built with Muscle Map.",
+    "equipment": [
+      "Dumbbells",
+      "Yoga Mat",
+      "Stool or Bench",
+      "Foam Roller",
+      "Bodyweight / None"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Around The World",
+        "dose": "3 sets × 15 reps (45s rest)",
+        "target_muscles": [
+          "Shoulders",
+          "Trapezius",
+          "Rotator Cuff"
+        ],
+        "cues": [
+          "Sweeping arc motion overhead with controlled control",
+          "Keep core tight and avoid leaning back"
+        ],
+        "why": "Builds mobility and complete deltoid engagement through a full circular range of motion.",
+        "muscle_groups": [
+          "shoulders",
+          "traps",
+          "rear-delts"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 2,
+        "title": "Wide Row",
+        "dose": "12–15 reps",
+        "target_muscles": [
+          "Upper Back",
+          "Rear Deltoids",
+          "Rhomboids"
+        ],
+        "cues": [
+          "Flare elbows wide outward at a 45 to 90 degree angle",
+          "Squeeze shoulder blades together at peak contraction"
+        ],
+        "why": "Targets the upper back and rear delts to build back density and improve posture.",
+        "muscle_groups": [
+          "upper-back",
+          "rear-delts"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 3,
+        "title": "Alternating Supinated Row",
+        "dose": "10–12 reps",
+        "target_muscles": [
+          "Lats",
+          "Biceps",
+          "Rhomboids"
+        ],
+        "cues": [
+          "Underhand grip with palms facing forward",
+          "Row one arm at a time pulling elbow back toward the hip"
+        ],
+        "why": "Supinated grip increases lower lat activation and biceps recruitment.",
+        "muscle_groups": [
+          "lats",
+          "biceps",
+          "upper-back"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 4,
+        "title": "Kroc Row",
+        "dose": "10–12 reps / side",
+        "target_muscles": [
+          "Lats",
+          "Rhomboids",
+          "Core"
+        ],
+        "cues": [
+          "Set up in a half-kneeling staggered stance for stability",
+          "Drive elbow up explosively while keeping the core tight"
+        ],
+        "why": "Allows heavy single-arm rowing to drive unilateral lat strength and hypertrophy.",
+        "muscle_groups": [
+          "lats",
+          "upper-back",
+          "abs"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 5,
+        "title": "Gorilla Row",
+        "dose": "12–15 reps",
+        "target_muscles": [
+          "Lats",
+          "Rhomboids",
+          "Erector Spinae",
+          "Core"
+        ],
+        "cues": [
+          "Maintain a deep bent-over position",
+          "Alternate rowing each dumbbell while keeping opposite side anchored"
+        ],
+        "why": "Challenges anti-rotational core stability while building back strength and endurance.",
+        "muscle_groups": [
+          "lats",
+          "upper-back",
+          "lower-back",
+          "abs"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 6,
+        "title": "Back Fly",
+        "dose": "10–12 reps",
+        "target_muscles": [
+          "Rear Deltoids",
+          "Rhomboids",
+          "Middle Traps"
+        ],
+        "cues": [
+          "Maintain a slight bend in the elbows",
+          "Raise arms wide to the sides, driving with the back of the shoulders"
+        ],
+        "why": "Isolates rear delts and mid-back postural muscles.",
+        "muscle_groups": [
+          "rear-delts",
+          "upper-back",
+          "traps"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 7,
+        "title": "Bent Over Row",
+        "dose": "10–12 reps",
+        "target_muscles": [
+          "Lats",
+          "Rhomboids",
+          "Traps",
+          "Erector Spinae"
+        ],
+        "cues": [
+          "Hinge forward at the hips with a flat neutral back",
+          "Pull dumbbells back toward hips, driving elbows behind torso"
+        ],
+        "why": "A staple compound exercise for total back strength and thickness.",
+        "muscle_groups": [
+          "lats",
+          "upper-back",
+          "traps",
+          "lower-back"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 8,
+        "title": "Dumbbell Side Rowing",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Lats",
+          "Rhomboids",
+          "Middle Traps"
+        ],
+        "cues": [
+          "Hinge forward at the hips with a flat back",
+          "Pull the dumbbell toward your hip while keeping the elbow close to the body"
+        ],
+        "why": "Strengthens the lats and upper back muscles to improve posture and pulling power.",
+        "muscle_groups": [
+          "lats",
+          "upper-back",
+          "traps"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 9,
+        "title": "Rear Delt Fly",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Rear Deltoids",
+          "Upper Back"
+        ],
+        "cues": [
+          "Maintain a bent-over stance with core engaged",
+          "Raise arms out to the sides with a slight bend in the elbows, squeezing shoulder blades together"
+        ],
+        "why": "Isolates the posterior deltoids to enhance shoulder symmetry and upper back endurance.",
+        "muscle_groups": [
+          "rear-delts",
+          "upper-back"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 10,
+        "title": "Elbow Side Raises",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Lateral Deltoids",
+          "Upper Traps"
+        ],
+        "cues": [
+          "Kneel upright with elbows bent at 90 degrees",
+          "Drive elbows out and upward to shoulder height while maintaining control"
+        ],
+        "why": "Targets the side deltoids to help build shoulder width and strength.",
+        "muscle_groups": [
+          "shoulders",
+          "traps"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 11,
+        "title": "Back Shrugs",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Trapezius",
+          "Upper Back"
+        ],
+        "cues": [
+          "Hold dumbbells behind the body while kneeling",
+          "Elevate shoulders straight up toward the ears, hold briefly, and lower under control"
+        ],
+        "why": "Emphasizes upper trapezius development and improves shoulder girdle stability.",
+        "muscle_groups": [
+          "traps",
+          "upper-back"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 12,
+        "title": "Two-Arm Overhead Dumbbell Extension",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Rear Deltoids",
+          "Triceps",
+          "Upper Back"
+        ],
+        "cues": [
+          "Keep core tight and elbows pointed forward",
+          "Control the weight as you lower behind your head"
+        ],
+        "why": "Builds upper back stability and targets the rear shoulder caps.",
+        "muscle_groups": [
+          "rear-delts",
+          "triceps",
+          "upper-back"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 13,
+        "title": "Dumbbell High Low Swing",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Rear Deltoids",
+          "Rhomboids"
+        ],
+        "cues": [
+          "Maintain a fluid rotation from hip to shoulder level",
+          "Keep tension on the upper back throughout"
+        ],
+        "why": "Enhances dynamic shoulder flexibility and muscle engagement.",
+        "muscle_groups": [
+          "rear-delts",
+          "upper-back"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 14,
+        "title": "Dumbbell High Raises",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Rear Deltoids",
+          "Upper Trapezius",
+          "Shoulders"
+        ],
+        "cues": [
+          "Drive dumbbells overhead while flaring elbows outward slightly",
+          "Avoid arching the lower back"
+        ],
+        "why": "Strengthens upper shoulder posture and scapular retraction.",
+        "muscle_groups": [
+          "rear-delts",
+          "traps",
+          "shoulders"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 15,
+        "title": "Reverse Flys",
+        "dose": "3 × 12 reps",
+        "target_muscles": [
+          "Rhomboids",
+          "Rear Delts",
+          "Upper Back"
+        ],
+        "cues": [
+          "Hinge forward at roughly 90 degrees with a flat spine",
+          "Raise dumbbells out to the sides while keeping arms slightly bent",
+          "Squeeze the shoulder blades together at the top"
+        ],
+        "why": "Develops the middle back and strengthens rear shoulder stabilizers.",
+        "muscle_groups": [
+          "upper-back",
+          "rear-delts"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 16,
+        "title": "Neutral Rowing",
+        "dose": "3 × 15 reps",
+        "target_muscles": [
+          "Lower Lats",
+          "Middle Lats",
+          "Erector Spinae"
+        ],
+        "cues": [
+          "Hinge forward at the hips with a neutral spine",
+          "Grasp a heavy dumbbell with both hands and row toward your belly button"
+        ],
+        "why": "Targets the lower to middle lats to build thickness and shape.",
+        "muscle_groups": [
+          "lats",
+          "lower-back"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 17,
+        "title": "Prone Scorpion Kicks",
+        "dose": "8–10 reps per side",
+        "target_muscles": [
+          "Lower Back",
+          "Glutes",
+          "Hip Flexors",
+          "Spine"
+        ],
+        "cues": [
+          "Lie prone on your stomach with forearms grounded",
+          "Bend one knee and rotate the hip to reach your foot across toward the opposite side while keeping chest grounded"
+        ],
+        "why": "Enhances rotational mobility through the lumbar-pelvic complex and stretches the anterior hip.",
+        "muscle_groups": [
+          "lower-back",
+          "glutes",
+          "adductors",
+          "upper-back"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 18,
+        "title": "Prone Windshield Wipers",
+        "dose": "10–12 reps",
+        "target_muscles": [
+          "Hip Rotators",
+          "Lower Back",
+          "Gluteus Medius"
+        ],
+        "cues": [
+          "Lie flat on your belly with knees bent at 90 degrees and feet pointed to the ceiling",
+          "Gently sway both lower legs side to side in a controlled windshield wiper motion"
+        ],
+        "why": "Restores internal and external hip rotation to reduce compensatory stress on lumbar joints.",
+        "muscle_groups": [
+          "glutes",
+          "lower-back"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 19,
+        "title": "Quadruped Hip Rocks",
+        "dose": "10–12 reps",
+        "target_muscles": [
+          "Hips",
+          "Lower Back",
+          "Pelvic Floor",
+          "Core"
+        ],
+        "cues": [
+          "Set up on hands and knees with hands directly under shoulders and knees slightly wider than hips",
+          "Maintain a neutral spine as you slowly rock your hips back toward your heels and return forward"
+        ],
+        "why": "Gently mobilizes the hip joints and decompresses the lumbar spine throughout flexion.",
+        "muscle_groups": [
+          "glutes",
+          "adductors",
+          "lower-back",
+          "abs"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 20,
+        "title": "Butterfly Glute Bridge",
+        "dose": "45s work / 15s rest (or 10-12 reps)",
+        "target_muscles": [
+          "Glutes",
+          "Hip Adductors",
+          "Lower Back"
+        ],
+        "cues": [
+          "Place soles of feet together with knees spread wide.",
+          "Hold onto your ankles and press hips upward toward the ceiling."
+        ],
+        "why": "Opens up the inner thighs and hip adductors while activating glutes to relieve hip tightness.",
+        "muscle_groups": [
+          "glutes",
+          "adductors",
+          "lower-back"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 21,
+        "title": "Supine Leg Crossover",
+        "dose": "45s work / 15s rest (or 8 reps per side)",
+        "target_muscles": [
+          "Thoracic Spine",
+          "Glutes",
+          "Hip Rotators"
+        ],
+        "cues": [
+          "Lie on your back with arms extended out wide.",
+          "Lift one leg bent at 90 degrees and cross it over your body while keeping shoulders flat."
+        ],
+        "why": "Enhances spinal rotation and unlocks mobility in the hips and lower back.",
+        "muscle_groups": [
+          "upper-back",
+          "glutes"
+        ],
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 22,
+        "title": "Prone Hip Scorpion Reach",
+        "dose": "45s work / 15s rest (or 8 reps per side)",
+        "target_muscles": [
+          "Hip Flexors",
+          "Glutes",
+          "Lower Back"
+        ],
+        "cues": [
+          "Lie face down resting on your elbows or hands.",
+          "Lift one bent leg up and over behind you, tapping the floor on the opposite side."
+        ],
+        "why": "Builds hip extension strength while opening the anterior hip capsule and lower back.",
+        "muscle_groups": [
+          "adductors",
+          "glutes",
+          "lower-back"
+        ],
+        "has_video": true,
+        "has_image": true
+      }
+    ],
+    "tips": [
+      "Warm up joints for 3–5 minutes before starting your working sets.",
+      "Focus on controlled tempo and full range of motion on every rep."
+    ],
+    "primary_tag": "Shoulders",
+    "secondary_tag": "Traps",
+    "other_tags": [
+      "Muscle Map",
+      "Rear Delts & Rotator Cuff",
+      "Upper Back & Rhomboids"
+    ],
+    "tags": [
+      "Shoulders",
+      "Traps",
+      "Muscle Map",
+      "Rear Delts & Rotator Cuff",
+      "Upper Back & Rhomboids"
+    ],
+    "source_url": "",
+    "platform": "Muscle Map Builder",
+    "thumbnail_url": "",
+    "generated_at": "2026-12-30T15:55:29.952999"
+  },
+  {
     "id": "daily-shoulder-release-mobilit-74abe1",
     "title": "Daily Shoulder Release & Mobility Flow",
     "category": "Mobility",
