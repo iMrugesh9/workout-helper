@@ -1,5 +1,124 @@
 [
   {
+    "id": "full-body-27-workout-3602be",
+    "title": "Full Body 27 Workout",
+    "category": "Full Body",
+    "difficulty": "Intermediate",
+    "estimated_duration": "25–35 min",
+    "blocks_count": "4 Exercises",
+    "description": "A dynamic full-body dumbbell strength workout designed to build functional power, muscle tone, and cardiovascular endurance. Combines explosive lower-body cleans with pushing and pulling compound movements.",
+    "equipment": [
+      "Dumbbells",
+      "Yoga Mat"
+    ],
+    "exercises": [
+      {
+        "step_number": 1,
+        "title": "Alternating Dumbbell Sumo Clean to Overhead Press",
+        "dose": "3 sets × 12 reps",
+        "target_muscles": [
+          "Quads",
+          "Glutes",
+          "Shoulders",
+          "Upper Back"
+        ],
+        "cues": [
+          "Maintain a wide sumo stance with toes turned outward.",
+          "Hinge at the hips to lower down, clean the dumbbell explosively, and press overhead."
+        ],
+        "why": "Develops full-body power, shoulder pressing strength, and core stability in a wide stance.",
+        "start_sec": 0.0,
+        "end_sec": 17.3,
+        "timestamp_percent": 20,
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 2,
+        "title": "Dumbbell Reverse Lunge to Bicep Curl",
+        "dose": "4 sets × 16 reps",
+        "target_muscles": [
+          "Quads",
+          "Glutes",
+          "Hamstrings",
+          "Biceps"
+        ],
+        "cues": [
+          "Step back into a deep lunge while keeping your torso upright.",
+          "Curl the dumbbells smoothly to shoulder height as you descend into the lunge."
+        ],
+        "why": "Improves single-leg balance and lower-body strength while targeting biceps simultaneously.",
+        "start_sec": 17.3,
+        "end_sec": 24.6,
+        "timestamp_percent": 50,
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 3,
+        "title": "Dumbbell Push-Up to Squat Thrust",
+        "dose": "3 sets × 12 reps",
+        "target_muscles": [
+          "Chest",
+          "Triceps",
+          "Shoulders",
+          "Core"
+        ],
+        "cues": [
+          "Perform a full push-up holding onto dumbbells.",
+          "Pop feet forward towards hands dynamically before stepping or jumping back."
+        ],
+        "why": "Increases chest and shoulder pressing strength while boosting metabolic burn and core power.",
+        "start_sec": 24.6,
+        "end_sec": 29.8,
+        "timestamp_percent": 65,
+        "has_video": true,
+        "has_image": true
+      },
+      {
+        "step_number": 4,
+        "title": "Heavy Dumbbell Sumo Squat",
+        "dose": "4 sets × 16 reps",
+        "target_muscles": [
+          "Quads",
+          "Glutes",
+          "Adductors",
+          "Hamstrings"
+        ],
+        "cues": [
+          "Hold a single heavy dumbbell vertically in front of your hips.",
+          "Lower hips deep into a wide squat while pushing knees outward over toes."
+        ],
+        "why": "Strengthens glutes and inner thighs while placing minimal stress on the lower back.",
+        "start_sec": 29.8,
+        "end_sec": 42.1,
+        "timestamp_percent": 85,
+        "has_video": true,
+        "has_image": true
+      }
+    ],
+    "tips": [
+      "Brace your core strongly during every exercise to maintain lumbar stability.",
+      "Select a dumbbell weight that challenges your muscles while allowing complete range of motion."
+    ],
+    "primary_tag": "Full Body",
+    "secondary_tag": "Dumbbells",
+    "other_tags": [
+      "Strength Training",
+      "Home Workout"
+    ],
+    "tags": [
+      "Full Body",
+      "Dumbbells",
+      "Strength Training",
+      "Home Workout"
+    ],
+    "source_url": "https://www.instagram.com/p/Dhoozhflq9S/?utm_source=ig_web_copy_link",
+    "platform": "Instagram",
+    "thumbnail_url": "https://instagram.famd4-1.fna.fbcdn.net/v/t51.82787-15/968996187_18497209567117584_5134187918991655470_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2NDY3NzkxNDc0MTU3OTU3OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=kosP7Z7bn10Q7kNvwFPT1Rp&_nc_oc=AdpgGy_6XA5UQlJiV6p0sRsPCm0oeFnPRkOQmUoPe9gTVsG0Dx_qxo-sSu6FH7QOQSXcQ84BlP_FyxohG91zWc1t&_nc_zt=23&_nc_ht=instagram.famd4-1.fna&_nc_gid=uldYhj8WI2cwAmWe57ga3Q&_nc_ss=7b389&_nc_ct=FQQlFBUKLDwVCBUKJQQAAAA&oh=00_AQaoS01Mf6GDYLx88JPdKl__St2ixNx2cTf7sV1puBxwSA&oe=6B3D1AA8",
+    "generated_at": "2027-01-01T11:24:08.185958"
+  },
+  {
     "id": "4-minute-upper-back-shoulder-u-afc1c3",
     "title": "4-Minute Upper Back & Shoulder Unlock",
     "category": "Mobility",
